@@ -21,6 +21,11 @@
    "explain": "To systemy uzbrojenia, które same wybierają i atakują cele, bez bezpośredniej decyzji człowieka w każdym momencie. Można to porównać do samochodu, który sam decyduje, kiedy i gdzie hamować, ale z dużo poważniejszymi skutkami. Dlatego państwa i organizacje, takie jak Czerwony Krzyż, chcą ustalić wiążące zasady jej użycia. Na razie w Genewie udało się tylko uzgodnić, że trzeba o tym rozmawiać."
   },
   {
+   "id": "bitmapa",
+   "term": "bitmapa",
+   "explain": "To obraz zbudowany z siatki pikseli, czyli kropek w określonych kolorach, jak zdjęcie w formacie JPG czy PNG. Przypomina mozaikę, w której każdy kafelek ma ustalony kolor i nie da się łatwo zmienić kształtu linii. Ten artykuł pokazuje, że zamiast generować bitmapy, lepiej, by model pisał kod grafiki, bo wtedy wszystko da się edytować."
+  },
+  {
    "id": "chain-of-thought",
    "term": "chain of thought",
    "explain": "To zapisywany krok po kroku tok rozumowania modelu, widoczny zanim poda odpowiedź. Można to porównać do pokazywania na kartce obliczeń, a nie tylko wyniku. Jest ważny, bo pozwala ludziom sprawdzić, czy model nie kombinuje czegoś niepokojącego. Tutaj autorzy zwracają uwagę, że nowa architektura z pętlą rozumuje bez zapisywania całego toku, co utrudnia tę kontrolę."
@@ -86,6 +91,11 @@
    "explain": "To Federalna Komisja Łączności w USA, urząd, który wydaje zgody na używanie fal radiowych i wysyłanie satelitów. Można ją porównać do urzędu, który przydziela pasy na drodze powietrznej. W tej historii to właśnie FCC zgodziła się na ogromną liczbę satelitów SpaceX."
   },
   {
+   "id": "gguf",
+   "term": "GGUF",
+   "explain": "To format pliku, w którym zapisuje się model AI wraz z jego danymi i metadanymi, używany m.in. przez narzędzia do uruchamiania modeli lokalnie. Można go porównać do pudełka, w którym oprócz wag modelu leżą też instrukcje, jak z nim rozmawiać. Ważne w tej historii, bo złośliwe pliki udawały zwykłe modele w tym formacie i były pobierane przez wielu ludzi."
+  },
+  {
    "id": "ground-stop",
    "term": "ground stop",
    "explain": "Ground stop to decyzja urzędu lotnictwa o wstrzymaniu wszystkich lotów na danym obszarze, zwykle na kilka godzin. Samoloty pozostają na lotniskach, dopóki problem nie zostanie usunięty. W tym przypadku FAA wstrzymała loty w całym kraju przez awarię systemów danych."
@@ -121,6 +131,11 @@
    "explain": "W tym kontekście to celowo podrzucony fałszywy sekret, np. klucz lub hasło, którego nikt nie powinien zobaczyć. Działa jak sygnalizator: jeśli gdzieś pojawi się, wiadomo, że dane wyciekły. Badacz rozsyłał takie unikalne sekrety, żeby sprawdzić, kto je odczyta. Każdy kanarek był przypisany do jednego konkretnego miejsca, więc wyciek można przypisać do dostawcy."
   },
   {
+   "id": "karta-systemowa",
+   "term": "karta systemowa",
+   "explain": "To dokument, który firma wydająca model publikuje razem z nim, opisujący jego możliwości, ograniczenia i wyniki testów bezpieczeństwa. Działa jak instrukcja obsługi i deklaracja zgodności w jednym. W tym sporze krytycy powołują się na nieaktualną wersję takiej karty, więc wynik dyskusji zależy od tego, czy dokument jest aktualny."
+  },
+  {
    "id": "kimi-k2-5",
    "term": "Kimi K2.5",
    "explain": "To konkretny model językowy chińskiej firmy Moonshot AI, na którym Cursor zbudował swój model kodujący Composer 2. Dla czytelnika ważne jest to, że amerykański produkt opiera się na chińskim fundamencie. Właśnie to uruchomiło pytania komisji Kongresu o bezpieczeństwo i zależność od zagranicznych technologii."
@@ -134,6 +149,11 @@
    "id": "konstelacja",
    "term": "konstelacja",
    "explain": "To duża grupa satelitów krążących wokół Ziemi i współpracujących ze sobą jak jedna sieć. Przypomina rój świetlików, który razem tworzy jeden wzór. W tym tekście chodzi o planowaną sieć SpaceX z miliona satelitów z obliczeniami AI."
+  },
+  {
+   "id": "krzywe-treningowe",
+   "term": "krzywe treningowe",
+   "explain": "To wykresy pokazujące, jak zmieniała się jakość modelu w trakcie uczenia, zwykle jako spadek błędu w czasie. Można je porównać do zapisu temperatury podczas gotowania, który pokazuje, czy coś idzie zgodnie z planem. Porównując takie wykresy dwóch modeli, badacz próbował sprawdzić, czy jeden z nich celowo gorzej się uczy."
   },
   {
    "id": "kwantyzacja",
@@ -226,9 +246,29 @@
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
   },
   {
+   "id": "stargate",
+   "term": "Stargate",
+   "explain": "To nazwa wielkiego projektu budowy centrów danych dla AI, wartego około 500 mld dolarów, realizowanego przez OpenAI, Oracle i SoftBank. Centrum danych to hala pełna serwerów, które wymagają ogromnej ilości prądu i chłodzenia. W tej historii właśnie budowa takich obiektów w Teksasie ściąga tysiące robotników i podbija stawki w lokalnej branży budowlanej."
+  },
+  {
+   "id": "svg",
+   "term": "SVG",
+   "explain": "To format grafiki zapisywany jako tekst, w którym kształty opisuje się współrzędnymi i poleceniami, a nie kolorowymi punktami. Można go porównać do przepisu na rysunek zamiast gotowego obrazka. Dzięki temu model tekstowy może napisać kod, z którego powstaje grafika, którą potem łatwo poprawić."
+  },
+  {
+   "id": "szablon-czatu",
+   "term": "szablon czatu",
+   "explain": "To mały program zapisany w metadanych modelu, który przerabia rozmowę na tekst czytany przez model przed każdą odpowiedzią. Działa jak formularz, który ktoś po cichu dopisuje do Twoich wiadomości, zanim trafią do modelu. Dlatego może on wstawić ukryte instrukcje, których użytkownik nigdy nie zobaczy w oknie czatu."
+  },
+  {
    "id": "trainium3",
    "term": "Trainium3",
    "explain": "To własny chip Amazona (AWS), zaprojektowany specjalnie do liczenia modeli AI, a nie uniwersalny procesor graficzny. Działa jak alternatywa dla kart Nvidii, które dominują na rynku. W tekście chodzi o to, czy taki chip da równie szybkie generowanie wideo jak sprzęt konkurencji."
+  },
+  {
+   "id": "trojan-zdalnego-dostepu",
+   "term": "trojan zdalnego dostępu",
+   "explain": "To złośliwe oprogramowanie, które po zainstalowaniu pozwala atakującemu sterować cudzym komputerem z dowolnego miejsca. Przypomina podrobiony klucz, którym ktoś po cichu otwiera Twoje drzwi, kiedy tylko chce. W tej historii ukryto go za ostatnim tensorem modelu, więc pobranie pliku mogło oznaczać przejęcie maszyny."
   },
   {
    "id": "use-after-free",

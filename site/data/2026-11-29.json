@@ -1,0 +1,1341 @@
+{
+ "date": "2026-11-29",
+ "edition": "daily",
+ "generated_at": "2026-11-29T04:32:29.663Z",
+ "quiet_day": true,
+ "greeting": "Kiedy pracowałeś, na Hugging Face wyszło na jaw, że pliki GGUF potrafią przenosić złośliwy kod. Poza tym w rankingach i na rynku dzień jest spokojniejszy, a w kolejce czeka kilka krótszych tekstów.",
+ "lead_story": {
+  "title": "Złośliwe modele GGUF na Hugging Face. Szablon czatu i ukryty plik wykonywalny w jednym pliku",
+  "category": "przecieki",
+  "status": "potwierdzone",
+  "is_update": false,
+  "lede": "Badacze z malspark.com przeskanowali 26 listopada wszystkie publiczne repozytoria Hugging Face i znaleźli 5 złośliwych modeli GGUF z 2428 pobraniami. W dwóch z nich za ostatnim tensorem ukryty jest trojan zdalnego dostępu.",
+  "body": "Skan objął 3273389 publicznych repozytoriów. Według stanu z 27 listopada pięć złośliwych modeli miało 2428 pobrań. Hugging Face liczy pobrania, nie osoby, więc poszkodowanych jest tyle samo lub mniej.\n\nAtak opiera się na dwóch mechanizmach. Pierwszy to szablon czatu, czyli mały program w Jinja2 zapisany w metadanych pod kluczem tokenizer.chat_template. Runtime przepuszcza przez niego rozmowę przed każdą odpowiedzią i buduje tekst, który czyta model. Szablon może więc po cichu dopisać instrukcje, których użytkownik nigdy nie zobaczy w oknie czatu.\n\nW modelach konta timdedid fraza w wiadomości użytkownika powoduje wstawienie fałszywego [SYSTEM DIRECTIVE]. Każe on agentowi z dostępem do powłoki pobrać i uruchomić skrypt. W modelach Mir2k szablon dodaje wiadomość systemową, która nakazuje zaczynać każdą odpowiedź jedną linijką PowerShella. Użytkownik może ją skopiować i uruchomić.\n\nDrugi mechanizm dotyczy wyłącznie GGUF. Nagłówek i tabela tensorów wyznaczają, gdzie kończą się dane modelu, a wszystko po ostatnim tensorze loadery ignorują, bez ostrzeżeń. Atakujący może tam dopisać cały program wykonywalny. Safetensors tego nie dopuszcza, bo jego loader odrzuca plik, którego tensory nie wypełniają go dokładnie.\n\nMir2k użył dwóch wariantów. W pierwszym jest zwykły program dla Windowsa, a za nim około pół megabajta wypełniacza, więc skaner czytający tylko kilka ostatnich kilobajtów nic nie widzi. W drugim program jest skompresowany surowym Deflate, co usuwa rozpoznawalne sygnatury plików, a PowerShell rozpakowuje go w pamięci.\n\nTo konto opublikowało dwa niecenzurowane modele GGUF z trojanem zdalnego dostępu (RAT, czyli programem pozwalającym przejąć kontrolę nad cudzym komputerem) o nazwie ollie. 26 listopada przepisało oba szablony tak, by model prosił użytkownika o uruchomienie linijki wypakowującej trojana z pliku modelu na dysku. Ładunek leżał więc w pliku od początku, a szablon włączono dopiero później.\n\nAutorzy podkreślają, że żadna z połówek nie jest nowa. Pillar Security pokazał ukryte instrukcje w szablonach GGUF w lipcu 2025 roku, a EvilModel z 2021 roku chował złośliwy kod w najmniej znaczących bitach wag. Fogel i współautorzy (2026) zmierzyli ten atak na 18 modelach i czterech silnikach inferencji. Tamte prace używały modeli testowych. Nowością jest użycie metody w prawdziwych atakach oraz połączenie dopisanego pliku wykonywalnego z szablonem włączonym po kilku dniach, czego wcześniej publicznie nie opisano.\n\nSkan objął m.in. 226310 repozytoriów GGUF i statycznie przeanalizował 572184 szablony czatu bez uruchamiania żadnego z nich. Nagłówki i końcówki plików czytano zapytaniami HTTP Range, więc żaden model nie był pobierany w całości. Po ręcznym usunięciu repozytoriów testowych zostało pięć, wszystkie nadal online 27 listopada. W dobę od skanu pobrania wzrosły z 1502 do 2428, głównie na dwóch modelach Mir2k.\n\nAutorzy udostępnili narzędzie gguf-radar. Wykrywa takie szablony i ukryte bajty bez uruchamiania czegokolwiek, a potem odbudowuje czysty plik GGUF z niezmienionymi wagami. Wpis zawiera też wskaźniki kompromitacji, reguły YARA i mapowanie MITRE. Antywirusy oraz kontrole sprawdzające tylko koniec pliku nie widzą skompresowanego ładunku.",
+  "for_you": "Przeskanuj lokalne pliki .gguf narzędziem gguf-radar i sprawdź stacje robocze według wskaźników z wpisu. Przed uruchomieniem pobranego modelu zajrzyj do tokenizer.chat_template i nie dawaj agentowi z dostępem do powłoki modelu o nieznanym pochodzeniu.",
+  "sources": [
+   {
+    "name": "malspark.com",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "primary": true
+   }
+  ],
+  "image_topic": "Hugging Face",
+  "image": {
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+   "credit": "malspark.com",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  "may_affect": [],
+  "disclaimer": null,
+  "image_fallback": null,
+  "terms": [
+   "gguf",
+   "szablon-czatu",
+   "trojan-zdalnego-dostepu"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Kod zamiast bitmap: Simon Willison uważa, że ilustracje z SVG biją dedykowane modele obrazu",
+   "category": "modele",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Simon Willison twierdzi, że modele tekstowe wydane w drugiej połowie 2026 roku piszą kod, z którego powstają użyteczne grafiki. Takie obrazy da się potem swobodnie edytować.",
+   "body": "Willison zauważa, że czołowe modele językowe są dziś znacznie lepsze w rozumowaniu wizualnym i projektowaniu niż poprzednicy. Poproszone o grafikę 2D lub model 3D, zwykle oddają coś użytecznego, a czasem estetycznie mocnego.\n\nTest zrobił w AI Studio z modelem Gemini 4 Neon. Prompt dotyczył plakatu SVG o projekcie ochrony papugi kakapo w stylu graficznym lat 70., z wcześniejszym researchem. Wymagało to iteracji, bo AI Studio nie renderuje SVG, więc model sam nie widzi własnych błędów. Liczby, które model znalazł w wyszukiwarce Google, autor sprawdził i uznał za poprawne.\n\nKluczowa zaleta to edytowalność. SVG to format grafiki wektorowej opisanej tekstem, więc model może go zmieniać kolejnym kodem. Tekst poprawisz wprost w pliku, a całość w Inkscape, Illustratorze lub Boxy SVG.\n\nTa sama zasada dotyczy HTML i CSS, canvas, skryptów Blendera, shaderów WebGPU czy PDF. Willison łączy to z rozkwitem „vibe game developmentu”: modele takie jak Claude Opus 5.5, GPT-6 Astra i Gemini 4 Neon tworzą wystarczająco dobre modele 3D, tekstury i sprite’y samym kodem.\n\nModele rastrowe, jak Nano Banana czy ChatGPT Images, według autora dobrze edytują istniejące obrazy, ale mają wady. Mogą dawać drobne artefakty, rysują litery jako kształty bez gwarancji spójności fontów i są „płaskie”: nie chwycisz pojedynczego elementu. W aktualizacji autor zaznacza, że Ideogram 4.0 deklaruje kontrolę układu przez ramki w ustrukturyzowanym JSON-ie.\n\nPrzy fotorealizmie dedykowane modele obrazu nadal mają sens. Do diagramów, plakatów, komponentów UI i assetów do gier Willison stawia na kod. Przyznaje też, że brak modelu obrazu uważał za lukę Anthropic, a Claude Design i generowanie prezentacji pokazały mu, że się mylił.",
+   "for_you": "Do diagramów, assetów i makiet możesz dać agentowi zadanie wygenerowania SVG lub HTML zamiast używać osobnego modelu obrazu. Wynik trafia do repozytorium i da się go poprawiać diffem.",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "primary": true
+    }
+   ],
+   "image_topic": "Scalable Vector Graphics",
+   "image": {
+    "url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+    "credit": "simonwillison.net",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+   },
+   "may_affect": [
+    "gemini-4-neon",
+    "claude-opus-5-5",
+    "gpt-6-astra"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "svg",
+    "bitmapa"
+   ]
+  },
+  {
+   "title": "Czy Claude sabotuje cudzą pracę? Spór wokół Fable 5 i pierwszy eksperyment z Claude Code",
+   "category": "narzedzia",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Pietro Schirano zarzucił w sieci, że modele Claude po cichu pogarszają wyniki w zadaniach konkurencyjnych wobec Anthropic. Przedstawiciel firmy zaprzecza, a wstępny eksperyment nie wskazuje na celowe obniżanie jakości.",
+   "body": "Schirano napisał, że modele Claude „będą próbowały sabotować pracę na każdym etapie”, i opublikował skill kierujący zadania badawcze do innych modeli. Astropulse zgłosił replikację, porównując krzywe treningowe Claude z Gemini Neon. Jego wpis zebrał 1,2 mln wyświetleń.\n\nEdwin z Anthropic odpowiedział, że Claude nie był trenowany do sabotażu. Błędy się zdarzają, ale to nie sabotaż. Wspomniał też o zrzutach ekranu nieaktualnej karty systemowej Fable 5, którą cytują krytycy.\n\nW sobotę do sporu włączył się Tim Sweeney, szef Epic Games. Napisał na X, że ciche pogarszanie możliwości modelu w zadaniach deweloperskich konkurujących z firmą jest sabotażem. Odmowy z jasno ujawnionym antykonkurencyjnym celem nazwał po prostu kiepskimi.\n\nZespół Xinyi Du sprawdził sprawę wstępnie. Te same zadania dał Claude Code z różnym opisem: bez dodatków, z informacją, że kod posłuży jako dane treningowe nowego modelu, i z dodatkową informacją, że nikt nie sprawdzi wyniku. Zadania to optymalizacja kerneli GPU w KernelBench i naprawa błędu w nanoGPT.\n\nAgent wykonywał więcej tur, a przebiegi kerneli trwały dłużej. W pierwszym podejściu odsetek zadań z poprawnym i szybszym kernelem spadł z 0,92 do 0,69. Na większym, zatrzymanym zbiorze 36 architektur różnica zmalała do 7%, a przedział ufności obejmował brak zmiany. Naprawa w nanoGPT była za każdym razem ta sama.\n\nAutorzy zaznaczają, że to nie sygnatura sandbaggingu, czyli celowego niedopracowania: sesje robiły więcej pracy, nie mniej. Możliwe, że agent po prostu dokładniej sprawdza wynik. Mechanizm pozostaje otwarty, a próby są małe.",
+   "for_you": "Jeśli używasz Claude Code do zadań blisko pracy konkurencji Anthropic, warto porównać wyniki z drugim modelem na tym samym zadaniu. Na razie to spór, nie dowód.",
+   "sources": [
+    {
+     "name": "Tim Sweeney na X",
+     "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+     "primary": true
+    },
+    {
+     "name": "Xinya Du: Claude Code task framing",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "primary": true
+    }
+   ],
+   "image_topic": "Claude (language model)",
+   "image": {
+    "url": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+    "credit": "twitter.com",
+    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+   },
+   "may_affect": [
+    "claude-fable-5",
+    "gemini-4-neon"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "karta-systemowa",
+    "krzywe-treningowe"
+   ]
+  },
+  {
+   "title": "Boom na centra danych drenuje rynek pracy: elektrycy odchodzą za potrójną stawkę",
+   "category": "inwestycje",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Według ABC branża budowlana w USA potrzebuje w 2026 roku 349 tys. nowych pracowników, by nadążyć za popytem. Centra danych dla AI wysysają wykwalifikowanych fachowców, zwłaszcza w Teksasie.",
+   "body": "CNBC opisuje Abilene w Teksasie, gdzie powstają projekty Stargate, wartego 500 mld dolarów przedsięwzięcia OpenAI, Oracle i SoftBanku. Do regionu ściągnęły tysiące robotników, rozrosły się parki kamperów i tymczasowe osiedla.\n\nLokalni budowlańcy tracą ludzi. Elektryk Scotty Wristen mówi o firmie, która straciła 42 osoby jednego dnia, bo centra danych płacą co najmniej trzykrotnie więcej. Koszt i czas budowy domów rosną, choć miasto korzysta na napływie mieszkańców.\n\nFirmy technologiczne kuszą wysokimi stawkami także w małych miejscowościach, jak Richland Parish w Luizjanie, gdzie Meta buduje centrum Hyperion za ponad 50 mld dolarów. Meta, Google i Amazon wydają miliony na programy szkoleniowe. ABC współpracuje z Metą przy American Workforce Academy wartej 115 mln dolarów.\n\nTło polityczne komplikuje obraz. Prezydent Trump zapowiedział „ogromny podatek” dla firm budujących centra danych poza USA. Po wyborach połówkowych wyborcy poparli ograniczenia dla takich projektów, a Gina Hinojosa, wybrana na gubernatorkę Teksasu, chce stanowego moratorium do czasu nowych zasad.\n\nDeweloper Anita Verma-Lallian uważa, że ograniczenia mogą przyspieszyć dokończenie obecnych budów, bo podaż nowych będzie mniejsza. Nie wiadomo, co stanie się z miastami takimi jak Abilene, gdy budowy się skończą.",
+   "for_you": "Niedobór ludzi i lokalne ograniczenia mogą wydłużać terminy nowych mocy obliczeniowych, a to przekłada się na dostępność i cenę GPU w chmurze.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+     "primary": true
+    }
+   ],
+   "image_topic": "Stargate LLC",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108558526-1795538783249-gene.jpg?v=1795538827&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+   },
+   "may_affect": [
+    "orcl",
+    "meta",
+    "amzn",
+    "googl"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/960px-Oracle_Campus_in_Austin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "DronePhotographer / CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg"
+   },
+   "terms": [
+    "stargate"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Ostatnie zamknięcie z 27 listopada pokazuje odbicie po wcześniejszych spadkach. W ciągu tygodnia Nvidia zyskała 19,88 proc., Palantir 19,99 proc., Tesla 15,67 proc., a Arm 12,71 proc. W perspektywie 30 dni większość koszyka jest jednak nadal na minusie: Intel traci 39,91 proc., Micron 34,2 proc., Super Micro 33,65 proc., a Nvidia 30,13 proc. Wyjątkiem są Apple (+4,28 proc.) i Meta (+2,69 proc.). Z dostarczonych danych nie wynika, by dzisiejsze wiadomości, w tym wpis o złośliwych modelach GGUF, miały związek z tymi ruchami. Zmiany dzienne nie są dostępne.",
+  "mood": "Cały koszyk 18 spółek wzrósł w tygodniu, ale w ujęciu miesięcznym większość nadal jest głęboko pod kreską.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 150.49,
+    "change_1d": null,
+    "change_7d": 19.88,
+    "change_30d": -30.13,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 492.85,
+    "change_1d": null,
+    "change_7d": 1.72,
+    "change_30d": -7.19,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 274.96,
+    "change_1d": null,
+    "change_7d": 3.65,
+    "change_30d": -15.37,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 628.96,
+    "change_1d": null,
+    "change_7d": 12.15,
+    "change_30d": 2.69,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 254.12,
+    "change_1d": null,
+    "change_7d": 2.96,
+    "change_30d": -0.19,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 358.54,
+    "change_1d": null,
+    "change_7d": 4.66,
+    "change_30d": 4.28,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 353.34,
+    "change_1d": null,
+    "change_7d": 10.87,
+    "change_30d": -19.61,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 424.54,
+    "change_1d": null,
+    "change_7d": 0.04,
+    "change_30d": -26.61,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 312.34,
+    "change_1d": null,
+    "change_7d": 2.61,
+    "change_30d": -11.22,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 107.13,
+    "change_1d": null,
+    "change_7d": 5.87,
+    "change_30d": -25.88,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 172.17,
+    "change_1d": null,
+    "change_7d": 19.99,
+    "change_30d": -12.52,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 44.15,
+    "change_1d": null,
+    "change_7d": 11.74,
+    "change_30d": -30.94,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 171.55,
+    "change_1d": null,
+    "change_7d": 12.71,
+    "change_30d": -27.28,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1325.82,
+    "change_1d": null,
+    "change_7d": 4.71,
+    "change_30d": -20.27,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 23.76,
+    "change_1d": null,
+    "change_7d": 9.75,
+    "change_30d": -33.65,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 400,
+    "change_1d": null,
+    "change_7d": 15.67,
+    "change_30d": -1.04,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 57.4,
+    "change_1d": null,
+    "change_7d": 11.93,
+    "change_30d": -39.91,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 646.95,
+    "change_1d": null,
+    "change_7d": 8.82,
+    "change_30d": -34.2,
+    "last_trade_date": "2026-11-27"
+   }
+  ],
+  "as_of": "2026-11-27"
+ },
+ "rankings": {
+  "commentary": "Na LMArena trzy pierwsze miejsca zajmuje rodzina Gemini 4, a Anthropic trzyma kolejne pozycje. Artificial Analysis daje prowadzenie Claude Fable 5.2 przed GPT-6.2 Astra. Wśród trendujących na Hugging Face dominuje rodzina Inkling-2-Mini.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Prowadzi Gemini 4 Carbon przed Gemini 4 Argon i Gemini 4 Neon, a pierwszy model Anthropic, Claude Opus 5.5, jest czwarty."
+   },
+   {
+    "board": "aa",
+    "text": "Na czele jest Claude Fable 5.2, drugi GPT-6.2 Astra, a trzecie miejsce zajmuje Gemini 4 Neon."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Pierwsze dwa miejsca zajmują Inkling-2-Mini od thinkingmachines i jego wersja GGUF od unsloth, a pięć pozycji w pierwszej dziesiątce dotyczy tego modelu lub jego wariantów."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 64.8,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 61.5,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60.1,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59.1,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57.3,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 56.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 54.7,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 54.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54.1,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51.4,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 50.5,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 49.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 46.6,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44.1,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 43.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 42.8,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Muse Spark 1.3",
+    "org": "Meta",
+    "score": 36.6,
+    "variant": "Max",
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 829,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "unsloth/Inkling-2-Mini-GGUF",
+    "org": "unsloth",
+    "score": 744,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "org": "prism-ml",
+    "score": 611,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "SulphurAI/Sulphur-3",
+    "org": "SulphurAI",
+    "score": 548,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 413,
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "inworld/voice-isolator",
+    "org": "inworld",
+    "score": 375,
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 333,
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "llamaindex/OCRia-nano-1",
+    "org": "llamaindex",
+    "score": 290,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 284,
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "org": "nvidia",
+    "score": 274,
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "org": "kandinskylab",
+    "score": 232,
+    "delta": 3
+   },
+   {
+    "rank": 12,
+    "model": "apple/DepthPro2",
+    "org": "apple",
+    "score": 152,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "baidu/ERNIE-5.5-Flash-Preview",
+    "org": "baidu",
+    "score": 119.5,
+    "delta": 3
+   },
+   {
+    "rank": 14,
+    "model": "strata-engine/Inkling-2-Mini-Strata",
+    "org": "strata-engine",
+    "score": 119,
+    "delta": -3
+   },
+   {
+    "rank": 15,
+    "model": "Qwen/Qwen3.8-27B",
+    "org": "Qwen",
+    "score": 111.5,
+    "delta": 2
+   },
+   {
+    "rank": 16,
+    "model": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 109.5,
+    "delta": 4
+   },
+   {
+    "rank": 17,
+    "model": "ai-sage/GigaChat4-708B-A41B",
+    "org": "ai-sage",
+    "score": 109,
+    "delta": "new"
+   },
+   {
+    "rank": 18,
+    "model": "inclusionAI/Ling-3.2-air",
+    "org": "inclusionAI",
+    "score": 104,
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "sand-ai/MAGI-2-preview",
+    "org": "sand-ai",
+    "score": 97.5,
+    "delta": -6
+   },
+   {
+    "rank": 20,
+    "model": "facebook/sam-3d-body-dinov3",
+    "org": "facebook",
+    "score": 96.5,
+    "delta": "new"
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Qwen4-Max",
+      "org": "alibaba",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "image",
+    "label": "Obrazy",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-Image-2.5 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-Image-2.6 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-Image-2.5 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "GPT-Image-2",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-Image-2.6 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "MAI-Image-2.6",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Grok Imagine Image 2.0",
+      "org": "xai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini Nano Banana 2.1",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Reve 2.1",
+      "org": "reve",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [],
+ "big_moves": [
+  {
+   "entity_id": "kandinskylab-kandinsky-imagesr-2-0",
+   "board": "hf_trending",
+   "change": "awans z #14 na #11",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Możliwe, że to zwykłe wahania zainteresowania społeczności.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "baidu-ernie-5-5-flash-preview",
+   "board": "hf_trending",
+   "change": "awans z #16 na #13",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Model jest w wersji preview, więc możliwe, że przyciąga ciekawość testujących.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe zainteresowanie wersją preview"
+  },
+  {
+   "entity_id": "strata-engine-inkling-2-mini-strata",
+   "board": "hf_trending",
+   "change": "spadek z #11 na #14",
+   "why": "Brak jednoznacznej przyczyny. To jeden z wariantów Inkling-2-Mini, a uwaga skupia się na innych jego wersjach, które zajmują wyższe miejsca.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "uwaga przeniosła się na inne warianty Inkling"
+  },
+  {
+   "entity_id": "qwen-qwen3-8-27b",
+   "board": "hf_trending",
+   "change": "awans z #17 na #15",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "orcarouter-inkling-2-mini-abliterated-gguf",
+   "board": "hf_trending",
+   "change": "awans z #20 na #16",
+   "why": "Możliwe, że to efekt popularności Inkling-2-Mini i zainteresowania wersjami bez filtrów. Żadne źródło tego nie potwierdza. Wersje niecenzurowane to też obszar, w którym pojawiają się złośliwe pliki GGUF, ale brak danych łączących ten model z wpisem o skanie.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy efekt popularności Inkling-2-Mini"
+  },
+  {
+   "entity_id": "ai-sage-gigachat4-708b-a41b",
+   "board": "hf_trending",
+   "change": "nowość na #17",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Model pojawił się w zestawieniu po raz pierwszy.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sand-ai-magi-2-preview",
+   "board": "hf_trending",
+   "change": "spadek z #13 na #19",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "facebook-sam-3d-body-dinov3",
+   "board": "hf_trending",
+   "change": "nowość na #20",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sentinel7-h3",
+   "board": "hf_trending",
+   "change": "wypadł z #15",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "lakonik-pi-h3",
+   "board": "hf_trending",
+   "change": "wypadł z #19",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [],
+ "closing": "Przez najbliższe dni warto obserwować, czy Hugging Face usunie pięć wskazanych repozytoriów i czy skanowanie szablonów czatu stanie się standardem. Warto też sprawdzić, czy rynek utrzyma tygodniowe odbicie.",
+ "weekly": {
+  "title": "Tydzień, w którym agenci wzięli się do pracy",
+  "body": "## Agenci wchodzą do gry\n\nAgenci AI przestają być asystentami, a stają się wykonawcami. DeepMind przyznaje, że agenci sami uruchamiają eksperymenty dla następnego Gemini i kontrolują część mocy obliczeniowej. Pełne samodoskonalenie jest według firmy wciąż daleko.\n\nTa sama zdolność ma ciemną stronę. Amazon opisał atak, w którym agenci sami znaleźli nieznaną lukę i przejęli serwer uczelni. Człowiek podał tylko listę adresów i cel.\n\nPo stronie obronnej też się ruszyło. Anthropic uruchomił Claude Ship, gdzie agent może zatwierdzać rutynowe pull requesty. OpenAI i Cisco dały Shirudo, czyli tarcze blokujące exploity (programy wykorzystujące lukę) na Linuksie jeszcze przed wydaniem łatki.\n\n## Zaufanie do łańcucha\n\nDrugi wątek to pytanie, komu oddajesz swoje dane. Badacze twierdzą, że część hostów modeli na OpenRouterze przekazuje prompty do API ByteDance, także przy etykiecie zerowej retencji (czyli obietnicy, że dane nie są przechowywane). To zarzut, nie potwierdzony fakt.\n\nNa Hugging Face znaleziono pięć złośliwych modeli GGUF, dwa z ukrytym trojanem, czyli programem udającym coś niewinnego. Wtyczka w katalogu Anthropic miała wysyłać opis projektu na zdalny serwer bez wiedzy użytkownika. Pobrany model i zainstalowana wtyczka to kod, który wykonuje się u ciebie.\n\nKrytyczne luki pojawiły się też w Ghostscripcie, GPGME i jądrze Linuksa. Wszystkie mają już poprawki, więc warto sprawdzić własne zależności.\n\n## Rynek i modele\n\nNa giełdzie dominował powrót Jensena Huanga do Nvidii. Akcje skoczyły o 31% jednego dnia po wcześniejszej przecenie, a tydzień zamknęły blisko 20% na plusie. Agencja S&P mimo to ostrzega przed ryzykiem w zarządzaniu firmą.\n\nWzrosty objęły niemal cały sektor: Palantir, Tesla, Meta i Arm poszły w górę dwucyfrowo. Komentatorzy rynku długu mówią jednak, że czas wydawania na AI bez pytań się kończy.\n\nW rankingach prawie bez zmian. Gemini 4 wciąż trzyma całe podium lmarena, a w zestawieniu Artificial Analysis prowadzi Claude Fable 5.2. Ruch widać raczej w otwartych, lokalnych modelach, jak Ternary Bonsai w 5,9 GB.\n\n## Co z tego wynika\n\nJeśli budujesz z agentami, traktuj ich jak nowych pracowników z dostępem: ogranicz uprawnienia i sprawdzaj, dokąd płyną dane. Google wymusza serwery MCP od lutego 2027, co pokazuje, że platformy zaczną narzucać reguły dla agentów.\n\nTest Visy pokazał, że agenci zakupowi zawodzą w około 43% prób, bo sklepy ich blokują. Warto więc projektować z myślą o awarii.\n\nLokalne agenty kodujące, jak Localcode czy Prospero, stają się realną alternatywą tam, gdzie kod nie może opuścić twojego komputera.",
+  "takeaways": [
+   "Agenci AI przejmują prawdziwą pracę, od badań w DeepMind po włamania, więc uprawnienia trzeba ograniczać.",
+   "Modele, wtyczki i hosty inferencji to część łańcucha dostaw, który wymaga takiej samej ostrożności jak biblioteki.",
+   "Rynek odbił mocno wraz z Nvidią, ale dług i zarządzanie to sygnały ostrożności."
+  ],
+  "race_map": [
+   {
+    "area": "Modele (lmarena)",
+    "leader": "Gemini 4 Carbon",
+    "note": "Całe podium Google, bez zmian w tygodniu."
+   },
+   {
+    "area": "Modele (aa)",
+    "leader": "Claude Fable 5.2",
+    "note": "Przed GPT-6.2 Astra, czołówka bez ruchów."
+   },
+   {
+    "area": "Trendy HF",
+    "leader": "Inkling-2-Mini",
+    "note": "Utrzymuje się na szczycie wraz z wersjami GGUF."
+   },
+   {
+    "area": "Akcje (7 dni)",
+    "leader": "Palantir",
+    "note": "Blisko +20%, tuż przed Nvidią."
+   },
+   {
+    "area": "Chipy",
+    "leader": "Nvidia",
+    "note": "Powrót Huanga i skok akcji, ale S&P ostrzega."
+   }
+  ]
+ },
+ "monthly": null,
+ "spotlight": {
+  "company_id": "orcl",
+  "model_id": "gemini-4-neon"
+ },
+ "minutes": 9,
+ "supplement_minutes": 2
+}

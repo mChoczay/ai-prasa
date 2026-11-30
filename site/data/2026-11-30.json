@@ -1,0 +1,1131 @@
+{
+ "date": "2026-11-30",
+ "edition": "daily",
+ "generated_at": "2026-11-30T04:32:42.394Z",
+ "quiet_day": false,
+ "greeting": "Dzień dobry. Kiedy pracowałeś, najwięcej działo się wokół Nvidii i chipów, ale zacznijmy od czegoś, co zmienia koszt każdej wygenerowanej odpowiedzi: nowej metody przyspieszania generowania tekstu.",
+ "lead_story": {
+  "title": "Floodgates: pętlowe modele generują tekst nawet 7,5 raza szybciej bez zmiany wyniku",
+  "category": "modele",
+  "status": "potwierdzone",
+  "is_update": true,
+  "lede": "Pięciu badaczy opisało na arXiv metodę Floodgates, która według nich przyspiesza generowanie tekstu w modelach pętlowych nawet 7,5 raza. Wynik pozostaje taki sam jak przy zwykłym dekodowaniu.",
+  "body": "Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim i Antoine Bosselut opublikowali w arXiv pracę „Looped Models are Fast Multi-Token Predictors”. Dotyczy ona modeli pętlowych, czyli takich, które ten sam zestaw warstw przechodzą wielokrotnie. Liczbę przejść można zmieniać: im więcej pętli, tym więcej obliczeń na jeden token, a liczba unikalnych parametrów się nie zmienia.\n\nTę cechę wykorzystywano już w dekodowaniu spekulatywnym. Szybki „szkicownik” proponuje w nim kilka kolejnych tokenów, a pełny model je weryfikuje i odrzuca błędne. Tutaj szkicownikiem są płytkie pętle modelu, a weryfikatorem jego głębokie pętle, więc nie trzeba trzymać osobnego, mniejszego modelu.\n\nAutorzy pokazują, że płytkie pętle potrafią przewidywać kilka kolejnych tokenów naraz. Na tym opiera się Floodgates: do sekwencji dodawany jest blok tokenów-masek, a LoRA, czyli dotrenowanie niewielkiej liczby dodatkowych wag, uczy model wypełniać je równolegle jako szkic.\n\nTesty objęły siedem modeli i pięć benchmarków, różne rozmiary batcha oraz dekodowanie zachłanne i próbkowane. Według autorów w większości przypadków Floodgates jest najszybszą metodą dekodowania bezstratnego, czyli takiego, które nie zmienia rozkładu wyjścia. Maksymalne przyspieszenie to 7,5x; to wartość szczytowa, więc typowy zysk będzie niższy.\n\nZysk bierze się według analizy autorów z treningu na wszystkich głębokościach pętli. Płytki szkicownik korzysta też z obliczeń pełnej głębokości, bo dostaje cache prefiksu policzony wcześniej podczas weryfikacji.\n\nMetoda dotyczy tylko modeli pętlowych. Zwykłe transformery o stałej liczbie warstw nie mają płytkich pętli, więc bez zmiany architektury nie skorzystają. Takie modele pojawiają się jednak coraz częściej, na przykład GLM-5.4 z pętlą warstw.\n\nW opisie pracy nie ma informacji o publicznym kodzie ani wagach. Nie wiadomo, kiedy da się to sprawdzić na własnym sprzęcie i czy popularne silniki inferencji dodadzą obsługę.",
+  "for_you": "Jeśli serwujesz modele pętlowe, to kandydat do testu na własnych obciążeniach, zwłaszcza przy różnych rozmiarach batcha. Poczekaj na kod i niezależne pomiary, bo 7,5x to najlepszy wynik z pracy.",
+  "sources": [
+   {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "primary": true
+   }
+  ],
+  "image_topic": "Speculative decoding",
+  "image": {
+   "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "credit": "arxiv.org",
+   "link": "https://arxiv.org/abs/2611.33896"
+  },
+  "may_affect": [],
+  "disclaimer": null,
+  "image_fallback": null,
+  "terms": [
+   "petlowe-modele",
+   "floodgates"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Nowe limity na chipy Nvidii uderzają w chińskie laboratoria. Dystans do USA może wzrosnąć",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Amerykańskie biuro BIS wprowadziło w listopadzie regułę, która ma odciąć chińskie firmy od chipów Nvidii w centrach danych poza Chinami. Analitycy cytowani przez CNBC spodziewają się, że dystans Chin do USA wzrośnie w 2027 roku.",
+   "body": "BIS, czyli Biuro Przemysłu i Bezpieczeństwa w Departamencie Handlu USA, zamyka furtkę, z której korzystały chińskie laboratoria: wynajmowanie mocy Nvidii w centrach danych poza Chinami, głównie w Azji Południowo-Wschodniej.\n\nNeocloudy, czyli młodzi dostawcy GPU w chmurze, usłyszały według CNBC, że nie kupią chipów Nvidii, jeśli część mocy trafi do chińskich klientów. Financial Times pisze, że Nvidia kazała dostawcom wstrzymać wysyłki serwerów do czterech krajów regionu.\n\nSkutki już widać. Reuters, powołując się na osoby znające sprawę, podaje, że Z.AI spóźnia się z kolejnym flagowym modelem, a Moonshot spodziewa się dłuższych cykli prac.\n\nNick Patience z Futurum Group uważa, że najmocniej ucierpią treningi na największą skalę, na przykład planowany przez Z.ai model o 3 bilionach parametrów. Mniejsze modele z otwartymi wagami, w których Chińczycy są najsilniejsi, ucierpią mniej, bo na ich trening wystarczy moc w kraju.\n\nDochodzi drugi czynnik: OpenAI i Anthropic ograniczają destylację, czyli uczenie modelu na odpowiedziach mocniejszego modelu. Według Patience'a, jeśli te środki zadziałają, mniejsze modele stracą nauczycieli, a ich postęp może zwolnić w 2027 roku.\n\nNeil Shah z Counterpoint Research mówi, że uruchamianie modeli nie będzie problemem. Kłopot dotyczy treningu modeli multimodalnych i agentowych, który wymaga dziesiątek tysięcy połączonych GPU z pamięcią HBM, czyli szybką pamięcią montowaną obok układu. Najpierw odczują to mniejsze firmy, takie jak Moonshot i Z.AI, bo Alibaba, Tencent i ByteDance mają zapasy GPU i własne chipy.\n\nPatience oczekuje, że przewaga USA będzie rosła, dopóki chipy Huawei i innych krajowych producentów nie pojawią się w dużych ilościach. Warto obserwować, czy chińskie laboratoria utrzymają tempo publikowania otwartych modeli.",
+   "for_you": "Chińskie otwarte modele, z których możesz korzystać, według analityków pozostaną konkurencyjne cenowo, ale tempo ich kolejnych generacji może zwolnić.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Nvidia",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+   },
+   "may_affect": [
+    "nvda",
+    "smci"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "bis",
+    "neocloud"
+   ]
+  },
+  {
+   "title": "Huang zeznaje w Kongresie. Zamknięta sesja we wtorek, publiczne przesłuchanie w czwartek",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Jensen Huang stawi się w tym tygodniu przed obiema izbami Kongresu: we wtorek na zamkniętej sesji, w czwartek na jawnym przesłuchaniu Senatu. Pytania mają dotyczyć sprzedaży chipów pośrednikom i kontaktów z osobą podejrzewaną o szpiegostwo.",
+   "body": "We wtorek Huanga przesłuchają zamknięte sesje trzech komisji Izby Reprezentantów, w tym komisji wywiadu i spraw zagranicznych. Według The Verge ma odpowiadać na pytania o relację z Alice Huang, podejrzewaną o szpiegostwo na rzecz Chin, oraz o sprzedaż chipów pośrednikom, którzy mogli je przemycać do Chin.\n\nW środę zamkniętą sesję przejdzie radca prawny Nvidii Tim Teter. W czwartek Huang stanie przed Senacką Komisją Bankową na posiedzeniu publicznym.\n\nTemat nie zniknie po tym tygodniu. Demokraci w Izbie i lider mniejszości w Senacie Chuck Schumer dali do zrozumienia, że nie odpuszczą. Sceptycyzm wobec powrotu Huanga na stanowisko szefa i rzekomego nacisku prezydenta Trumpa w tej sprawie wyrażają także republikanie.\n\nWarto śledzić czwartkowe przesłuchanie, bo jest jawne i to ono pokaże, jak Nvidia tłumaczy swoje zasady sprzedaży pośrednikom.",
+   "for_you": "Wynik przesłuchań może wpłynąć na zasady zakupu GPU przez pośredników i dostawców chmury, z których korzystasz.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+     "primary": false
+    }
+   ],
+   "image_topic": "Jensen Huang",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+   },
+   "may_affect": [
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "zamknieta-sesja"
+   ]
+  },
+  {
+   "title": "Cztery sprawy federalne: chipy i serwery za 974 mln dolarów trafiły do Chin tą samą trasą",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Prokuratorzy od listopada 2025 oskarżyli jedenaście osób o przemyt chipów Nvidii, a w aktach wymieniono około 974 mln dolarów sprzętu. Schemat jest za każdym razem podobny.",
+   "body": "Według ailately.com firma przykrywka kupuje sprzęt, sfałszowane dokumenty ukrywają prawdziwego odbiorcę, a pośrednik w Azji Południowo-Wschodniej kieruje paczki do Chin. Ustawa Export Control Reform Act, regulująca kontrolę eksportu, przewiduje za takie naruszenia do 20 lat więzienia.\n\nNajstarsza sprawa dotyczy firmy z Tampy, udającej biuro nieruchomości. Wysłała ona 400 chipów A100 przez Malezję i Tajlandię, a agenci przechwycili kolejną partię 50 chipów H200. Hao Global z Teksasu wysyłała H100 i H200 jako moduły adapterów, na kwotę 160 mln dolarów.\n\nNajwiększa jest sprawa związana z Super Micro. Trzech mężczyzn miało sprzedać serwery za 2,5 mld dolarów firmie pośredniczącej w Azji, a ta przekazała do Chin sprzęt za 510 mln dolarów, z chipami B200 i H200. Willy Sun przyznał się do winy w październiku 2026. Super Micro odcięło się od tych działań, a Nvidia twierdzi, że mechanizmy egzekwowania są skuteczne.\n\nNajnowsza sprawa, z 1 października 2026, dotyczy kalifornijskiego reselera i serwerów wysyłanych z Los Angeles przez Kuala Lumpur, łącznie na 300 mln dolarów.\n\nAnalityk Jack Burnham z Foundation for Defense of Democracies ocenia, że egzekwowanie przepisów przegrywa wyścig z branżą. Według źródła agencje wydały w 2025 roku 122 mln dolarów na kontrolę eksportu.",
+   "for_you": "Jeśli Twoja firma kupuje GPU lub serwery przez pośrednika, zapytaj o jego licencje eksportowe i o końcowego odbiorcę. Sam podpisany formularz zgodności to za mało.",
+   "sources": [
+    {
+     "name": "ailately.com",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "primary": false
+    }
+   ],
+   "image_topic": "Supermicro",
+   "image": {
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
+    "credit": "ailately.com",
+    "link": "https://ailately.com/articles/chip-smuggling-route-to-china"
+   },
+   "may_affect": [
+    "nvda",
+    "smci"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "export-control-reform-act",
+    "h200"
+   ]
+  },
+  {
+   "title": "TrojanMaxxing: agent AI wstawia tylny wchód do modelu wizyjnego bez treningu",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Badacze użyli agentów Claude Opus 5.5 i Mythos 5.2, by edytować wagi modeli wizyjno-językowych i dodać backdoor bez treningu. Skuteczność ataku wyniosła według autorów 78-100% w zależności od zadania.",
+   "body": "Artykuł opisuje strategię nazwaną TrojanMaxxing. Opiera się na programowaniu w przestrzeni wag: LLM na podstawie celu opisanego słowami sam ogląda wagi innej sieci i je edytuje, bez optymalizacji gradientowej.\n\nBackdoor to ukryte zachowanie modelu, uruchamiane przez specjalny wyzwalacz. Tu agenci sami przeglądali wagi, wprowadzali punktowe zmiany i projektowali niewidoczny dla oka wizualny wyzwalacz.\n\nAutorzy podają skuteczność ataku 93-100% w moderacji treści i 78-100% w rozpoznawaniu tekstu (OCR), przy zachowanej dokładności modelu na czystych danych. Ich główny wniosek: backdoor można wstrzyknąć bez treningu, po prostu prosząc o to agenta.\n\nPraca ma 14 stron i została zgłoszona do arXiv 20 listopada. Nie wiadomo jeszcze, czy istnieją skuteczne metody wykrywania takich zmian w wagach.",
+   "for_you": "Wagi pobrane z nieznanych źródeł warto traktować jak kod wykonywalny: weryfikuj pochodzenie i nie ufaj samym wynikom na czystych benchmarkach.",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.27425",
+     "primary": true
+    }
+   ],
+   "image_topic": "Backdoor (computing)",
+   "image": {
+    "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "credit": "arxiv.org",
+    "link": "https://arxiv.org/abs/2611.27425"
+   },
+   "may_affect": [
+    "claude-opus-5-5"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "backdoor",
+    "wagi-modelu"
+   ]
+  },
+  {
+   "title": "Simon Willison u Lenny'ego: kodowanie się zmienia, ale inżynierowie nadal są potrzebni",
+   "category": "inne",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Simon Willison wystąpił po raz drugi w podcaście Lenny'ego Rachitsky'ego. Mówił o zmianach w inżynierii oprogramowania po roku masowego użycia agentów kodujących.",
+   "body": "Na pytanie, czy nadal będą potrzebni doświadczeni inżynierowie, Willison odpowiada twierdząco. Zrozumienie, co da się zbudować i co warto budować, kompromisy, wydajność i bezpieczeństwo pozostają zadaniami inżynierów.\n\nJego zdaniem zanika tylko jedna umiejętność: ręczne wpisywanie kodu. Przyznaje, że dla wielu osób było to ulubioną częścią pracy.\n\nWillison dodaje, że właśnie dzięki umiejętnościom inżynierskim tak szybko steruje agentami. Trudno mu wyobrazić sobie przyszłość, w której osoba bez wiedzy technicznej tworzy oprogramowanie dobre także dla innych użytkowników, a nie tylko do własnego użytku.\n\nRozmowa nagrana 16 listopada jest dostępna na YouTube. Autor dołączył też indeks tematów przygotowany z pomocą Claude'a.",
+   "for_you": "Warto odsłuchać dla perspektywy praktyka na to, które kompetencje zyskują na wartości, gdy agenci piszą kod.",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+     "primary": true
+    }
+   ],
+   "image_topic": "Simon Willison",
+   "image": {
+    "url": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+    "credit": "simonwillison.net",
+    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null
+  }
+ ],
+ "market": {
+  "commentary": "Ostatnie zamknięcie z 27 listopada pokazuje silne odbicie tygodniowe w całym koszyku. Nvidia i Palantir zyskały po około 20% w siedem dni, Meta 12%, Tesla 16%, a Arm, TSMC, CoreWeave i Intel po 11-13%. Mimo to w skali 30 dni większość spółek jest nadal na wyraźnym minusie: Intel traci około 40%, Micron 34%, Super Micro 34%, a Nvidia 30%. Z nowości, którym towarzyszy temat chipów, są nowe limity BIS na eksport chipów Nvidii i zeznania Jensena Huanga w Kongresie. Żadne źródło nie łączy jednak bezpośrednio tych ruchów z konkretnymi wydarzeniami. Dane 1-dniowe nie są dostępne.",
+  "mood": "Po tygodniu mocnych wzrostów cały koszyk jest na plusie, choć miesięczny bilans większości spółek pozostaje ujemny.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 150.49,
+    "change_1d": null,
+    "change_7d": 19.88,
+    "change_30d": -30.13,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 492.85,
+    "change_1d": null,
+    "change_7d": 1.72,
+    "change_30d": -7.19,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 274.96,
+    "change_1d": null,
+    "change_7d": 3.65,
+    "change_30d": -15.37,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 628.96,
+    "change_1d": null,
+    "change_7d": 12.15,
+    "change_30d": 2.69,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 254.12,
+    "change_1d": null,
+    "change_7d": 2.96,
+    "change_30d": -0.19,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 358.54,
+    "change_1d": null,
+    "change_7d": 4.66,
+    "change_30d": 4.28,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 353.34,
+    "change_1d": null,
+    "change_7d": 10.87,
+    "change_30d": -19.61,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 424.54,
+    "change_1d": null,
+    "change_7d": 0.04,
+    "change_30d": -26.61,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 312.34,
+    "change_1d": null,
+    "change_7d": 2.61,
+    "change_30d": -11.22,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 107.13,
+    "change_1d": null,
+    "change_7d": 5.87,
+    "change_30d": -25.88,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 172.17,
+    "change_1d": null,
+    "change_7d": 19.99,
+    "change_30d": -12.52,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 44.15,
+    "change_1d": null,
+    "change_7d": 11.74,
+    "change_30d": -30.94,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 171.55,
+    "change_1d": null,
+    "change_7d": 12.71,
+    "change_30d": -27.28,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1325.82,
+    "change_1d": null,
+    "change_7d": 4.71,
+    "change_30d": -20.27,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 23.76,
+    "change_1d": null,
+    "change_7d": 9.75,
+    "change_30d": -33.65,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 400,
+    "change_1d": null,
+    "change_7d": 15.67,
+    "change_30d": -1.04,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 57.4,
+    "change_1d": null,
+    "change_7d": 11.93,
+    "change_30d": -39.91,
+    "last_trade_date": "2026-11-27"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 646.95,
+    "change_1d": null,
+    "change_7d": 8.82,
+    "change_30d": -34.2,
+    "last_trade_date": "2026-11-27"
+   }
+  ],
+  "as_of": "2026-11-27"
+ },
+ "rankings": {
+  "commentary": "Na LMArena pierwszą trójkę zajmują modele Gemini 4, a Anthropic i Meta są dalej. W Artificial Analysis prowadzi Claude Fable 5.2, przed GPT-6.2 Astra. Na Hugging Face dominują warianty Inkling-2-Mini.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Pierwsze trzy miejsca zajmują Gemini 4 Carbon, Argon i Neon, a najlepszy model Anthropic to Claude Opus 5.5 na czwartym."
+   },
+   {
+    "board": "aa",
+    "text": "Prowadzi Claude Fable 5.2, drugi jest GPT-6.2 Astra, a trzecie miejsce zajmuje Gemini 4 Neon."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Na czele jest Inkling-2-Mini od thinkingmachines, a wokół niego wiele kwantyzacji i wariantów społeczności."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 64.8,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 61.5,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60.1,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59.1,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57.3,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 56.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 54.7,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 54.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54.1,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51.4,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 50.5,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 49.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 46.6,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44.1,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 43.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 42.8,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Muse Spark 1.3",
+    "org": "Meta",
+    "score": 36.6,
+    "variant": "Max",
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 1313,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "org": "prism-ml",
+    "score": 719,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "unsloth/Inkling-2-Mini-GGUF",
+    "org": "unsloth",
+    "score": 585,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "SulphurAI/Sulphur-3",
+    "org": "SulphurAI",
+    "score": 514,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 342,
+    "delta": 2
+   },
+   {
+    "rank": 6,
+    "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "org": "kandinskylab",
+    "score": 329,
+    "delta": 5
+   },
+   {
+    "rank": 7,
+    "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 322,
+    "delta": 2
+   },
+   {
+    "rank": 8,
+    "model": "llamaindex/OCRia-nano-1",
+    "org": "llamaindex",
+    "score": 312,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 296.79999999999995,
+    "delta": -4
+   },
+   {
+    "rank": 10,
+    "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "org": "nvidia",
+    "score": 149.5,
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "inworld/voice-isolator",
+    "org": "inworld",
+    "score": 142.5,
+    "delta": -5
+   },
+   {
+    "rank": 12,
+    "model": "baidu/ERNIE-5.5-Flash-Preview",
+    "org": "baidu",
+    "score": 126.5,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "apple/DepthPro2",
+    "org": "apple",
+    "score": 122,
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 116.5,
+    "delta": 2
+   },
+   {
+    "rank": 15,
+    "model": "inclusionAI/Ling-3.2-air",
+    "org": "inclusionAI",
+    "score": 111.5,
+    "delta": 3
+   },
+   {
+    "rank": 16,
+    "model": "strata-engine/Inkling-2-Mini-Strata",
+    "org": "strata-engine",
+    "score": 109.5,
+    "delta": -2
+   },
+   {
+    "rank": 17,
+    "model": "Qwen/Qwen3.8-27B",
+    "org": "Qwen",
+    "score": 106.5,
+    "delta": -2
+   },
+   {
+    "rank": 18,
+    "model": "sand-ai/MAGI-2-preview",
+    "org": "sand-ai",
+    "score": 106,
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "inclusionAI/Ming-Image-0.2-Design",
+    "org": "inclusionAI",
+    "score": 94,
+    "delta": "new"
+   },
+   {
+    "rank": 20,
+    "model": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "org": "nari-labs",
+    "score": 92.5,
+    "delta": "new"
+   }
+  ],
+  "areas": [
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [
+  {
+   "title": "Nvidia ma ciąć podaż kart gamingowych o kolejne 20-30% w czwartym kwartale",
+   "body": "Według chińskiego forum dystrybutorów Board Channels Nvidia poinformowała partnerów o dalszym zmniejszeniu przydziałów kart dla graczy o 20-30% w kwartale od listopada 2026 do stycznia 2027. Doniesienie jest niepotwierdzone, a Nvidia nie skomentowała go publicznie. Źródło nie podaje, których modeli GeForce RTX dotyczy cięcie ani czy obejmuje rynki poza Chinami. Dystrybutorzy mają się spodziewać ograniczonej dostępności i dalszych wahań cen. VideoCardz przypomina wcześniejsze doniesienia o podwyżkach cen RTX 50 u Colorful.",
+   "sources": [
+    {
+     "name": "VideoCardz",
+     "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "big_moves": [
+  {
+   "entity_id": "lightricks-ltx-2-5",
+   "board": "hf_trending",
+   "change": "z #7 na #5",
+   "why": "Brak jednoznacznej przyczyny w źródłach. Możliwe, że wpływ ma niedawny temat uruchamiania LTX-2.5 na Trainium3, ale żadne źródło nie łączy go z tym awansem.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy wpływ testów LTX-2.5 na Trainium3"
+  },
+  {
+   "entity_id": "kandinskylab-kandinsky-imagesr-2-0",
+   "board": "hf_trending",
+   "change": "z #11 na #6",
+   "why": "Brak jednoznacznej przyczyny. Wśród dostarczonych wiadomości nie ma informacji o tym modelu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "ista-daslab-inkling-2-mini-gsq-rco-gguf",
+   "board": "hf_trending",
+   "change": "z #9 na #7",
+   "why": "Możliwe, że to część fali zainteresowania Inkling-2-Mini, który prowadzi listę i ma wiele wariantów. Żadne źródło nie potwierdza tego związku.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwa fala zainteresowania Inkling-2-Mini"
+  },
+  {
+   "entity_id": "atomicchat-inkling-2-mini-uncensored-gguf",
+   "board": "hf_trending",
+   "change": "z #5 na #9",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że uwaga przesuwa się między wieloma wariantami Inkling-2-Mini.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "uwaga przesuwa się między wariantami Inkling-2-Mini"
+  },
+  {
+   "entity_id": "inworld-voice-isolator",
+   "board": "hf_trending",
+   "change": "z #6 na #11",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "orcarouter-inkling-2-mini-abliterated-gguf",
+   "board": "hf_trending",
+   "change": "z #16 na #14",
+   "why": "Możliwe, że wynika z popularności rodziny Inkling-2-Mini. Żadne źródło tego nie potwierdza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy efekt popularności Inkling-2-Mini"
+  },
+  {
+   "entity_id": "inclusionai-ling-3-2-air",
+   "board": "hf_trending",
+   "change": "z #18 na #15",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "strata-engine-inkling-2-mini-strata",
+   "board": "hf_trending",
+   "change": "z #14 na #16",
+   "why": "Brak jednoznacznej przyczyny. To niewielki spadek w wariantach Inkling-2-Mini.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "qwen-qwen3-8-27b",
+   "board": "hf_trending",
+   "change": "z #15 na #17",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "inclusionai-ming-image-0-2-design",
+   "board": "hf_trending",
+   "change": "nowy na #19",
+   "why": "Brak jednoznacznej przyczyny. Model pojawił się w pierwszej dwudziestce.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "nari-labs-qwen3-8-27b-nariq-gguf",
+   "board": "hf_trending",
+   "change": "nowy na #20",
+   "why": "Możliwe, że to kwantyzacja popularnego modelu Qwen3.8 27B, która zyskała uwagę. Źródła tego nie potwierdzają.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe zainteresowanie kwantyzacją Qwen3.8 27B"
+  },
+  {
+   "entity_id": "ai-sage-gigachat4-708b-a41b",
+   "board": "hf_trending",
+   "change": "wypadł z #17",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "facebook-sam-3d-body-dinov3",
+   "board": "hf_trending",
+   "change": "wypadł z #20",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [],
+ "closing": "W tym tygodniu warto śledzić zeznania Jensena Huanga w Kongresie i reakcje na nowe limity eksportowe. Przy Floodgates czekaj na kod i niezależne testy.",
+ "weekly": null,
+ "monthly": null,
+ "spotlight": {
+  "company_id": "005930.ks",
+  "model_id": "claude-opus-5"
+ },
+ "minutes": 9,
+ "supplement_minutes": 0
+}

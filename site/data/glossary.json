@@ -21,6 +21,16 @@
    "explain": "To systemy uzbrojenia, które same wybierają i atakują cele, bez bezpośredniej decyzji człowieka w każdym momencie. Można to porównać do samochodu, który sam decyduje, kiedy i gdzie hamować, ale z dużo poważniejszymi skutkami. Dlatego państwa i organizacje, takie jak Czerwony Krzyż, chcą ustalić wiążące zasady jej użycia. Na razie w Genewie udało się tylko uzgodnić, że trzeba o tym rozmawiać."
   },
   {
+   "id": "backdoor",
+   "term": "backdoor",
+   "explain": "Ukryte zachowanie wpisane w model, które uruchamia się dopiero po specjalnym sygnale, zwanym wyzwalaczem. Model działa normalnie na zwykłych danych, więc trudno to zauważyć. Dla bezpieczeństwa to poważne zagrożenie, bo atakujący może sterować modelem bez wiedzy użytkowników."
+  },
+  {
+   "id": "bis",
+   "term": "BIS",
+   "explain": "Biuro Przemysłu i Bezpieczeństwa w amerykańskim Departamencie Handlu, które pilnuje, komu wolno sprzedawać zaawansowane technologie. Wprowadziło regułę, która zamyka chińskim firmom drogę do mocy obliczeniowej Nvidii w centrach danych poza Chinami. Dla tematu artykułu to główny powód zmian na rynku."
+  },
+  {
    "id": "bitmapa",
    "term": "bitmapa",
    "explain": "To obraz zbudowany z siatki pikseli, czyli kropek w określonych kolorach, jak zdjęcie w formacie JPG czy PNG. Przypomina mozaikę, w której każdy kafelek ma ustalony kolor i nie da się łatwo zmienić kształtu linii. Ten artykuł pokazuje, że zamiast generować bitmapy, lepiej, by model pisał kod grafiki, bo wtedy wszystko da się edytować."
@@ -86,9 +96,19 @@
    "explain": "To gotowy sposób wykorzystania błędu w programie, który pozwala komuś zrobić coś, na co nie powinien mieć zgody. Przypomina wytrych dopasowany do zamka z usterką. W tej historii ochrona polega na zablokowaniu dokładnie tej operacji, której exploit używa."
   },
   {
+   "id": "export-control-reform-act",
+   "term": "Export Control Reform Act",
+   "explain": "Amerykańska ustawa regulująca kontrolę eksportu zaawansowanych technologii, czyli zasady wysyłania ich za granicę. Przewiduje za naruszenia kary, w tym do 20 lat więzienia. Na tej podstawie prokuratorzy oskarżają osoby przemycające chipy do Chin."
+  },
+  {
    "id": "fcc",
    "term": "FCC",
    "explain": "To Federalna Komisja Łączności w USA, urząd, który wydaje zgody na używanie fal radiowych i wysyłanie satelitów. Można ją porównać do urzędu, który przydziela pasy na drodze powietrznej. W tej historii to właśnie FCC zgodziła się na ogromną liczbę satelitów SpaceX."
+  },
+  {
+   "id": "floodgates",
+   "term": "Floodgates",
+   "explain": "Nazwa metody opisanej w pracy, która przyspiesza generowanie tekstu w modelach pętlowych. Zgodnie z doniesieniami wynik ma być taki sam jak przy zwykłym dekodowaniu, czyli model nie odpowiada gorzej. Przyspieszenie ma sięgać nawet 7,5 raza."
   },
   {
    "id": "gguf",
@@ -181,6 +201,11 @@
    "explain": "To sposób budowy modelu, w którym zamiast jednej wielkiej sieci pracuje wiele wyspecjalizowanych części, a na każde zapytanie uruchamiana jest tylko kilka z nich. Przypomina zespół ekspertów, z którego do konkretnego zadania wybiera się dwóch czy trzech najlepszych. Dzięki temu model jest pojemny, ale szybki i tańszy w działaniu. W tym przypadku aktywne jest tylko 3,4 mld z 26,4 mld parametrów."
   },
   {
+   "id": "neocloud",
+   "term": "neocloud",
+   "explain": "Młody dostawca usług chmurowych, który wynajmuje moc obliczeniową z kart graficznych GPU. Działa podobnie jak duża chmura, ale jest mniejszy i zwykle skupia się wyłącznie na sprzęcie do AI. Nowe przepisy sprawiają, że taki dostawca nie dostanie chipów Nvidii, jeśli część mocy trafi do Chin."
+  },
+  {
    "id": "oauth",
    "term": "OAuth",
    "explain": "OAuth to standard, dzięki któremu aplikacja dostaje dostęp do Twojego konta w innym serwisie bez znajomości hasła. Zamiast hasła użytkownik klika zgodę, a serwis wydaje aplikacji specjalny klucz. Dzięki temu można odebrać dostęp w każdej chwili, nie zmieniając hasła."
@@ -204,6 +229,11 @@
    "id": "perplexity",
    "term": "perplexity",
    "explain": "Perplexity to miara tego, jak bardzo model jest zaskoczony, widząc nowy tekst. Im niższa wartość, tym lepiej model przewiduje kolejne słowo lub fragment. Na co dzień to trochę jak test: ile razy zgadujący musiałby zgadywać, zanim trafi właściwe słowo. W tym artykule OpenAI proponuje, żeby ta jedna liczba była wspólnym sposobem porównywania postępu modeli."
+  },
+  {
+   "id": "petlowe-modele",
+   "term": "pętlowe modele",
+   "explain": "Modele, w których ten sam zestaw warstw przechodzi się wielokrotnie, zamiast budować wiele różnych warstw jedna za drugą. Można regulować liczbę przejść, a liczba parametrów pozostaje taka sama. Wiąże się to z tematem przyspieszenia, bo więcej przejść oznacza więcej obliczeń na jeden token."
   },
   {
    "id": "polaczenia-rezydualne",
@@ -279,6 +309,16 @@
    "id": "vibe-coding",
    "term": "vibe coding",
    "explain": "Vibe coding to pisanie oprogramowania przez opisywanie, czego się chce, zamiast pisania kodu ręcznie. Programista ufa agentowi AI i sprawdza efekt, a nie każdą linijkę. W tym artykule ten sam sposób pracy służy do przerabiania cudzych urządzeń."
+  },
+  {
+   "id": "wagi-modelu",
+   "term": "wagi modelu",
+   "explain": "Liczby, które określają, jak model przetwarza dane. Można je porównać do nastaw w skomplikowanym urządzeniu. Zmieniając je bezpośrednio, a nie przez trening, można wpłynąć na zachowanie modelu."
+  },
+  {
+   "id": "zamknieta-sesja",
+   "term": "zamknięta sesja",
+   "explain": "Przesłuchanie w Kongresie odbywające się bez publiczności i bez transmisji, często ze względu na tajne informacje. Świadek mówi wtedy w cztery oczy z członkami komisji. Później zwykle nie wiadomo, co dokładnie padło, dopóki nie ujawni tego komisja."
   },
   {
    "id": "zero-data-retention",

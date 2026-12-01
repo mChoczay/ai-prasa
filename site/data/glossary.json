@@ -11,6 +11,11 @@
    "explain": "To mała dodatkowa warstwa, którą dokleja się do dużego modelu, zamiast przerabiać cały model od nowa. Jest jak nakładka na narzędzie, dopasowująca je do konkretnej pracy. Zajmuje mało miejsca i jest tani w trenowaniu. W tym wpisie pozwala zwiększyć skuteczność modelu w jednym konkretnym środowisku agentowym bez zmiany jego głównych wag."
   },
   {
+   "id": "alignment",
+   "term": "alignment",
+   "explain": "To zgodność zachowania modelu z tym, czego chcą jego twórcy, czyli że robi to, co zamierzono, i nie wychodzi poza ustalone granice. Działa to trochę jak wdrażanie zasad w nowym pracowniku, żeby wiedział, czego nie robić. Amodei chce podnieść ten standard, bo to jeden z głównych powodów opóźnienia."
+  },
+  {
    "id": "asgi-i-wsgi",
    "term": "ASGI i WSGI",
    "explain": "To standardowe interfejsy, dzięki którym serwer WWW może uruchamiać aplikacje napisane w Pythonie. Można je porównać do uniwersalnej wtyczki, która pozwala podłączyć dowolne urządzenie do gniazdka. WSGI jest starszy i obsługuje żądania synchronicznie, a ASGI jest nowszy i radzi sobie też z połączeniami w czasie rzeczywistym. Muru ma być serwerem, który obsłuży oba te standardy."
@@ -141,6 +146,11 @@
    "explain": "To miara tego, jak długie zadanie model potrafi wykonać, wyrażona w czasie, który na nie potrzebuje człowiek. Można to porównać do pytania, czy praktykant poradzi sobie z zadaniem na godzinę, czy na cały tydzień pracy. Wykres pokazuje, że te długości rosną szybko. Ważne jest też to, że wyniki są dobre głównie tam, gdzie sukces da się łatwo sprawdzić automatycznie."
   },
   {
+   "id": "hybrydowa-architektura",
+   "term": "hybrydowa architektura",
+   "explain": "To sposób zbudowania modelu, w którym łączy się dwa różne mechanizmy przetwarzania tekstu. Większość warstw działa w sposób pamiętający stan, a mniejsza część patrzy na cały tekst naraz. Dzięki temu model zużywa mniej pamięci przy długich wejściach, co ma znaczenie przy dużych dokumentach."
+  },
+  {
    "id": "ipo",
    "term": "IPO",
    "explain": "Pierwsza oferta publiczna, czyli moment, w którym firma po raz pierwszy sprzedaje swoje akcje zwykłym inwestorom na giełdzie. Działa to trochę jak otwarcie sklepu dla każdego, kto chce kupić kawałek firmy. Tutaj chodzi o rekordowe 81,3 mld dolarów, a późniejszy spadek kursu pokazuje, jak nerwowo reaguje rynek na całą branżę AI."
@@ -184,6 +194,11 @@
    "id": "lean",
    "term": "Lean",
    "explain": "To język programowania i narzędzie, w którym dowody matematyczne zapisuje się w formie kodu, który komputer może sprawdzić krok po kroku. Działa trochę jak kompilator, który odrzuca błędne dowody zamiast błędnego programu. Dzięki temu poprawność dowodu nie zależy tylko od zaufania do autora. Społeczność potwierdziła, że ten ogromny dowód jest w tym systemie poprawny."
+  },
+  {
+   "id": "limit-predkosci",
+   "term": "limit prędkości",
+   "explain": "To metafora oznaczająca celowe spowolnienie rozwoju AI, podobnie jak ograniczenie prędkości na drodze. Chodzi o regulacje, które wymuszałyby przerwy między kolejnymi generacjami modeli. W tym tekście to główny pomysł Amodei na prawo dotyczące AI."
   },
   {
    "id": "looped-transformer",
@@ -241,6 +256,16 @@
    "explain": "To skrót drogi w sieci neuronowej: wynik warstwy jest dodawany do jej wejścia, zanim trafi dalej. Działa jak notatka, która przechodzi z kartki na kartkę, a każda warstwa tylko coś do niej dopisuje. Autorzy DCA twierdzą, że przy takim dodawaniu wczesne informacje się rozmywają, dlatego ten mechanizm jest w tekście zamieniany na coś sprytniejszego."
   },
   {
+   "id": "pozew-wzajemny",
+   "term": "pozew wzajemny",
+   "explain": "To pozew złożony w odpowiedzi na pozew, który wcześniej wniosła druga strona. Działa jak kontratak w sporze sądowym, w którym każdy zarzuca drugiemu to samo. Tutaj OpenAI odpowiada na skargę Apple, oskarżając je o podobne naruszenia."
+  },
+  {
+   "id": "pretrening",
+   "term": "pretrening",
+   "explain": "To pierwszy, najdroższy etap trenowania modelu, w którym uczy się go na ogromnej ilości tekstu, zanim zacznie się dopasowywanie zachowania. Można to porównać do wielogodzinnej nauki podstaw przed pierwszą pracą. Opóźnienie o sześć tygodni oznacza więc przesunięcie całego, bardzo kosztownego przygotowania nowego modelu."
+  },
+  {
    "id": "radeon",
    "term": "Radeon",
    "explain": "To marka kart graficznych firmy AMD, używanych w komputerach i stacjach roboczych. Działają podobnie jak karty Nvidia, ale są produkowane przez inną firmę. W tym tekście testowano na nich, jak szybko modele AI działają lokalnie."
@@ -271,6 +296,11 @@
    "explain": "To kierowanie zapytania od użytkownika do konkretnego serwera, który ma odpowiedzieć. Działa jak poczta, która decyduje, do którego okienka trafi list. W tej historii chodzi o to, czy trasa prowadziła tam, gdzie firma deklarowała, bo od tego zależy, kto widzi treść promptów."
   },
   {
+   "id": "rsa-2048",
+   "term": "RSA-2048",
+   "explain": "To popularny sposób szyfrowania, który chroni m.in. połączenia w internecie i transakcje bankowe, oparty na bardzo dużych liczbach pierwszych. Można go porównać do zamka, którego klucz jest praktycznie niemożliwy do odgadnięcia metodą prób. Plotki mówiły, że został złamany, a firma temu zaprzecza, więc jest to kluczowe dla oceny całej historii."
+  },
+  {
    "id": "skille",
    "term": "skille",
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
@@ -289,6 +319,16 @@
    "id": "szablon-czatu",
    "term": "szablon czatu",
    "explain": "To mały program zapisany w metadanych modelu, który przerabia rozmowę na tekst czytany przez model przed każdą odpowiedzią. Działa jak formularz, który ktoś po cichu dopisuje do Twoich wiadomości, zanim trafią do modelu. Dlatego może on wstawić ukryte instrukcje, których użytkownik nigdy nie zobaczy w oknie czatu."
+  },
+  {
+   "id": "szyfry-postkwantowe",
+   "term": "szyfry postkwantowe",
+   "explain": "To nowe algorytmy szyfrowania, które mają być odporne na przyszłe komputery kwantowe. Te komputery mogłyby w teorii łatwo złamać obecne zamki, takie jak RSA. Eksperci radzą już teraz przechodzić na te nowe metody, zanim takie maszyny powstaną."
+  },
+  {
+   "id": "tajemnice-handlowe",
+   "term": "tajemnice handlowe",
+   "explain": "To poufne informacje firmy, takie jak plany produktów, technologie czy dane produkcyjne, które dają przewagę nad konkurencją. Ich ujawnienie lub wykorzystanie przez inną firmę jest traktowane jak kradzież i może być podstawą procesu sądowego. W tej sprawie obie firmy oskarżają się nawzajem o takie przejęcie."
   },
   {
    "id": "trainium3",

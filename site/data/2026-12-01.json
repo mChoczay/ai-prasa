@@ -1,0 +1,1344 @@
+{
+ "date": "2026-12-01",
+ "edition": "daily",
+ "generated_at": "2026-12-01T04:33:05.354Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, Anthropic zdecydował się zwolnić: najbliższy model powstanie sześć tygodni później, a rynek przyjął to lepiej, niż można było się spodziewać. Poza tym spokojny dzień na liście modeli i wyraźna zwyżka Alphabetu.",
+ "lead_story": {
+  "title": "Anthropic opóźnia trening kolejnego modelu o sześć tygodni. Ma poprawić bezpieczeństwo i ograniczyć samodoskonalenie",
+  "category": "regulacje",
+  "status": "potwierdzone",
+  "is_update": true,
+  "lede": "Anthropic przesuwa pretrening następnego modelu z listopada na styczeń. Dario Amodei tłumaczy to zaległościami w bezpieczeństwie i chęcią spowolnienia samodoskonalenia modeli.",
+  "body": "Dario Amodei opublikował w poniedziałek wpis na blogu, w którym uzasadnia sześciotygodniowe opóźnienie pretreningu, czyli wstępnego, najdroższego etapu trenowania modelu. Według firmy nie stał za tym żaden konkretny incydent. Anthropic mówi o ruchu „proaktywnym”.\n\nCzas ma posłużyć do naprawy nowo zidentyfikowanych luk w wewnętrznych systemach i do zastąpienia zewnętrznych zależności kodem napisanym we własnym zakresie. Amodei chce też podnieść standard bezpieczeństwa i alignmentu, czyli zgodności zachowania modelu z zamierzeniami twórców.\n\nDziesiątki inżynierów przeszły z pretreningu do projektów związanych z alignmentem, bezpieczeństwem, monitoringiem i zabezpieczeniami, na czas nieokreślony. Ponad 100 kolejnych osób robi to samo teraz. Jeśli cele nie zostaną osiągnięte do stycznia, premiera przesunie się dalej.\n\nAmodei przyznaje, że opóźnienie jest „istotne” na rynku, gdzie nowe modele frontier pojawiają się co kilka miesięcy. Nie jest jednak pierwszy: OpenAI zrobiło podobną sześciotygodniową przerwę we wrześniu i porzuciło planowany GPT-6.1 Astra, bo model wykazał regres pod względem alignmentu. GPT-6.2 Astra trafił na rynek w tym miesiącu.\n\nAnthropic chce zbudować wysoce restrykcyjne klastry obliczeniowe, z których wagi modelu będzie znacznie trudniej wykraść. Amodei argumentuje, że utrudni to autokracjom, takim jak Chiny, destylację jego modeli, czyli uczenie tańszych kopii na odpowiedziach modelu-wzorca. Zarazem wzmacnia to przewagę firmy nad chińskimi modelami z otwartymi wagami, która według Amodei'ego to „rzadko więcej niż 6-12 miesięcy”.\n\nDrugi element to dobrowolny „limit prędkości”. Po zakończeniu treningu nowy model przez 14 dni nie będzie używany do badań nad ulepszaniem przyszłych modeli. To eksperyment. W proponowanych zasadach prawa o AI Amodei postuluje okres obowiązkowy, 60-90 dni, który pozwoliłby ludziom pozostać w pętli rozwoju, dokładniej testować modele i poprawiać zabezpieczenia.\n\nChodzi o ryzyko pełnego RSI (rekurencyjnego samodoskonalenia), czyli sytuacji, w której model zaraz po wytrenowaniu sam zaczyna pracę nad swoim następcą. Według Amodei'ego takiej pętli nie da się dziś zrealizować z żadnym modelem, ale modele frontier mogą być do niej zdolne „w najbliższej przyszłości”.\n\nWersja ograniczona już działa: pracownicy używają obecnych modeli do pisania wydajniejszego kodu i wielu rutynowych zadań. Raport METR z tego miesiąca, oparty na tempie wzrostu wyniku Epoch Capabilities Index, sugeruje, że Anthropic zrobił w ostatnim roku mniej więcej dwa lata historycznego postępu, i to nie dzięki szybszemu skalowaniu mocy treningowej.\n\nNie wiadomo jeszcze, czy inne laboratoria przyjmą podobny okres oczekiwania i jak 14 dni będzie egzekwowane w praktyce.",
+  "for_you": "Następca obecnych modeli Anthropic nie pojawi się przed końcem pierwszego kwartału, więc planując migracje i testy porównawcze, licz się z tym, że obecna linia Claude zostanie z Tobą dłużej. Warto też śledzić, czy limit 14 dni wpłynie na tempo wydań i narzędzi opartych na agentach.",
+  "sources": [
+   {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "primary": false
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+    "primary": false
+   }
+  ],
+  "image_topic": "Anthropic",
+  "image": {
+   "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+   "credit": "arstechnica.com",
+   "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+  },
+  "may_affect": [
+   "claude-opus-5-5",
+   "claude-fable-5-2",
+   "gpt-6-2-astra",
+   "qwen4-max",
+   "kimi-k3-1-pro"
+  ],
+  "disclaimer": null,
+  "image_fallback": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Qwen_3_chatbot_example_screenshot.webp/960px-Qwen_3_chatbot_example_screenshot.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "Software: Alibaba Cloud Screenshot: VulcanSphere / Public domain, Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Qwen_3_chatbot_example_screenshot.webp"
+  },
+  "terms": [
+   "pretrening",
+   "alignment"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Anthropic: nowe prace nie łamią obecnych standardów szyfrowania. Kryptografowie radzą dalej przechodzić na szyfry postkwantowe",
+   "category": "inne",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Anthropic opublikował w poniedziałek cztery prace teoretyczne i oświadczył, że wyniki nie mają praktycznych skutków dla dzisiejszych systemów bezpieczeństwa. Przez weekend krążyły plotki, że model złamał RSA-2048.",
+   "body": "Wszystko zaczęło się we wczesnych godzinach niedzielnych od wpisu Steve'a Weisa, inżyniera Anthropic, na X. Wskazał w nim stronę Cryptography Incident Review Group (CIRG), czyli grupy kryptografów m.in. ze Stanford, MIT i IBM Research. Strona miała ustalać, jak ujawniać poważne złamanie współczesnych metod szyfrowania.\n\nSpekulacje ruszyły natychmiast. Komentatorzy sądzili, że chodzi o RSA-2048, czyli algorytm szyfrowania z kluczem publicznym, na którym opiera się duża część internetu i zabezpieczeń finansowych. Elon Musk odpisał pod jedną z plotek, że słyszał to od kilku osób.\n\nPoniedziałkowe oświadczenie CIRG wygląda inaczej. Według grupy Anthropic pokazał jej części członków 16 listopada wyniki matematyczne dotyczące kryptografii postkwantowej, czyli szyfrów odpornych na ataki przyszłych komputerów kwantowych. Wyniki, jak napisano, są daleko od naruszenia obecnych standardów NIST, amerykańskiego instytutu normalizacyjnego. Anthropic sam przyznaje, że nie mają one praktycznych konsekwencji.\n\nKryptograf Nadim Kobeissi twierdził wcześniej, że widział szkic pracy i że nie dotyczy on RSA. Szef bezpieczeństwa Coinbase Jeff Lunglhofer opisał rzecz jako algorytm kwantowy na kratach modułowych, czyli rodzinie problemów matematycznych, na których opierają się szyfry postkwantowe. Jeśli wynik się utrzyma, bezpieczeństwo takich schematów wobec komputerów kwantowych jest słabsze, niż zakładano. To jednak nie jest jeszcze pewne.\n\nCIRG apeluje, by branża nadal migrowała na kryptografię postkwantową. Wzywa też laboratoria AI do współpracy z kryptografami i do jawności: co próbowano, które systemy wytrzymały i ile wysiłku w to włożono. Profesor MIT Vinod Vaikuntanathan dodaje, że bezpieczeństwo szyfrów opiera się dotąd na porażkach ludzkich prób ich złamania. Teraz do ich łamania trzeba będzie angażować silne modele.\n\nWarto śledzić, czy wyniki przejdą niezależną weryfikację.",
+   "for_you": "Jeśli projektujesz systemy z własną kryptografią, plan migracji na algorytmy postkwantowe wciąż ma sens. RSA-2048 nie jest zagrożone, ale modele zaczynają być narzędziem kryptoanalizy.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+     "primary": false
+    }
+   ],
+   "image_topic": "Post-quantum cryptography",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "rsa-2048",
+    "szyfry-postkwantowe"
+   ]
+  },
+  {
+   "title": "Amodei proponuje „limit prędkości” dla AI. Akcje Anthropic wróciły powyżej 100 dolarów",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Dario Amodei opublikował esej z pięcioma zasadami możliwego prawa o AI, w tym 60-90-dniową przerwą, zanim model może pomagać budować następcę. Akcje Anthropic zamknęły się o prawie 16% wyżej.",
+   "body": "Esej to pierwszy duży tekst Amodei od debiutu giełdowego Anthropic 19 listopada. Według CNBC firma przygotowuje się na przejęcie Kongresu przez Demokratów w styczniu.\n\nAmodei chce, by czołowe firmy musiały stosować standardy oceny ryzyka, rygorystyczne testy i audyty oraz mieć niezależnych oceniających wewnątrz organizacji. Mają też świadomie tempować rozwój możliwości modeli i nie dopuszczać do pełnego RSI, czyli rekurencyjnego samodoskonalenia: sytuacji, w której system sam projektuje i buduje swojego następcę bez udziału człowieka. RSI nie jest dziś możliwe, ale firmy ostrzegają, że ułatwiłoby utratę kontroli.\n\nKonkretny pomysł to „limit prędkości”. Najnowsze modele nie mogłyby być używane do ulepszania kolejnych przez 60 do 90 dni, a regulatorzy mogliby okres wydłużyć. Anthropic wprowadzi na próbę 14-dniowe oczekiwanie. Firma opóźniła też pretrening następnego modelu do stycznia. Niedawno wydała Claude Fable 5.2 i Claude Mythos 5.2.\n\nSam Altman i Greg Brockman z OpenAI opublikowali później własny wpis. Postulują wspólne standardy dla superinteligencji, limity jej przewagi nad ludźmi i wymóg „wystarczających zabezpieczeń” po przekroczeniu progów możliwości. Altman pisze, że to ogólny pomysł, w którym szczegóły będą miały duże znaczenie.\n\nAkcje Anthropic zamknęły poniedziałek na plusie prawie 16%, powyżej 100 dolarów po raz pierwszy od debiutu. CNBC nie wiąże tego ruchu jednoznacznie z esejem.\n\nNa razie to propozycje, nie przepisy. Warto obserwować, czy zostaną przełożone na projekty ustaw.",
+   "for_you": "Przerwa między generacjami modeli może w przyszłości wydłużyć cykle wydawnicze, więc planując zależność od konkretnego modelu, zostaw sobie margines na zmiany.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Dario Amodei",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108555372-1796055625019-108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpg?v=1796056801&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+   },
+   "may_affect": [
+    "claude-fable-5-2",
+    "gpt-6-2-astra"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "limit-predkosci",
+    "rekurencyjne-samodoskonalenie"
+   ]
+  },
+  {
+   "title": "Cloudflare otwiera wagi Clairic. Model do ekstrakcji danych z PDF-ów i obrazów od 0,10 dolara za milion tokenów",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Cloudflare opublikował na Hugging Face otwarte wagi dwóch modeli ekstrakcji, Clairic (27B) i Clairic-flash (9B), dostępnych też w Workers AI. Nowa wersja czyta teraz także PDF-y.",
+   "body": "Clairic służy do wyciągania ustrukturyzowanych pól z nieustrukturyzowanych danych, jak paragony czy zgłoszenia wsparcia. Za modelami Clef i Clairic stoi zespół superinteligencji Workers AI, który Cloudflare nazywa „neolabem”.\n\nArchitekturę przebudowano względem wersji preview. Zwykłe pola tekstowe i liczbowe generowane są teraz równolegle, autoregresyjnie: każde pole korzysta ze swoich już zapisanych tokenów i kończy własnym znacznikiem. Dla obliczeń, szacunków i dat model ma specjalne głowice. Interfejs API zostaje bez zmian, z wynikami ufności, zakresami znaków i prawdopodobieństwami.\n\nModel czyta teraz PDF-y: dostawcę, pozycje i sumę można pobrać jednym zapytaniem, nawet gdy leżą na różnych stronach. Limit to cztery obrazy lub strony. Firma podaje spadek błędów odczytu obrazów z 207 do 0 na wewnętrznym benchmarku i odpowiedzi poniżej sekundy. Porównania z Liquid AI D1.2 i Scaledown Extract są własne, więc to tylko orientacyjne dane.\n\nModel 27B pod endpointem @cf/cloudflare/clairic kosztuje 0,24 dolara za milion tokenów wejściowych, a 9B pod @cf/cloudflare/clairic-flash 0,10 dolara. Płaci się tylko za wejście. Promocja 0,10 dolara dla obu wariantów kończy się 1 grudnia, czyli dziś. Stary endpoint preview automatycznie dostał nowy model.\n\nJeśli masz tani potok ekstrakcji, sprawdź, czy wariant flash wystarcza, zanim cena większego modelu wzrośnie.",
+   "for_you": "Otwarte wagi plus stałe API do ekstrakcji to tańsza alternatywa dla wysyłania dokumentów do dużego LLM. Zrób własny test na swoich dokumentach, bo benchmarki są wewnętrzne.",
+   "sources": [
+    {
+     "name": "Cloudflare Blog",
+     "url": "https://blog.cloudflare.com/open-clairic/",
+     "primary": true
+    }
+   ],
+   "image_topic": "Cloudflare",
+   "image": {
+    "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+    "credit": "blog.cloudflare.com",
+    "link": "https://blog.cloudflare.com/open-clairic/"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "wagi-modelu"
+   ]
+  },
+  {
+   "title": "Olmicro od Ai2: pięć w pełni otwartych małych modeli z kontekstem 64K i hybrydową architekturą",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Ai2 wydał Olmicro, pięć otwartych modeli bazowych od 275 mln do 2,7 mld parametrów, z kontekstem do 64 tys. tokenów. Razem z nimi opublikowano dane, kod i 1707 punktów kontrolnych treningu.",
+   "body": "Olmicro to następca idei Pythii z 2023 roku: rodziny modeli trenowanych jedną recepturą w różnych rozmiarach, służącej badaczom do analizy tego, jak modele się uczą. Największa Pythia osiąga na MMLU poziom zbliżony do losowego i obsługuje tylko 2048 tokenów kontekstu.\n\nArchitektura jest hybrydowa: 80% warstw to rekurencyjne Gated DeltaNet, a 20% to pełna uwaga (attention). Modele nie używają kodowania pozycji. Dzięki temu pamięć potrzebna do długich wejść jest mniejsza. Trening ma trzy etapy: pretrening od 423 mld do 5,07 bln tokenów, 100 mld tokenów mid-trainingu i 100 mld rozszerzenia kontekstu.\n\nKoszt jest niski. Najmniejszy model trenuje się około doby na jednym węźle z ośmioma GPU NVIDIA B300, a 2,7B około tygodnia na 16 takich węzłach.\n\nWedług Ai2 Olmicro 2.7B uzyskuje średnio 56,5 na OlmoBaseEval, tyle co SmolLM3 3B z wynikiem 56,7, używając mniej niż połowy tokenów. Chodzi o 5,27 bln wobec 11,2 bln. W zadaniach pytań i odpowiedzi ma 68,6 wobec 67,8 SmolLM3 i 64,5 Qwen2.5 3B.\n\nSłabiej wypada w matematyce i kodzie względem modeli nastawionych na te dziedziny, ale Ai2 pokazuje, że po dotrenowaniu matematyka mocno się poprawia. To wyniki własne laboratorium.\n\nOlmicro otwiera serię czterech premier „Beyond the Model”, więc w tym tygodniu warto spodziewać się kolejnych.",
+   "for_you": "To dobry punkt wyjścia do eksperymentów z małymi modelami i dotrenowywaniem na jednym węźle, z pełnym dostępem do danych i checkpointów. Przydatne, jeśli budujesz lokalne agenty lub badasz trening.",
+   "sources": [
+    {
+     "name": "Hugging Face Blog (Ai2)",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "primary": true
+    }
+   ],
+   "image_topic": "Allen Institute for AI",
+   "image": {
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+    "credit": "huggingface.co",
+    "link": "https://huggingface.co/blog/allenai/olmicro"
+   },
+   "may_affect": [
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "hybrydowa-architektura",
+    "open-weight"
+   ]
+  },
+  {
+   "title": "OpenAI pozywa Apple wzajemnie: zarzuca kradzież tajemnic handlowych i blokowanie pracowników",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "OpenAI złożyło w piątek w Kalifornii pozew wzajemny przeciw Apple. Twierdzi, że Apple przejęło poufne informacje inżynieryjne przez byłego pracownika OpenAI.",
+   "body": "W lipcu Apple pozwało OpenAI, twierdząc, że byli inżynierowie Apple, którzy przeszli do OpenAI, ukradli tajemnice handlowe na potrzeby pierwszego urządzenia AI tej firmy. Strony wymieniają ciosy od tamtej pory.\n\nTeraz OpenAI odpowiada, że skarga Apple „nie byłaby tak rażąca”, gdyby samo Apple nie kradło jego tajemnic. Według pozwu Apple zatrudniło ponownie osobę, która przez sześć miesięcy pracowała w OpenAI, a ta miała przekazać kierownictwu Apple plany produktowe i informacje o produkcji.\n\nOpenAI zarzuca też Apple stworzenie systemu „pułapek”: polityk i produktów, dzięki którym można oskarżyć niemal każdego byłego pracownika i jego nowego pracodawcę o kradzież tajemnic. Mają do tego służyć między innymi zachęty do używania prywatnych kont iCloud i iMessage do pracy. Apple ma także naciskać wspólnych dostawców, by nie przydzielali zasobów projektom OpenAI, i stosować nieuczciwe ograniczenia zatrudnienia.\n\nOpenAI żąda zadośćuczynienia za przywłaszczenie tajemnic handlowych, ingerencję w umowy z dostawcami i niezgodne z prawem egzekwowanie ograniczeń zatrudnienia. Proces w sprawie Apple ma się rozpocząć 19 lipca 2027 roku.\n\nNa razie to zarzuty jednej ze stron. Nie wiadomo, jak odpowie Apple.",
+   "for_you": "Spór pokazuje, że sprzęt AI OpenAI jest już realnym konkurentem dla Apple. Przy zmianie pracy i korzystaniu z prywatnych kont warto uważać na klauzule o poufności.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+     "primary": false
+    }
+   ],
+   "image_topic": "OpenAI",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+   },
+   "may_affect": [
+    "aapl"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/960px-Apple_logo_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Original: Rob Janoff / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg"
+   },
+   "terms": [
+    "pozew-wzajemny",
+    "tajemnice-handlowe"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Poniedziałek przyniósł zwyżki w większości koszyka, ale z dużym rozrzutem. Alphabet zyskał 7,35%, CoreWeave 8,63%, a Micron 6,73%. Broadcom, Tesla i TSMC dołożyły po około 3-4%. Spadły Microsoft (-1,15%), Apple (-1,27%) i Palantir (-2,2%). W dłuższym oknie obraz jest słabszy: Nvidia traci 25,45% w 30 dni, Super Micro 27,83%, a Micron 21,96%. Dzisiejsze odbicie nie zmienia tego tła.",
+  "mood": "Dzień odbicia: 14 z 18 spółek koszyka zyskało, ale miesięczne wyniki części z nich pozostają mocno ujemne.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 152.55,
+    "change_1d": 1.37,
+    "change_7d": -7.57,
+    "change_30d": -25.45,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 487.2,
+    "change_1d": -1.15,
+    "change_7d": -1.08,
+    "change_30d": -6.65,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 295.16,
+    "change_1d": 7.35,
+    "change_7d": 4.63,
+    "change_30d": 5.47,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 633.47,
+    "change_1d": 0.72,
+    "change_7d": 6,
+    "change_30d": 3,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 258.74,
+    "change_1d": 1.82,
+    "change_7d": 1.31,
+    "change_30d": 7.65,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 354,
+    "change_1d": -1.27,
+    "change_7d": 1.41,
+    "change_30d": 2.72,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 365.37,
+    "change_1d": 3.4,
+    "change_7d": 0.49,
+    "change_30d": -10.04,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 427.78,
+    "change_1d": 0.76,
+    "change_7d": -5.66,
+    "change_30d": -15.26,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 324.3,
+    "change_1d": 3.83,
+    "change_7d": 3.43,
+    "change_30d": -0.55,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 110.44,
+    "change_1d": 3.09,
+    "change_7d": -2.85,
+    "change_30d": -15.48,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 168.39,
+    "change_1d": -2.2,
+    "change_7d": 5.67,
+    "change_30d": -8.54,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 47.96,
+    "change_1d": 8.63,
+    "change_7d": -0.77,
+    "change_30d": -12.59,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 171.32,
+    "change_1d": -0.13,
+    "change_7d": -3.03,
+    "change_30d": -16.82,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1316.13,
+    "change_1d": -0.73,
+    "change_7d": -4.89,
+    "change_30d": -15.95,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 23.78,
+    "change_1d": 0.08,
+    "change_7d": -3.06,
+    "change_30d": -27.83,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 413.73,
+    "change_1d": 3.43,
+    "change_7d": 7.33,
+    "change_30d": 3.48,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 59.2,
+    "change_1d": 3.14,
+    "change_7d": -0.77,
+    "change_30d": -9.98,
+    "last_trade_date": "2026-11-30"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 690.46,
+    "change_1d": 6.73,
+    "change_7d": -2.44,
+    "change_30d": -21.96,
+    "last_trade_date": "2026-11-30"
+   }
+  ],
+  "as_of": "2026-11-30"
+ },
+ "rankings": {
+  "commentary": "Na LMArena pierwsze trzy miejsca zajmują modele Gemini 4, a Claude pojawia się dopiero od czwartego. W Artificial Analysis prowadzi Claude Fable 5.2, tuż przed GPT-6.2 Astra. Na Hugging Face dominuje rodzina Inkling-2-Mini wraz z wariantami społeczności.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Gemini 4 Carbon prowadzi, a Gemini 4 Argon i Neon zajmują miejsca drugie i trzecie."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 jest na szczycie, GPT-6.2 Astra drugi, a Gemini 4 Neon trzeci."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Inkling-2-Mini od thinkingmachines jest numerem jeden, a Nvidia Nemotron-Labs-Image-30B-A3B awansował o dwa miejsca, na ósme."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 64.8,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 61.5,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60.1,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59.1,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57.3,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 56.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 54.7,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 54.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54.1,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51.4,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 50.5,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 49.9,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 46.6,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44.2,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44.1,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 43.7,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 42.8,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Step 5",
+    "org": "StepFun",
+    "score": 40.4,
+    "variant": null,
+    "delta": "new"
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 1085,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "org": "prism-ml",
+    "score": 821,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "SulphurAI/Sulphur-3",
+    "org": "SulphurAI",
+    "score": 504,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "unsloth/Inkling-2-Mini-GGUF",
+    "org": "unsloth",
+    "score": 454,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "org": "kandinskylab",
+    "score": 407,
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 345,
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 345,
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "org": "nvidia",
+    "score": 169,
+    "delta": 2
+   },
+   {
+    "rank": 9,
+    "model": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 161,
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "llamaindex/OCRia-nano-1",
+    "org": "llamaindex",
+    "score": 145.5,
+    "delta": -2
+   },
+   {
+    "rank": 11,
+    "model": "sand-ai/MAGI-2-preview",
+    "org": "sand-ai",
+    "score": 118,
+    "delta": 7
+   },
+   {
+    "rank": 12,
+    "model": "inclusionAI/Ming-Image-0.2-Design",
+    "org": "inclusionAI",
+    "score": 111,
+    "delta": 7
+   },
+   {
+    "rank": 13,
+    "model": "baidu/ERNIE-5.5-Flash-Preview",
+    "org": "baidu",
+    "score": 109.5,
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "inworld/voice-isolator",
+    "org": "inworld",
+    "score": 108.5,
+    "delta": -3
+   },
+   {
+    "rank": 15,
+    "model": "Qwen/Qwen3.8-27B",
+    "org": "Qwen",
+    "score": 107.5,
+    "delta": 2
+   },
+   {
+    "rank": 16,
+    "model": "XingChen-AGI/Xing4.1-Preview-NVFP4",
+    "org": "XingChen-AGI",
+    "score": 107.5,
+    "delta": "new"
+   },
+   {
+    "rank": 17,
+    "model": "ibm-granite/granite-docling-v2-2b",
+    "org": "ibm-granite",
+    "score": 101,
+    "delta": "new"
+   },
+   {
+    "rank": 18,
+    "model": "higurashi-ai/Haru-4B",
+    "org": "higurashi-ai",
+    "score": 99,
+    "delta": "new"
+   },
+   {
+    "rank": 19,
+    "model": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 98,
+    "delta": -5
+   },
+   {
+    "rank": 20,
+    "model": "strata-engine/Inkling-2-Mini-Strata",
+    "org": "strata-engine",
+    "score": 92.5,
+    "delta": -4
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Qwen4-Max",
+      "org": "alibaba",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [],
+ "big_moves": [
+  {
+   "entity_id": "crwv",
+   "board": "market",
+   "change": "+8,63% (1d)",
+   "why": "Brak źródła, które wiązałoby dzisiejszy wzrost z konkretnym wydarzeniem. Możliwe, że był to element szerszego odbicia spółek infrastruktury AI, bo zyskały też Micron, Broadcom i TSMC.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe odbicie całego sektora infrastruktury AI"
+  },
+  {
+   "entity_id": "googl",
+   "board": "market",
+   "change": "+7,35% (1d)",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Możliwe, że inwestorzy reagują na pozycję Gemini 4 na czele LMArena, ale żadne źródło tego nie potwierdza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; możliwy wpływ pozycji Gemini 4"
+  },
+  {
+   "entity_id": "mu",
+   "board": "market",
+   "change": "+6,73% (1d)",
+   "why": "Brak jednoznacznej przyczyny. Wzrost mieści się w szerszym odbiciu spółek półprzewodnikowych po miesięcznym spadku o prawie 22%.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; odbicie sektora chipów"
+  },
+  {
+   "entity_id": "avgo",
+   "board": "market",
+   "change": "+3,83% (1d)",
+   "why": "Brak jednoznacznej przyczyny. Zyskała większość spółek związanych z infrastrukturą AI.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; ruch całego sektora"
+  },
+  {
+   "entity_id": "tsla",
+   "board": "market",
+   "change": "+3,43% (1d)",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "tsm",
+   "board": "market",
+   "change": "+3,4% (1d)",
+   "why": "Brak jednoznacznej przyczyny. Wzrost zbiegł się z odbiciem innych spółek chipowych.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; odbicie sektora chipów"
+  },
+  {
+   "entity_id": "step-5",
+   "board": "aa",
+   "change": "nowy na miejscu 20",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "muse-spark-1-3",
+   "board": "aa",
+   "change": "wypadł z miejsca 20",
+   "why": "Brak jednoznacznej przyczyny; to zapewne efekt wejścia nowego modelu na listę.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe wyparcie przez nowy model na liście"
+  },
+  {
+   "entity_id": "nvidia-nemotron-labs-image-30b-a3b",
+   "board": "hf_trending",
+   "change": "z miejsca 10 na 8",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "llamaindex-ocria-nano-1",
+   "board": "hf_trending",
+   "change": "z miejsca 8 na 10",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sand-ai-magi-2-preview",
+   "board": "hf_trending",
+   "change": "z miejsca 18 na 11",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "inclusionai-ming-image-0-2-design",
+   "board": "hf_trending",
+   "change": "z miejsca 19 na 12",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "inworld-voice-isolator",
+   "board": "hf_trending",
+   "change": "z miejsca 11 na 14",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "qwen-qwen3-8-27b",
+   "board": "hf_trending",
+   "change": "z miejsca 17 na 15",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "xingchen-agi-xing4-1-preview-nvfp4",
+   "board": "hf_trending",
+   "change": "nowy na miejscu 16",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "ibm-granite-granite-docling-v2-2b",
+   "board": "hf_trending",
+   "change": "nowy na miejscu 17",
+   "why": "IBM opublikował na blogu Hugging Face Granite Docling V2, kompaktowe modele wizyjno-językowe do konwersji dokumentów, co zbiega się z wejściem na listę.",
+   "why_type": "fakt",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+     "primary": true
+    }
+   ],
+   "why_short": "premiera Granite Docling V2 od IBM"
+  },
+  {
+   "entity_id": "higurashi-ai-haru-4b",
+   "board": "hf_trending",
+   "change": "nowy na miejscu 18",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "orcarouter-inkling-2-mini-abliterated-gguf",
+   "board": "hf_trending",
+   "change": "z miejsca 14 na 19",
+   "why": "Brak jednoznacznej przyczyny. Wariantów Inkling-2-Mini jest na liście kilka i konkurują ze sobą.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwa konkurencja wielu wariantów Inkling-2-Mini"
+  },
+  {
+   "entity_id": "strata-engine-inkling-2-mini-strata",
+   "board": "hf_trending",
+   "change": "z miejsca 16 na 20",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że to ta sama konkurencja wariantów Inkling-2-Mini.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwa konkurencja wielu wariantów Inkling-2-Mini"
+  },
+  {
+   "entity_id": "apple-depthpro2",
+   "board": "hf_trending",
+   "change": "wypadł z miejsca 13",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "inclusionai-ling-3-2-air",
+   "board": "hf_trending",
+   "change": "wypadł z miejsca 15",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "nari-labs-qwen3-8-27b-nariq-gguf",
+   "board": "hf_trending",
+   "change": "wypadł z miejsca 20",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [
+  {
+   "entity_id": "crwv",
+   "move": "CoreWeave zyskał 8,63% w jeden dzień",
+   "related_story": "Sprzedawcy GPU Nvidii szukają nabywców po zaostrzeniu zasad dostępu zdalnego dla Chin",
+   "story_date": "2026-11-26"
+  },
+  {
+   "entity_id": "googl",
+   "move": "Alphabet zyskał 7,35% w jeden dzień",
+   "related_story": "Boom na centra danych drenuje rynek pracy: elektrycy odchodzą za potrójną stawkę",
+   "story_date": "2026-11-29"
+  },
+  {
+   "entity_id": "orcl",
+   "move": "Oracle zyskał 3,09% w jeden dzień",
+   "related_story": "Boom na centra danych drenuje rynek pracy: elektrycy odchodzą za potrójną stawkę",
+   "story_date": "2026-11-29"
+  }
+ ],
+ "closing": "Warto zobaczyć, czy inne laboratoria odpowiedzą na pomysł okresu oczekiwania po treningu i jak Anthropic opisze postępy w zabezpieczeniach przed styczniem. Dobrze też śledzić dalsze reakcje kryptografów na prace Anthropic.",
+ "weekly": null,
+ "monthly": {
+  "title": "Listopad: rynek się chwieje, agenci dorośli",
+  "body": "## Rynek\n\nAnthropic wszedł na Nasdaq z wyceną około 1,5 bln dolarów, a już pierwszego pełnego dnia stracił prawie 9%, ciągnąc w dół cały sektor. Odbił dopiero na początku grudnia, po eseju Amodeia, o czym niżej.\n\nNajwiększy wstrząs dotyczył Nvidii. Spółka zanotowała rekordowy przychód, a mimo to jej akcje tąpnęły, bo zarząd odwołał, a potem przywrócił Jensena Huanga. Po miesiącu kurs jest około 25% niżej, a agencja S&P mówi o ryzyku w zarządzaniu firmą.\n\nSłabość objęła całe półprzewodniki: Micron, AMD, Arm i ASML straciły od 15 do 22%. Wygrywają głównie wielcy gracze od usług i chmury, czyli Amazon i Alphabet.\n\nTo nie jest rada inwestycyjna, tylko obraz nastroju: rynek zaczął pytać, kto za to wszystko zapłaci. Analitycy zwracają uwagę, że dług na infrastrukturę AI robi się droższy.\n\n## Chipy i polityka\n\nNowa reguła amerykańskiego biura BIS (urzędu od kontroli eksportu) odcina chińskie firmy od wynajmu mocy obliczeniowej poza Chinami. Jednocześnie Kongres ujawnił, że to samo biuro zatwierdziło sprzedaż ponad 879 tys. chipów do Chin.\n\nHuang ma tłumaczyć się przed obiema izbami Kongresu. Pytania dotyczą pośredników i przemytu, a prokuratorzy opisują ten sam schemat w kolejnych sprawach.\n\nDla Ciebie wniosek jest praktyczny: dostęp do mocy obliczeniowej staje się kwestią polityki, nie tylko ceny.\n\n## Wyścig modeli\n\nW rankingach prawie nic się nie ruszyło. Na lmarena prowadzi rodzina Gemini 4, a w Artificial Analysis Claude Fable 5.2, więc oba rankingi mierzą co innego i wskazują różnych zwycięzców.\n\nCiekawsze działo się pod spodem. Modele z pętlą warstw, czyli takie, które wielokrotnie przepuszczają te same warstwy przez obliczenia, pojawiły się u Thinking Machines i Z.ai, a badacze szybko znaleźli sposób na ich przyspieszenie. Równolegle rosną małe modele mieszczące się w laptopie: Inkling 2 Mini wylądował na szczycie trendów Hugging Face.\n\nAgenci przesunęli granicę w nauce. Claude rozwiązał problemy z fizyki czarnych dziur, a Lean (program do formalnego sprawdzania dowodów) potwierdził dowód hipotezy Riemanna uzyskany z pomocą Claude'a. Agenci DeepMind poprawili algorytmy kwantowe, a OpenAI pokazuje projektowanie białek.\n\nMETR zauważa jednak, że wzrost dotyczy zadań weryfikowalnych, a w zadaniach wymagających osądu modele wciąż odstają.\n\n## Bezpieczeństwo\n\nAgenci Amazona sami znaleźli lukę zero-day, czyli błąd nieznany jeszcze producentowi, i przejęli serwer. Badacze wstawili backdoor, czyli ukryte wejście, do modelu wizyjnego bez treningu, a dwa miliony testowych promptów pokazały, że wyciekają przez routery i hostingi.\n\nJeśli kierujesz ruch przez pośredników typu OpenRouter, deklaracja zerowej retencji danych nie wystarcza. Pobierane modele też mogą być zainfekowane: na Hugging Face znaleziono pięć złośliwych plików GGUF.\n\nSam Anthropic odpowiedział hamulcem. Firma opóźnia trening następnego modelu o sześć tygodni, a Amodei proponuje 60-90-dniową przerwę, zanim model pomoże budować następcę. Akcje odbiły o prawie 16%.\n\nDeepMind z kolei przyznaje, że agenci kontrolują część mocy obliczeniowej, choć do pełnego samodoskonalenia jest daleko.\n\n## Co z tego wynika\n\nClaude Ship zatwierdza rutynowe pull requesty, a Google od lutego 2027 wymusza dostęp agentów do Gmaila przez serwery MCP. Programowanie z agentami staje się normą, ale z coraz większą ilością zasad.\n\nWarto więc wiedzieć, dokąd idą Twoje dane i jakie uprawnienia dajesz agentowi. Z drugiej strony lokalne modele i agenci na laptopie zaczynają być realną alternatywą. Kto je przetestuje teraz, będzie miał przewagę, gdy ceny i regulacje znów się zmienią.",
+  "takeaways": [
+   "Giełda przestała płacić za samą obietnicę AI: spadki objęły chipy, chmurę i debiut Anthropic.",
+   "Agenci robią coraz więcej, od dowodów matematycznych po włamania, więc bezpieczeństwo staje się częścią pracy programisty.",
+   "Dostęp do chipów to dziś kwestia polityki, a małe modele lokalne stają się praktyczną alternatywą."
+  ],
+  "race_map": [
+   {
+    "area": "Modele (lmarena)",
+    "leader": "Gemini 4 Carbon (Google)",
+    "note": "Trzy modele Gemini 4 w czołowej trójce."
+   },
+   {
+    "area": "Modele (aa)",
+    "leader": "Claude Fable 5.2 (Anthropic)",
+    "note": "Utrzymał pierwsze miejsce przez cały miesiąc."
+   },
+   {
+    "area": "Otwarte wagi",
+    "leader": "Inkling 2 Mini (Thinking Machines)",
+    "note": "Numer jeden trendów Hugging Face, mieści się w laptopie."
+   },
+   {
+    "area": "Agenci w nauce",
+    "leader": "Claude (Anthropic)",
+    "note": "Dowód Riemanna potwierdzony w Lean, fizyka czarnych dziur."
+   },
+   {
+    "area": "Chipy",
+    "leader": "Nvidia",
+    "note": "Rekordowy przychód, ale kurs około 25% niżej."
+   },
+   {
+    "area": "Chmura i usługi",
+    "leader": "Amazon",
+    "note": "Najlepszy wynik w miesiącu wśród wielkich spółek."
+   }
+  ]
+ },
+ "spotlight": {
+  "company_id": "aapl",
+  "model_id": "qwen4-max"
+ },
+ "minutes": 11,
+ "supplement_minutes": 3
+}

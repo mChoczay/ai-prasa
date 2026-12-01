@@ -39,7 +39,7 @@
    ],
    "why_it_matters": "Jako największy producent pamięci i jeden z dwóch największych dostawców smartfonów, Samsung kontroluje kluczowe podzespoły, od których zależy rozwój infrastruktury AI.",
    "updated_at": "2026-11-19",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-11-30",
    "image": null
   },
   {
@@ -293,7 +293,7 @@
    ],
    "why_it_matters": "Opus to najmocniejszy poziom w rodzinie Claude, która konkuruje w czołówce modeli językowych i jest też wykorzystywana w programowaniu wspomaganym AI.",
    "updated_at": "2026-11-20",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-11-30",
    "image": null
   },
   {
@@ -929,6 +929,22 @@
    "why_it_matters": "Dostarcza serwery, na których działa infrastruktura AI, więc jest jednym z ważnych dostawców sprzętu dla rozwoju sztucznej inteligencji.",
    "updated_at": "2026-11-19",
    "last_spotlight_at": "2026-11-27",
+   "image": null
+  },
+  {
+   "id": "step-5",
+   "type": "model",
+   "name": "Step 5",
+   "aliases": "",
+   "ticker": "",
+   "summary": "Step 5 to model AI opracowany przez StepFun, chińską firmę z Szanghaju. Według zestawienia Artificial Analysis (aa) zajmuje 20. miejsce w rankingu. Materiały referencyjne nie opisują szczegółowo jego architektury ani zastosowań.",
+   "owner": "StepFun (Shanghai Jieyue Xingchen Intelligent Technology Co., Ltd)",
+   "key_products": [
+    "Step 5"
+   ],
+   "why_it_matters": "Model z czołówki rankingu Artificial Analysis pokazuje pozycję StepFun wśród chińskich laboratoriów AI, które rywalizują z zachodnimi modelami.",
+   "updated_at": "2026-12-01",
+   "last_spotlight_at": null,
    "image": null
   },
   {

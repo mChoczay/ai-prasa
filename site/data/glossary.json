@@ -41,6 +41,11 @@
    "explain": "To obraz zbudowany z siatki pikseli, czyli kropek w określonych kolorach, jak zdjęcie w formacie JPG czy PNG. Przypomina mozaikę, w której każdy kafelek ma ustalony kolor i nie da się łatwo zmienić kształtu linii. Ten artykuł pokazuje, że zamiast generować bitmapy, lepiej, by model pisał kod grafiki, bo wtedy wszystko da się edytować."
   },
   {
+   "id": "blackwell",
+   "term": "Blackwell",
+   "explain": "To nazwa architektury układów graficznych Nvidia, czyli generacji chipów używanych do obliczeń AI. Różne generacje różnią się wydajnością, podobnie jak kolejne modele samochodów tego samego producenta. W tekście mowa o tym, że takie układy trafią do centrów danych Cerebras."
+  },
+  {
    "id": "chain-of-thought",
    "term": "chain of thought",
    "explain": "To zapisywany krok po kroku tok rozumowania modelu, widoczny zanim poda odpowiedź. Można to porównać do pokazywania na kartce obliczeń, a nie tylko wyniku. Jest ważny, bo pozwala ludziom sprawdzić, czy model nie kombinuje czegoś niepokojącego. Tutaj autorzy zwracają uwagę, że nowa architektura z pętlą rozumuje bez zapisywania całego toku, co utrudnia tę kontrolę."
@@ -71,9 +76,24 @@
    "explain": "To biblioteka do budowy interfejsów graficznych, popularna wśród twórców narzędzi i gier. Jest lekka i prosta, więc łatwo ją wbudować w mały program. Dzięki niej Prospero może działać jako jeden plik bez dużych zależności."
   },
   {
+   "id": "deep-research",
+   "term": "deep research",
+   "explain": "To tryb pracy agenta, który samodzielnie szuka informacji w sieci, czyta strony i składa z nich obszerną odpowiedź. Działa jak student piszący referat, który przegląda wiele źródeł zamiast jednego podręcznika. Taki agent potrzebuje wielu wyszukiwań, więc jego trening bywa bardzo drogi."
+  },
+  {
    "id": "dekodowanie-spekulatywne",
    "term": "dekodowanie spekulatywne",
    "explain": "Dekodowanie spekulatywne to sposób przyspieszania odpowiedzi modelu. Mały, szybki model zgaduje kilka kolejnych słów naraz, a duży model tylko je sprawdza zamiast generować każde od zera. Efekt jest taki, jak gdy szybki pomocnik szkicuje tekst, a redaktor go zatwierdza, zamiast pisać wszystko samodzielnie."
+  },
+  {
+   "id": "destylacja",
+   "term": "destylacja",
+   "explain": "To sposób uczenia małego modelu na odpowiedziach większego. Przypomina ucznia, który przepisuje notatki od najlepszego kolegi zamiast samodzielnie studiować. W tekście podkreślono, że ten model uczy się bez tej metody, więc nie opiera się na cudzym modelu."
+  },
+  {
+   "id": "django",
+   "term": "Django",
+   "explain": "To popularny framework do budowania stron i aplikacji internetowych w języku Python. Można go porównać do gotowego szkieletu domu, w którym większość instalacji już jest. W tekście chodzi o to, że narzędzie wspiera ten framework, ale tylko po dodatkowej instalacji."
   },
   {
    "id": "dostawcy-inferencji",
@@ -144,6 +164,11 @@
    "id": "horyzont-czasowy",
    "term": "horyzont czasowy",
    "explain": "To miara tego, jak długie zadanie model potrafi wykonać, wyrażona w czasie, który na nie potrzebuje człowiek. Można to porównać do pytania, czy praktykant poradzi sobie z zadaniem na godzinę, czy na cały tydzień pracy. Wykres pokazuje, że te długości rosną szybko. Ważne jest też to, że wyniki są dobre głównie tam, gdzie sukces da się łatwo sprawdzić automatycznie."
+  },
+  {
+   "id": "hugging-face",
+   "term": "Hugging Face",
+   "explain": "To największa platforma, na której społeczność udostępnia modele AI, zbiory danych i narzędzia. Można ją porównać do wspólnej biblioteki, do której każdy może wstawić książkę. Przejęcie takiej platformy daje dużemu graczowi duży wpływ na to, co i jak jest udostępniane."
   },
   {
    "id": "hybrydowa-architektura",
@@ -231,6 +256,11 @@
    "explain": "To zestaw kroków, które mówią komputerowi kwantowemu, jakie operacje ma wykonać, podobnie jak przepis mówi kucharzowi, co ma zrobić po kolei. Jego jakość decyduje o tym, czy obliczenie w ogóle zmieści się w możliwościach dzisiejszego sprzętu. W tej historii agenci poprawiają takie przepisy, a potem dowodzą matematycznie, że działają poprawnie."
   },
   {
+   "id": "open-weights",
+   "term": "open weights",
+   "explain": "Model z otwartymi wagami to taki, którego wyuczone parametry można pobrać i uruchomić na własnym sprzęcie. Działa to trochę jak udostępnienie gotowego przepisu razem ze składnikami, który można odtworzyć i zmodyfikować. Dla firm i programistów oznacza to większą kontrolę nad modelem, ale nie zawsze pełną wiedzę o tym, jak został zbudowany."
+  },
+  {
    "id": "open-weight",
    "term": "open-weight",
    "explain": "To modele, których gotowe wagi, czyli wyuczone parametry, są publicznie udostępnione do pobrania i uruchomienia. Można to porównać do przepisu opublikowanego w książce, który każdy może ugotować u siebie w domu. Różni się to od modeli dostępnych tylko przez płatne API. W tej sprawie chodzi o ryzyko, że firmy z USA korzystają z chińskich modeli tego typu."
@@ -256,9 +286,19 @@
    "explain": "To skrót drogi w sieci neuronowej: wynik warstwy jest dodawany do jej wejścia, zanim trafi dalej. Działa jak notatka, która przechodzi z kartki na kartkę, a każda warstwa tylko coś do niej dopisuje. Autorzy DCA twierdzą, że przy takim dodawaniu wczesne informacje się rozmywają, dlatego ten mechanizm jest w tekście zamieniany na coś sprytniejszego."
   },
   {
+   "id": "post-trening",
+   "term": "post-trening",
+   "explain": "To etap dopracowywania modelu po jego wstępnym wyuczeniu na ogromnej ilości danych. Przypomina szlifowanie diamentu po wydobyciu: model już wie dużo, ale dopiero dodatkowe uczenie nadaje mu pożądane zachowania. W tej historii chodzi o możliwość takiego dopracowania na nowych maszynach."
+  },
+  {
    "id": "pozew-wzajemny",
    "term": "pozew wzajemny",
    "explain": "To pozew złożony w odpowiedzi na pozew, który wcześniej wniosła druga strona. Działa jak kontratak w sporze sądowym, w którym każdy zarzuca drugiemu to samo. Tutaj OpenAI odpowiada na skargę Apple, oskarżając je o podobne naruszenia."
+  },
+  {
+   "id": "prawo-skalowania",
+   "term": "prawo skalowania",
+   "explain": "To zależność pokazująca, jak jakość modelu rośnie wraz z większą ilością danych, mocy obliczeniowej i rozmiaru. Pozwala na przewidzenie wyniku dużego modelu na podstawie krótszych, tańszych testów. Podobnie jak lekarz, który po kilku badaniach próbnych szacuje, jak zareaguje pacjent na pełną kurację."
   },
   {
    "id": "pretrening",
@@ -341,6 +381,16 @@
    "explain": "To złośliwe oprogramowanie, które po zainstalowaniu pozwala atakującemu sterować cudzym komputerem z dowolnego miejsca. Przypomina podrobiony klucz, którym ktoś po cichu otwiera Twoje drzwi, kiedy tylko chce. W tej historii ukryto go za ostatnim tensorem modelu, więc pobranie pliku mogło oznaczać przejęcie maszyny."
   },
   {
+   "id": "type-checker",
+   "term": "type checker",
+   "explain": "To narzędzie, które sprawdza w kodzie Pythona, czy typy danych się zgadzają, zanim program ruszy. Działa jak korektor, który wyłapuje błędy przed drukiem książki, a nie dopiero po wydaniu. Dzięki temu mniej błędów trafia na produkcję, czyli do działających usług."
+  },
+  {
+   "id": "ultraservers",
+   "term": "UltraServers",
+   "explain": "To serwery łączące wiele układów GPU w jeden duży system, który działa jak jedna maszyna. Wyobraź sobie zespół kucharzy pracujących przy jednym stole zamiast w osobnych kuchniach. Dzięki temu można trenować i uruchamiać bardzo duże modele, które nie zmieściłyby się na pojedynczym układzie."
+  },
+  {
    "id": "use-after-free",
    "term": "use-after-free",
    "explain": "To rodzaj błędu w programie, w którym kod korzysta z obszaru pamięci po tym, jak został już zwolniony. Można to porównać do oddania klucza do mieszkania i dalszego wchodzenia do środka, bo ktoś inny może już tam zamieszkać. Atakujący może wykorzystać ten moment, by wstrzyknąć własne dane lub polecenia. W tej historii właśnie taki błąd pozwala wyjść z zabezpieczeń Ghostscripta."
@@ -351,9 +401,19 @@
    "explain": "Vibe coding to pisanie oprogramowania przez opisywanie, czego się chce, zamiast pisania kodu ręcznie. Programista ufa agentowi AI i sprawdza efekt, a nie każdą linijkę. W tym artykule ten sam sposób pracy służy do przerabiania cudzych urządzeń."
   },
   {
+   "id": "vllm-i-sglang",
+   "term": "vLLM i SGLang",
+   "explain": "To popularne programy służące do uruchamiania modeli językowych tak, by odpowiadały szybko i obsłużyły wielu użytkowników naraz. Działają jak silnik i skrzynia biegów, które sprawiają, że model jeździ sprawniej. Brak wsparcia od pierwszego dnia oznaczałby, że trzeba by czekać na gotowe rozwiązania."
+  },
+  {
    "id": "wagi-modelu",
    "term": "wagi modelu",
    "explain": "Liczby, które określają, jak model przetwarza dane. Można je porównać do nastaw w skomplikowanym urządzeniu. Zmieniając je bezpośrednio, a nie przez trening, można wpłynąć na zachowanie modelu."
+  },
+  {
+   "id": "wnioskowanie-inference",
+   "term": "wnioskowanie (inference)",
+   "explain": "To użycie już wytrenowanego modelu do odpowiadania na pytania, a nie jego uczenie. Przypomina egzamin, podczas gdy nauka to lata przygotowań. Przyspieszenie tego etapu ma znaczenie, bo to właśnie on generuje koszty i opóźnienia w pracy agentów."
   },
   {
    "id": "zamknieta-sesja",

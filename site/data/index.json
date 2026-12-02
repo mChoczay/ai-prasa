@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-02",
+   "kind": "daily",
+   "lead_title": "Nvidia ogłasza Nemotron 4. Trzy rozmiary modelu, pierwszy trafi do użytku na początku 2027",
+   "minutes": 12,
+   "categories": [
+    "modele",
+    "inwestycje",
+    "narzedzia",
+    "gielda"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "kind": "daily",
    "lead_title": "Anthropic opóźnia trening kolejnego modelu o sześć tygodni. Ma poprawić bezpieczeństwo i ograniczyć samodoskonalenie",

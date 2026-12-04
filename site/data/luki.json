@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-26T05:30:38.673Z",
+ "updated_at": "2026-12-04T05:30:16.721Z",
  "vulns": [
   {
    "key": "CVE-2026-99362",
@@ -112,7 +112,7 @@
    "status": "open",
    "fixed_in": "",
    "first_date": "2026-11-22",
-   "checked_at": "2026-11-26T05:30:36.947Z",
+   "checked_at": "2026-12-04T05:30:15.011Z",
    "patched_at": "",
    "story": {
     "date": "2026-11-22",
@@ -126,11 +126,11 @@
    "product": "OpenSSL",
    "summary": "Błąd przepełnienia bufora w funkcji EVP_EncodeBlock() może zostać wywołany przez niepoprawne dane wejściowe, a według autora poprawki da się go uruchomić z linii poleceń.",
    "severity": "średnia",
-   "status": "open",
-   "fixed_in": "",
+   "status": "patched",
+   "fixed_in": "4.1.1",
    "first_date": "2026-11-20",
-   "checked_at": "2026-11-26T05:30:36.947Z",
-   "patched_at": "",
+   "checked_at": "2026-12-04T05:30:15.011Z",
+   "patched_at": "2026-12-04T05:30:15.011Z",
    "story": {
     "date": "2026-11-20",
     "n": 5,

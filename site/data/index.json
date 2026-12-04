@@ -1,6 +1,19 @@
 {
  "editions": [
   {
+   "date": "2026-12-04",
+   "kind": "daily",
+   "lead_title": "Qwen4-35B-A3B na Apache-2.0. Multimodalny MoE z kontekstem 1M działa od pierwszego dnia w llama.cpp i vLLM",
+   "minutes": 11,
+   "categories": [
+    "modele",
+    "narzedzia",
+    "inwestycje",
+    "gielda",
+    "rankingi"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "kind": "daily",
    "lead_title": "Nvidia ogłasza Nemotron 4. Trzy rozmiary modelu, pierwszy trafi do użytku na początku 2027",

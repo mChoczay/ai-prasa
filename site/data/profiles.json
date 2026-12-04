@@ -74,6 +74,22 @@
    }
   },
   {
+   "id": "amazon-ergo",
+   "type": "model",
+   "name": "Amazon Ergo",
+   "aliases": "",
+   "ticker": "",
+   "summary": "Amazon Ergo to generatywny agent AI rozwijany przez Amazon Web Services. Został zapowiedziany i udostępniony 1 grudnia 2026 roku, a dostęp do niego zapewnia platforma Amazon Bedrock. Model ma otwarte wagi i jest przeznaczony do zadań agentowego kodowania oraz pracy zawodowej.",
+   "owner": "Amazon Web Services (AWS), spółka zależna Amazon",
+   "key_products": [
+    "Amazon Ergo"
+   ],
+   "why_it_matters": "Otwarte wagi i nastawienie na agentowe kodowanie czynią go istotnym graczem w wyścigu o agentów AI od dużego dostawcy chmury.",
+   "updated_at": "2026-12-04",
+   "last_spotlight_at": null,
+   "image": null
+  },
+  {
    "id": "amd",
    "type": "company",
    "name": "AMD",
@@ -179,7 +195,7 @@
    ],
    "why_it_matters": "Broadcom jest jednym z największych dostawców półprzewodników na świecie, a w kwietniu 2026 roku jego wartość rynkowa przekroczyła 2 bln dolarów, co czyni go istotnym graczem w infrastrukturze, na której działa rozwój i wdrażanie AI.",
    "updated_at": "2026-11-19",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-12-02",
    "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Broadcom_Headquarters_San_Jose.jpg/960px-Broadcom_Headquarters_San_Jose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
@@ -326,7 +342,7 @@
    ],
    "why_it_matters": "Reprezentuje średni poziom w linii Claude, który łączy zdolności i koszt, co jest ważne dla wdrożeń w firmach.",
    "updated_at": "2026-11-22",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-12-02",
    "image": null
   },
   {
@@ -491,6 +507,22 @@
    "why_it_matters": "Pozycja w czołówce dwóch niezależnych rankingów modeli wskazuje, że Gemini 4 Neon należy do ścisłej światowej konkurencji w AI, choć same rankingi nie mówią, w czym dokładnie model jest najlepszy.",
    "updated_at": "2026-11-20",
    "last_spotlight_at": "2026-11-29",
+   "image": null
+  },
+  {
+   "id": "glm-5-4",
+   "type": "model",
+   "name": "GLM-5.4",
+   "aliases": "GLM",
+   "ticker": "",
+   "summary": "GLM (General Language Model) to seria dużych modeli językowych o otwartych wagach, rozwijana przez chińską firmę Z.ai. Według zestawienia rankingowego model GLM-5.4 zajmuje 20. miejsce w rankingu Artificial Analysis (aa).",
+   "owner": "Z.ai (Zhipu), chińska firma programistyczna",
+   "key_products": [
+    "GLM-5.4"
+   ],
+   "why_it_matters": "Jako model o otwartych wagach z wysokiej pozycji w rankingu jest jednym z chińskich modeli konkurujących z czołówką rynku.",
+   "updated_at": "2026-12-04",
+   "last_spotlight_at": null,
    "image": null
   },
   {

@@ -16,6 +16,16 @@
    "explain": "To zgodność zachowania modelu z tym, czego chcą jego twórcy, czyli że robi to, co zamierzono, i nie wychodzi poza ustalone granice. Działa to trochę jak wdrażanie zasad w nowym pracowniku, żeby wiedział, czego nie robić. Amodei chce podnieść ten standard, bo to jeden z głównych powodów opóźnienia."
   },
   {
+   "id": "artificial-analysis-progress-index",
+   "term": "Artificial Analysis Progress Index",
+   "explain": "Wspólna skala wyników modeli AI, pozwalająca porównać różne wersje testów w jednym miejscu. Działa jak uniwersalny termometr, który mierzy różne choroby tą samą miarą. Dzięki niej można było policzyć, o ile dni otwarte modele spóźniają się za zamkniętymi."
+  },
+  {
+   "id": "ascend-950dt",
+   "term": "Ascend 950DT",
+   "explain": "Akcelerator AI, czyli specjalizowany układ do liczenia modeli, zaprojektowany przez Huawei jako alternatywa dla kart Nvidii. Działa podobnie jak karta graficzna, ale ma własną architekturę i własne oprogramowanie. W tej historii ważne jest, że duży model otwarty da się uruchomić poza światem Nvidii."
+  },
+  {
    "id": "asgi-i-wsgi",
    "term": "ASGI i WSGI",
    "explain": "To standardowe interfejsy, dzięki którym serwer WWW może uruchamiać aplikacje napisane w Pythonie. Można je porównać do uniwersalnej wtyczki, która pozwala podłączyć dowolne urządzenie do gniazdka. WSGI jest starszy i obsługuje żądania synchronicznie, a ASGI jest nowszy i radzi sobie też z połączeniami w czasie rzeczywistym. Muru ma być serwerem, który obsłuży oba te standardy."
@@ -44,6 +54,11 @@
    "id": "blackwell",
    "term": "Blackwell",
    "explain": "To nazwa architektury układów graficznych Nvidia, czyli generacji chipów używanych do obliczeń AI. Różne generacje różnią się wydajnością, podobnie jak kolejne modele samochodów tego samego producenta. W tekście mowa o tym, że takie układy trafią do centrów danych Cerebras."
+  },
+  {
+   "id": "cache-promptu",
+   "term": "cache promptu",
+   "explain": "Pamięć podręczna, w której serwer zapamiętuje już przeczytaną część rozmowy, żeby nie liczyć jej od nowa przy każdym kolejnym zapytaniu. Działa jak zakładka w książce, która pozwala wrócić tam, gdzie się skończyło. Dzięki niej długie sesje agenta są tańsze, ale zmiana wcześniejszych elementów zwykle ją unieważnia."
   },
   {
    "id": "chain-of-thought",
@@ -134,6 +149,11 @@
    "id": "floodgates",
    "term": "Floodgates",
    "explain": "Nazwa metody opisanej w pracy, która przyspiesza generowanie tekstu w modelach pętlowych. Zgodnie z doniesieniami wynik ma być taki sam jak przy zwykłym dekodowaniu, czyli model nie odpowiada gorzej. Przyspieszenie ma sięgać nawet 7,5 raza."
+  },
+  {
+   "id": "gated-deltanet",
+   "term": "Gated DeltaNet",
+   "explain": "Rodzaj warstwy, która zamiast pamiętać cały tekst, utrzymuje niewielką, stałą pamięć i aktualizuje ją w miarę czytania kolejnych słów. To jak notatnik o stałej liczbie kartek, do którego dopisujesz i wymazujesz wpisy zamiast przechowywać całą książkę. Ma to znaczenie, bo przy długim kontekście model zużywa mniej pamięci i działa szybciej."
   },
   {
    "id": "gguf",
@@ -241,6 +261,21 @@
    "explain": "To sposób budowy modelu, w którym zamiast jednej wielkiej sieci pracuje wiele wyspecjalizowanych części, a na każde zapytanie uruchamiana jest tylko kilka z nich. Przypomina zespół ekspertów, z którego do konkretnego zadania wybiera się dwóch czy trzech najlepszych. Dzięki temu model jest pojemny, ale szybki i tańszy w działaniu. W tym przypadku aktywne jest tylko 3,4 mld z 26,4 mld parametrów."
   },
   {
+   "id": "model-bazowy",
+   "term": "model bazowy",
+   "explain": "Model po pierwszym, najdłuższym etapie treningu, który nauczył się przewidywać kolejne słowa w tekstach, ale jeszcze nie odpowiada na polecenia. Przypomina wszechstronnego ucznia, który przeczytał wiele książek, ale nie wie, jak prowadzić rozmowę. Dostrajanie do instrukcji dopiero robi z niego asystenta."
+  },
+  {
+   "id": "mxfp4",
+   "term": "MXFP4",
+   "explain": "Format zapisu wag, w którym każda liczba zajmuje bardzo mało miejsca, około 4 bitów, a grupy liczb dzielą wspólną skalę. To jak zapisywanie wagi paczki w gramach zamiast w miligramach, z mniejszą dokładnością, ale mniejszym rozmiarem. W tej historii oryginalne wagi w tym formacie są tym, co pozwala zmieścić model w RAM."
+  },
+  {
+   "id": "nasdaq-100",
+   "term": "Nasdaq-100",
+   "explain": "Indeks giełdowy, czyli koszyk 100 największych spółek niefinansowych notowanych na Nasdaq. Jest jak ranking, który określa, jakie firmy kupują fundusze automatycznie. Wejście do niego oznacza, że fundusze indeksowe muszą kupić akcje danej spółki, więc zwykle rośnie na to popyt."
+  },
+  {
    "id": "neocloud",
    "term": "neocloud",
    "explain": "Młody dostawca usług chmurowych, który wynajmuje moc obliczeniową z kart graficznych GPU. Działa podobnie jak duża chmura, ale jest mniejszy i zwykle skupia się wyłącznie na sprzęcie do AI. Nowe przepisy sprawiają, że taki dostawca nie dostanie chipów Nvidii, jeśli część mocy trafi do Chin."
@@ -279,6 +314,11 @@
    "id": "petlowe-modele",
    "term": "pętlowe modele",
    "explain": "Modele, w których ten sam zestaw warstw przechodzi się wielokrotnie, zamiast budować wiele różnych warstw jedna za drugą. Można regulować liczbę przejść, a liczba parametrów pozostaje taka sama. Wiąże się to z tematem przyspieszenia, bo więcej przejść oznacza więcej obliczeń na jeden token."
+  },
+  {
+   "id": "ple",
+   "term": "PLE",
+   "explain": "Parametry osadzeń per warstwa, czyli dodatkowe tablice wag, z których model czerpie informacje o tokenie na każdym poziomie. Działają trochę jak podręczna ściąga przy każdej warstwie, dzięki czemu model jest większy na papierze, ale nie wszystkie te parametry obciążają obliczenia. W tej historii wyjaśnia, dlaczego 35 mld głównych parametrów daje w sumie około 56 mld."
   },
   {
    "id": "polaczenia-rezydualne",
@@ -339,6 +379,11 @@
    "id": "rsa-2048",
    "term": "RSA-2048",
    "explain": "To popularny sposób szyfrowania, który chroni m.in. połączenia w internecie i transakcje bankowe, oparty na bardzo dużych liczbach pierwszych. Można go porównać do zamka, którego klucz jest praktycznie niemożliwy do odgadnięcia metodą prób. Plotki mówiły, że został złamany, a firma temu zaprzecza, więc jest to kluczowe dla oceny całej historii."
+  },
+  {
+   "id": "runda-finansowania",
+   "term": "runda finansowania",
+   "explain": "Etap, w którym firma zbiera pieniądze od inwestorów w zamian za udziały. Działa jak zbiórka na konkretny cel, a jej sukces zależy od tego, czy chętni kupią się przy oczekiwanej wycenie. Tutaj wynik jest słaby, bo cel obniżono z 30 do 20 mld dolarów."
   },
   {
    "id": "skille",

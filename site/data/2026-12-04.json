@@ -1,0 +1,1669 @@
+{
+ "date": "2026-12-04",
+ "edition": "daily",
+ "generated_at": "2026-12-04T07:33:10.151Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, Alibaba wypuściła Qwen4-35B-A3B na licencji Apache-2.0, a giełda dalej przeceniała sektor chipów. Poniżej model, który od razu wszedł na pierwsze miejsce listy Hugging Face, oraz krótkie wyjaśnienie tygodniowych spadków.",
+ "lead_story": {
+  "title": "Qwen4-35B-A3B na Apache-2.0. Multimodalny MoE z kontekstem 1M działa od pierwszego dnia w llama.cpp i vLLM",
+  "category": "modele",
+  "status": "potwierdzone",
+  "is_update": false,
+  "lede": "Zespół Qwen z Alibaby opublikował na Hugging Face model Qwen4-35B-A3B: multimodalny MoE z oknem 1 mln tokenów na licencji Apache-2.0. Wsparcie w głównych silnikach inferencji działa od pierwszego dnia.",
+  "body": "Qwen4-35B-A3B to natywnie multimodalny model typu Mixture-of-Experts, czyli taki, w którym dla każdego tokenu działa tylko część parametrów. Ma około 35 mld parametrów głównych i około 3,8 mld aktywnych na token.\n\nDochodzi około 20,5 mld parametrów osadzeń per warstwa (PLE), co daje około 56 mld łącznie. Model przyjmuje tekst, obrazy i wideo.\n\nArchitektura rozwija podgląd z Qwen3.8-Flash-Next. Dekoder dziesięć razy powtarza ten sam wzorzec czterech warstw. Trzy pierwsze używają Gated DeltaNet, który aktualizuje pamięć o stałym rozmiarze w trakcie czytania kolejnych tokenów. Czwarta to Qwen Sparse Attention (QSA), w której token patrzy wstecz na pojedyncze tokeny z całego kontekstu.\n\nQSA działa selektywnie. Mały indeksator grupuje tokeny po cztery i uśrednia ich klucze. Dla każdego zapytania wybiera do 512 grup, więc warstwa czyta do 2048 tokenów plus kilka z ostatniej, niepełnej grupy. Dzięki temu okno 1 mln tokenów nie wymaga pełnej uwagi nad całym kontekstem.\n\nZmieniono też przepływ informacji między warstwami. Każdy token startuje z czterema kopiami osadzenia, które stają się czterema strumieniami rezydualnymi. Wyuczone bramki mieszają je przed każdym blokiem uwagi lub MoE, a wyjście bloku wraca do strumieni ze skalą ustawianą osobno dla każdego z nich.\n\nNajwiększy pojedynczy element siedzi w drugiej warstwie: tabela PLE z 20,5 mld parametrów. Każdy token czyta z niej tylko 16 wierszy. To tania w obliczeniach pojemność, bo większość tych parametrów to odczyty z tablicy, a nie mnożenia macierzy.\n\nCzęść wizyjna to transformer wizyjny z łatkami 16×16, scalanymi po 2×2 w jeden token. Wideo jest próbkowane po 2 klatki na sekundę i grupowane w pary. Autorzy z Hugging Face piszą, że model w wybranych testach dorównuje większemu Qwen 3.8 Flash Next, a czasem go przewyższa. Pełne wyniki są w karcie modelu na stronie Qwen.\n\nWsparcie na starcie obejmuje transformers, llama.cpp, vLLM, SGLang, MLX oraz Inference Providers i Inference Endpoints. Kwantyzacje GGUF w wariantach Q4_K_M, Q6_K i Q8_0 są już na Hubie.\n\nSpekulatywne dekodowanie MTP z trzema tokenami roboczymi przyspieszyło generowanie o 22% na Apple Silicon M5 w kwantyzacji Q4, według Hugging Face. Poziom rozumowania ustawisz parametrem z wartościami xhigh, high, low lub off, domyślnie high.\n\nW poradniku jest też przykład dostrajania: TRL i AsyncGRPOTrainer uczą adapter, który klasyfikuje alerty bezpieczeństwa i cytuje dowody. Wsparcie mlx-lm dla części językowej dopiero trafia do oficjalnego repozytorium.",
+  "for_you": "Model o 3,8 mld aktywnych parametrów z oknem 1M i Apache-2.0 nadaje się do lokalnych agentów i prac na długim kontekście bez problemów licencyjnych. Sprawdź kwantyzację Q4 w llama.cpp z MTP i porównaj jakość z obecnym modelem lokalnym.",
+  "sources": [
+   {
+    "name": "Hugging Face Blog: Welcome Qwen 4",
+    "url": "https://huggingface.co/blog/qwen4",
+    "primary": false
+   },
+   {
+    "name": "Qwen4-35B-A3B (Hugging Face)",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "primary": true
+   }
+  ],
+  "image_topic": "Qwen",
+  "image": {
+   "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "credit": "huggingface.co",
+   "link": "https://huggingface.co/blog/qwen4"
+  },
+  "may_affect": [
+   "qwen4-max",
+   "qwen3-8-max",
+   "gemini-3-8-flash"
+  ],
+  "disclaimer": null,
+  "image_fallback": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Qwen_3_chatbot_example_screenshot.webp/960px-Qwen_3_chatbot_example_screenshot.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "Software: Alibaba Cloud Screenshot: VulcanSphere / Public domain, Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Qwen_3_chatbot_example_screenshot.webp"
+  },
+  "terms": [
+   "ple",
+   "gated-deltanet"
+  ]
+ },
+ "stories": [
+  {
+   "title": "MiniMax-M4: otwarty model 2,74T parametrów z kontekstem 1M. Działa na chipach Huawei Ascend",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "MiniMax opublikował wagi M4, multimodalnego modelu MoE z 2,74 biliona parametrów łącznie i 66 mld aktywnych na token. Okno kontekstu ma 1 mln tokenów.",
+   "body": "MoE (Mixture-of-Experts) to architektura, w której na każdy token pracuje tylko część parametrów. W M4 jest to 66 mld z 2,74 bln.\n\nAutorzy twierdzą, że M4 wyznacza nową granicę wśród modeli z otwartymi wagami, zwłaszcza w długich zadaniach programistycznych i agentowych. Nie ma na to niezależnego potwierdzenia.\n\nNajciekawsza jest strona sprzętowa. Model projektowano pod różne akceleratory, nie tylko pod Nvidię. Firma twierdzi, że na chipie Ascend 950DT (akcelerator Huawei) M4 daje wyższą przepustowość i niższe opóźnienie niż wiele mniejszych otwartych modeli na GB300 od Nvidii.\n\nŻeby obejść ograniczenia pamięci HBM (szybkiej pamięci na kartach), MiniMax wprowadza uwagę MSA2 oraz MFlashKV. Pozwalają one zrzucać cache KV prosto na dyski SSD bez utraty opóźnień, jak deklarują autorzy.\n\nTrening z RL (uczeniem ze wzmocnieniem) przebiegał w dwóch krokach. Najpierw wyspecjalizowane modele uczyły się równolegle na wielu klastrach. Potem ich umiejętności scalono w jeden model przez destylację MOPD, czyli uczenie od wielu nauczycieli naraz.\n\nModel o takim rozmiarze nie ruszy lokalnie, ale może trafić do dostawców inferencji. Warto sprawdzić licencję i ceny, gdy się pojawią.",
+   "for_you": "Jeśli budujesz agentów kodujących, to kolejny kandydat do testów jako otwarta alternatywa. Rozmiar 2,74T oznacza jednak, że realnie skorzystasz z niego przez API dostawców.",
+   "sources": [
+    {
+     "name": "MiniMax-M4 (GitHub)",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "primary": true
+    }
+   ],
+   "image_topic": "MiniMax (company)",
+   "image": {
+    "url": "https://opengraph.githubassets.com/8c06441677cd0de204b5ece7b8e3e7e11185e8504787e594921cd28157d445ab/MiniMax-AI/MiniMax-M4",
+    "credit": "github.com",
+    "link": "https://github.com/MiniMax-AI/MiniMax-M4"
+   },
+   "may_affect": [
+    "nvda",
+    "qwen4-max",
+    "kimi-k3-1-pro"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "ascend-950dt"
+   ]
+  },
+  {
+   "title": "Gemini API: instrukcje systemowe i narzędzia zmienisz w środku rozmowy bez utraty cache",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Interactions API w Gemini dostało w wersji preview krok system_input, który zmienia instrukcje lub narzędzia w dowolnej turze. Wcześniejsze tury zostają w cache promptu.",
+   "body": "Dotąd zmiana instrukcji systemowej lub listy narzędzi w trakcie sesji unieważniała cache. Agent z dziesiątkami czy setkami tur musiał wtedy płacić za ponowne przeczytanie całej rozmowy.\n\nTeraz przekazujesz previous_interaction_id i wstawiasz krok system_input tuż przed user_input. Ma on taką samą wagę jak główna instrukcja systemowa i przeważa nad wiadomościami użytkownika. Gdy nowa instrukcja przeczy starej, model preferuje nowszą.\n\nZ narzędziami jest jedno zastrzeżenie. Lista na najwyższym poziomie leży na początku promptu, więc jej zmiana psuje cache. Google radzi zostawić ją stałą i używać pól added_tools oraz removed_tools.\n\nNajpierw przetwarzane jest removed_tools, potem added_tools, więc można podmienić definicję w miejscu. Obsługiwane są tylko narzędzia funkcyjne, nie serwery MCP.\n\nTypowe zastosowania to uprawnienia po uwierzytelnieniu, wyłączenie narzędzia, gdy padnie zależność, albo stopniowe dokładanie narzędzi z dużego katalogu.\n\nOsobnej opłaty nie ma. Tokeny z system_input liczą się po zwykłej stawce wejściowej, a wcześniejsze tury nadal korzystają z cen cache.\n\nFunkcja działa we wszystkich modelach Gemini 4 przez endpoint v1beta. Google przypomina, że to mechanizm sterowania, nie zabezpieczenie: każde wywołanie funkcji trzeba autoryzować po stronie backendu, a niezaufanej treści nie wolno wkładać do system_input.",
+   "for_you": "Jeśli robisz długo żyjące agenty na Gemini, zmiana uprawnień w locie przestaje kosztować cache. Sprawdź, czy twoja orkiestracja trzyma stałą listę narzędzi.",
+   "sources": [
+    {
+     "name": "Google Blog",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "primary": true
+    }
+   ],
+   "image_topic": "Gemini (language model)",
+   "image": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+    "credit": "blog.google",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   },
+   "may_affect": [
+    "gemini-4-argon",
+    "googl"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Campus%2C_Mountain_View%2C_CA.jpg/960px-Google_Campus%2C_Mountain_View%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Austin McKinley / CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "terms": [
+    "cache-promptu"
+   ]
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash na jednej RTX 4090. Pełny model 748B działa, ale wymaga 468 GiB RAM",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Axel Labs uruchomiło niezmodyfikowany model 748 mld parametrów na jednej karcie RTX 4090 z 24 GB i jednym procesorze EPYC. Wagi trzymano w pamięci RAM serwera, zajęły 468,1 GiB.",
+   "body": "Oficjalna wersja modelu waży 510,3 GB, więc RAM hosta to tu zasadnicza część wyniku. Firma serwowała oryginalne wagi FP8 i MXFP4, bez dodatkowej kwantyzacji.\n\nDługa odpowiedź, animowane SVG pelikana na rowerze, miała 6862 tokeny. Powstała w 91,6 s, przy średnio 78,76 tokenów na sekundę w dekodowaniu. Na 18 krótszych zadaniach średnia wyniosła 42,81 tok/s.\n\nDrugi test sprawdzał długi kontekst: log o długości 127 993 tokenów z trzema ukrytymi wartościami. Model zwrócił wszystkie poprawnie, ale pierwszy token pojawił się po 196,9 s. Wstępne przetwarzanie promptu to więc główny koszt przy długim kontekście.\n\nWyniki pochodzą od samej firmy i dotyczą jej własnego silnika Axel Engine. Firma buduje prywatnego agenta Axel z modelem pamięci Mynd i chce, żeby działał na sprzęcie kontrolowanym przez użytkownika.\n\nNastępny krok to test na tańszych serwerach z pamięcią DDR4 i pomiar, ile wag musi leżeć w szybkiej pamięci. Wtedy okaże się, czy to praktyczna ścieżka, czy tylko pokaz.",
+   "for_you": "Dla lokalnych wdrożeń to sygnał, że duży model MoE da się uruchomić na jednym GPU, jeśli masz dużo RAM. Przy długim prompcie licz się z minutami oczekiwania na pierwszy token.",
+   "sources": [
+    {
+     "name": "Axel Labs",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "primary": true
+    }
+   ],
+   "image_topic": "DeepSeek",
+   "image": {
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+    "credit": "axel-labs.com",
+    "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+   },
+   "may_affect": [
+    "nvda",
+    "amd"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "mxfp4"
+   ]
+  },
+  {
+   "title": "OpenAI nie domyka rundy finansowania. FT: cel obniżony do 20 mld dolarów",
+   "category": "inwestycje",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Według Financial Times OpenAI nie może zamknąć rundy za 20 mld dolarów, choć wcześniej celowało w 30 mld przy wycenie powyżej 1,4 bln. Inwestorzy skarżą się na nieprzejrzyste finanse i szybkie tempo wydawania gotówki.",
+   "body": "Informacje pochodzą z FT, a Futurism je streszcza. OpenAI nie skomentowało ich oficjalnie.\n\nZ raportu wynika, że OpenAI zmniejszyło cel po słabym popycie. Jeden inwestor zaangażowany w obie firmy mówi, że największym przegranym debiutu giełdowego Anthropic jest OpenAI. Anthropic zebrał rekordowe 81 mld dolarów.\n\nStrata operacyjna OpenAI w ostatnim kwartale wyniosła 13,5 mld dolarów. FT zauważa, że to więcej niż suma strat Anthropic w całej jego historii.\n\nInwestorów miały zrazić też metryki roczne. We wrześniu OpenAI przyznało, że przychód w ujęciu rocznym wyniesie 50 mld dolarów, o niemal 20 mld mniej niż mówiło miesiąc wcześniej.\n\nCały sektor AI jest pod presją. Powodem są obawy o wydatki i możliwe zaostrzenie regulacji po wygranej Demokratów w wyborach połówkowych. Jeden z rozmówców FT mówi, że z rynku zeszło powietrze.\n\nWarto obserwować, czy runda zostanie domknięta i na jakich warunkach, bo to pokaże, ile warte jest dziś OpenAI.",
+   "for_you": "To ryzyko dostawcy: finanse OpenAI mogą wpłynąć na ceny i tempo rozwoju API. Warto trzymać warstwę abstrakcji nad modelami.",
+   "sources": [
+    {
+     "name": "Futurism (za Financial Times)",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+     "primary": false
+    }
+   ],
+   "image_topic": "OpenAI",
+   "image": {
+    "url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+    "credit": "futurism.com",
+    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+   },
+   "may_affect": [
+    "msft",
+    "nvda",
+    "orcl"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Jelson25 / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+   },
+   "terms": [
+    "runda-finansowania"
+   ]
+  },
+  {
+   "title": "Anthropic wchodzi do Nasdaq-100 21 grudnia. Akcje zamknęły czwartek na 121,04 dolara",
+   "category": "gielda",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Nasdaq ogłosił, że Anthropic dołączy do indeksu Nasdaq-100 przed otwarciem rynku w poniedziałek 21 grudnia. Kurs wzrósł w czwartek o 8%, do 121,04 dolara.",
+   "body": "Anthropic skorzysta z przepisów Fast Entry, które pozwalają nowo notowanym spółkom dołączyć do indeksu po zaledwie 15 sesjach. Wcześniej z tej ścieżki skorzystał SpaceX.\n\nCena 121,04 dolara jest powyżej ceny otwarcia z debiutu, 111,50 dolara. W handlu po sesji kurs wzrósł o około 2%.\n\nNasdaq-100 śledzi 100 największych spółek niefinansowych z giełdy Nasdaq. Aktywa podążające za indeksem przekraczają 800 mld dolarów, co według CNBC może dać nowy popyt ze strony funduszy indeksowych i ETF-ów, czyli funduszy, które kupują akcje z indeksu.\n\nPełne wyniki rocznej rekonstrukcji indeksu, z innymi wejściami i wyjściami, Nasdaq poda po zamknięciu sesji 11 grudnia.",
+   "for_you": "To raczej wiadomość o rynku niż o technologii. Dla ciebie istotne jest, że Anthropic ma coraz mocniejszą pozycję finansową jako dostawca modeli.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Anthropic",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+   },
+   "may_affect": [
+    "claude-fable-5-2"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": null,
+   "terms": [
+    "nasdaq-100"
+   ]
+  },
+  {
+   "title": "Otwarte modele gonią zamknięte z opóźnieniem około 3 miesięcy. Raschka zmierzył dystans",
+   "category": "rankingi",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Sebastian Raschka policzył, ile dni po zamkniętych modelach pojawiają się otwarte o tym samym wyniku. Liderzy otwarci i zamknięci dzielą dziś około 3 miesiące.",
+   "body": "Raschka użył Artificial Analysis Progress Index v1, wspólnej skali dla różnych wersji benchmarku. Dla każdego otwartego wydania sprawdził, kiedy po raz pierwszy zamknięty publiczny model osiągnął ten sam wynik.\n\nPrzykłady opóźnień przy premierze: Llama 3.1 405B 71 dni, DeepSeek-R1 130 dni, Kimi K3 95 dni, Amazon Ergo 175 dni. Kimi K3.1 Pro w dniu premiery dorównywał Claude Fable 5.1, który wyszedł 64 dni wcześniej.\n\nNa 3 grudnia 2026 prowadzi Claude Fable 5.2 z wynikiem 368. Autor zastrzega, że laboratoria mogły osiągnąć te wyniki wcześniej na modelach prywatnych, więc rzeczywisty dystans może być inny.\n\nTo analiza jednej osoby oparta na jednym indeksie, nie ranking oficjalny.",
+   "for_you": "Jeśli planujesz wdrożenie na otwartych modelach, możesz założyć, że po kilku miesiącach dostaniesz jakość dzisiejszej czołówki zamkniętej.",
+   "sources": [
+    {
+     "name": "Sebastian Raschka",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "primary": true
+    }
+   ],
+   "image_topic": "Artificial intelligence",
+   "image": {
+    "url": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+    "credit": "sebastianraschka.com",
+    "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+   },
+   "may_affect": [
+    "claude-fable-5-2",
+    "kimi-k3-1-pro",
+    "amazon-ergo"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "artificial-analysis-progress-index"
+   ]
+  },
+  {
+   "title": "Prelude 9B: pierwszy model europejskiego konsorcjum OpenEuroLLM, w pełni otwarty na Apache 2.0",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "OpenEuroLLM opublikował Prelude 9B, bazowy model gęsty trenowany na około 10 bln tokenów w 35 językach. Dane, kod i logi treningu są otwarte na licencji Apache 2.0.",
+   "body": "Architektura wzoruje się na Qwen 3: 36 warstw, dekoder gęsty. Model trenowano na superkomputerze Leonardo (CINECA) na 1024 GPU. Kontekst 4K rozszerzono do 256k tokenów, a tokenizer przygotowano specjalnie pod języki europejskie.\n\nMieszanka danych to 80% angielskiego, matematyki i kodu oraz 20% pozostałych języków.\n\nWedług autorów na testach wielojęzycznych, jak Belebele czy Global MMLU, Prelude należy do najsilniejszych ocenianych modeli otwartych. Na angielskich testach jest porównywalny z innymi w pełni otwartymi modelami podobnej skali.\n\nTo model bazowy: bez dostrajania do instrukcji i bez filtrów bezpieczeństwa, więc nie nadaje się jako czat. Wersja po treningu instrukcyjnym ma wyjść w ciągu kilku tygodni. Prelude działa w transformers, vLLM i SGLang.",
+   "for_you": "Jeśli dostrajasz modele pod języki europejskie, to dobra baza z pełną dokumentacją treningu. Poczekaj na wersję instruct, jeśli potrzebujesz czatu.",
+   "sources": [
+    {
+     "name": "OpenEuroLLM",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "primary": true
+    }
+   ],
+   "image_topic": "Hugging Face",
+   "image": {
+    "url": "https://openeurollm.eu/opengraph-image.jpg",
+    "credit": "openeurollm.eu",
+    "link": "https://openeurollm.eu/blog/prelude-announcement"
+   },
+   "may_affect": [
+    "qwen4-max"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Qwen_3_chatbot_example_screenshot.webp/960px-Qwen_3_chatbot_example_screenshot.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Software: Alibaba Cloud Screenshot: VulcanSphere / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Qwen_3_chatbot_example_screenshot.webp"
+   },
+   "terms": [
+    "model-bazowy"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Tydzień jest wyraźnie rozdzielony. Nvidia traci 27,15% w 7 dni, Super Micro 17,39%, Oracle 14,66%, ASML 11,85%, Arm 11,29%, a Micron 10,99%. Wczorajsza sesja była jednak odbiciem w części półprzewodników: AMD +7,14%, Micron +5,78%, ASML +4,33%, Intel +4,23%, CoreWeave +4,82%. Spadły natomiast duże spółki platformowe: Meta -2,91%, Microsoft -1,98%, Amazon -1,41%. Alphabet, Tesla i Broadcom są w tygodniu na plusie. Wartości 7d i 30d są identyczne, więc dane obejmują krótki okres.",
+  "mood": "Nastroje są mieszane: dzień przyniósł odbicie w chipach, ale tygodniowe straty w sektorze pozostają bardzo duże.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 150.57,
+    "change_1d": -0.76,
+    "change_7d": -27.15,
+    "change_30d": -27.15,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 467.11,
+    "change_1d": -1.98,
+    "change_7d": -10.34,
+    "change_30d": -10.34,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 291.71,
+    "change_1d": 0.03,
+    "change_7d": 4.17,
+    "change_30d": 4.17,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 627.51,
+    "change_1d": -2.91,
+    "change_7d": 1.04,
+    "change_30d": 1.04,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 258.78,
+    "change_1d": -1.41,
+    "change_7d": 3.23,
+    "change_30d": 3.23,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 346.85,
+    "change_1d": -1.17,
+    "change_7d": 4.5,
+    "change_30d": 4.5,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 376.05,
+    "change_1d": 1.47,
+    "change_7d": -7.1,
+    "change_30d": -7.1,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 490.43,
+    "change_1d": 7.14,
+    "change_7d": 1.35,
+    "change_30d": 1.35,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 344.08,
+    "change_1d": 1.09,
+    "change_7d": 3.6,
+    "change_30d": 3.6,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 107.69,
+    "change_1d": 0.47,
+    "change_7d": -14.66,
+    "change_30d": -14.66,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 181.77,
+    "change_1d": -1.13,
+    "change_7d": 3.63,
+    "change_30d": 3.63,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 54.62,
+    "change_1d": 4.82,
+    "change_7d": 1.64,
+    "change_30d": 1.64,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 179.63,
+    "change_1d": 3.34,
+    "change_7d": -11.29,
+    "change_30d": -11.29,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1368.22,
+    "change_1d": 4.33,
+    "change_7d": -11.85,
+    "change_30d": -11.85,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 25.93,
+    "change_1d": 1.37,
+    "change_7d": -17.39,
+    "change_30d": -17.39,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 424.76,
+    "change_1d": 0.04,
+    "change_7d": 6.59,
+    "change_30d": 6.59,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 63.06,
+    "change_1d": 4.23,
+    "change_7d": 4.15,
+    "change_30d": 4.15,
+    "last_trade_date": "2026-12-03"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 761.1,
+    "change_1d": 5.78,
+    "change_7d": -10.99,
+    "change_30d": -10.99,
+    "last_trade_date": "2026-12-03"
+   }
+  ],
+  "as_of": "2026-12-03"
+ },
+ "rankings": {
+  "commentary": "Na LMArena pierwsze trzy miejsca zajmują modele Gemini 4, a Anthropic ma następne trzy. W Artificial Analysis prowadzi Claude Fable 5.2, przed GPT-6.2 Astra. Lista Hugging Face ma nowego lidera: Qwen4.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Gemini 4 Carbon, Argon i Neon zajmują trzy pierwsze miejsca, a pierwszy model Anthropic, Claude Opus 5.5, jest czwarty."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 prowadzi przed GPT-6.2 Astra i Gemini 4 Neon; w odświeżonej dwudziestce Step 5 wypadł, a GLM-5.4 wszedł na #20."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Qwen4-35B-A3B debiutuje na #1, a kwantyzacje GGUF od Unsloth od razu są na #5."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 65,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 55,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 55,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 51,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 50,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 43,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "GLM-5.4",
+    "org": "Z AI",
+    "score": 42,
+    "variant": "Max",
+    "delta": "new"
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "score": 1850,
+    "delta": "new"
+   },
+   {
+    "rank": 2,
+    "model": "Amazon-FMR/Ergo",
+    "org": "Amazon-FMR",
+    "score": 1746,
+    "delta": 2
+   },
+   {
+    "rank": 3,
+    "model": "baidu/Unlimited-SVG",
+    "org": "baidu",
+    "score": 1390,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 830,
+    "delta": -3
+   },
+   {
+    "rank": 5,
+    "model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "org": "unsloth",
+    "score": 549,
+    "delta": "new"
+   },
+   {
+    "rank": 6,
+    "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "org": "prism-ml",
+    "score": 533,
+    "delta": -3
+   },
+   {
+    "rank": 7,
+    "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "org": "kandinskylab",
+    "score": 458,
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 367,
+    "delta": 4
+   },
+   {
+    "rank": 9,
+    "model": "ibm-granite/granite-docling-v2-2b",
+    "org": "ibm-granite",
+    "score": 345,
+    "delta": -2
+   },
+   {
+    "rank": 10,
+    "model": "google/cellgemma-e4b",
+    "org": "google",
+    "score": 330,
+    "delta": 4
+   },
+   {
+    "rank": 11,
+    "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 300,
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "unsloth/Inkling-2-Mini-GGUF",
+    "org": "unsloth",
+    "score": 288,
+    "delta": -3
+   },
+   {
+    "rank": 13,
+    "model": "mistralai/Mistral-Multimodal-Embed-1B",
+    "org": "mistralai",
+    "score": 276,
+    "delta": -5
+   },
+   {
+    "rank": 14,
+    "model": "SulphurAI/Sulphur-3",
+    "org": "SulphurAI",
+    "score": 274,
+    "delta": -9
+   },
+   {
+    "rank": 15,
+    "model": "poseljacob/Inkling-2-Mini-tweet-v5",
+    "org": "poseljacob",
+    "score": 258,
+    "delta": -2
+   },
+   {
+    "rank": 16,
+    "model": "Qwen/Qwen3.8-27B",
+    "org": "Qwen",
+    "score": 249,
+    "delta": 3
+   },
+   {
+    "rank": 17,
+    "model": "LumineResearch/Lumine2",
+    "org": "LumineResearch",
+    "score": 225,
+    "delta": "new"
+   },
+   {
+    "rank": 18,
+    "model": "inclusionAI/Ming-Image-0.2-Design",
+    "org": "inclusionAI",
+    "score": 212,
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "facebook/sam-3d-body-dinov3",
+    "org": "facebook",
+    "score": 204,
+    "delta": "new"
+   },
+   {
+    "rank": 20,
+    "model": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+    "org": "alesha-pro",
+    "score": 199,
+    "delta": "new"
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": true,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": 3
+     },
+     {
+      "rank": 5,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": -2
+     },
+     {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Qwen4-Max",
+      "org": "alibaba",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": 2
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": 1
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "image",
+    "label": "Obrazy",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-Image-2.5 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-Image-2.6 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-Image-2.5 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-Image-2",
+      "org": "openai",
+      "delta": 1
+     },
+     {
+      "rank": 5,
+      "model": "MAI-Image-2.7",
+      "org": "microsoft-ai",
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "GPT-Image-2.6 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "MAI-Image-2.6",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Grok Imagine Image 2.0",
+      "org": "xai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini Nano Banana 2.1",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Reve 2.1",
+      "org": "reve",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [],
+ "big_moves": [
+  {
+   "entity_id": "nvda",
+   "board": "market",
+   "change": "-27,15% w 7 dni",
+   "why": "Żadne z dostarczonych źródeł nie wiąże tego spadku z konkretnym wydarzeniem. Możliwe, że wpływ miały nowe amerykańskie zasady ograniczające zdalny dostęp chińskich firm do mocy obliczeniowej Nvidii, o których pisze CNBC, ale to hipoteza. Spadek dotyczy też szerzej sektora chipów.",
+   "why_type": "hipoteza",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+     "primary": false
+    }
+   ],
+   "why_short": "możliwy wpływ nowych limitów dla Chin; brak potwierdzenia"
+  },
+  {
+   "entity_id": "smci",
+   "board": "market",
+   "change": "-17,39% w 7 dni",
+   "why": "Brak jednoznacznej przyczyny w źródłach. Możliwe, że spółka podąża za przecenami dostawców infrastruktury AI i nowymi limitami eksportowymi.",
+   "why_type": "hipoteza",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+     "primary": false
+    }
+   ],
+   "why_short": "możliwy związek z limitami na chipy; brak źródła"
+  },
+  {
+   "entity_id": "orcl",
+   "board": "market",
+   "change": "-14,66% w 7 dni",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że wpływ ma osłabienie nastrojów wokół finansowania AI, w tym kłopoty OpenAI z domknięciem rundy, ale żadne źródło nie łączy tego z Oracle.",
+   "why_type": "hipoteza",
+   "sources": [
+    {
+     "name": "Futurism",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+     "primary": false
+    }
+   ],
+   "why_short": "możliwy cień kłopotów OpenAI z finansowaniem"
+  },
+  {
+   "entity_id": "asml",
+   "board": "market",
+   "change": "-11,85% w 7 dni",
+   "why": "Brak jednoznacznej przyczyny. To ruch zgodny z szerszą przeceną sektora półprzewodników w tym tygodniu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; przecena sektora chipów"
+  },
+  {
+   "entity_id": "arm",
+   "board": "market",
+   "change": "-11,29% w 7 dni",
+   "why": "Brak jednoznacznej przyczyny. Arm porusza się z resztą sektora chipów.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; ruch całego sektora"
+  },
+  {
+   "entity_id": "mu",
+   "board": "market",
+   "change": "-10,99% w 7 dni",
+   "why": "Brak jednoznacznej przyczyny. W ostatniej sesji kurs odbił o 5,78%, ale w tygodniu nadal jest wyraźnie pod kreską.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny; wczoraj odbicie +5,78%"
+  },
+  {
+   "entity_id": "glm-5-4",
+   "board": "aa",
+   "change": "nowy na #20",
+   "why": "Model wszedł do dwudziestki Artificial Analysis. Źródła nie podają powodu ani wyniku.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak informacji o przyczynie wejścia"
+  },
+  {
+   "entity_id": "step-5",
+   "board": "aa",
+   "change": "wypadł z #20",
+   "why": "Step 5 opuścił dwudziestkę, prawdopodobnie przez wejście nowych modeli. Źródła nie wskazują powodu.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe wyparcie przez nowszy model"
+  },
+  {
+   "entity_id": "qwen-qwen4-35b-a3b",
+   "board": "hf_trending",
+   "change": "nowy na #1",
+   "why": "Model został opublikowany 4 grudnia na Apache-2.0 z wsparciem day-0 w głównych silnikach inferencji.",
+   "why_type": "fakt",
+   "sources": [
+    {
+     "name": "Hugging Face Blog",
+     "url": "https://huggingface.co/blog/qwen4",
+     "primary": false
+    }
+   ],
+   "why_short": "premiera modelu z wsparciem day-0"
+  },
+  {
+   "entity_id": "amazon-fmr-ergo",
+   "board": "hf_trending",
+   "change": "z #4 na #2",
+   "why": "Brak jednoznacznej przyczyny. Ergo to otwarte wagi Amazona do kodowania i agentów, opisane w jednym z wcześniejszych materiałów.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "thinkingmachines-inkling-2-mini",
+   "board": "hf_trending",
+   "change": "z #1 na #4",
+   "why": "Spadek wygląda na naturalne wyparcie przez premierę Qwen4. Żadne źródło tego nie potwierdza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe wyparcie przez premierę Qwen4"
+  },
+  {
+   "entity_id": "unsloth-qwen4-35b-a3b-gguf",
+   "board": "hf_trending",
+   "change": "nowy na #5",
+   "why": "To kwantyzacje GGUF świeżo wydanego Qwen4-35B-A3B, więc zainteresowanie idzie za premierą.",
+   "why_type": "hipoteza",
+   "sources": [
+    {
+     "name": "Hugging Face Blog",
+     "url": "https://huggingface.co/blog/qwen4",
+     "primary": false
+    }
+   ],
+   "why_short": "kwantyzacje świeżej premiery Qwen4"
+  },
+  {
+   "entity_id": "prism-ml-ternary-bonsai-2-5-27b-gguf",
+   "board": "hf_trending",
+   "change": "z #3 na #6",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "lightricks-ltx-2-5",
+   "board": "hf_trending",
+   "change": "z #12 na #8",
+   "why": "Możliwe, że wpływ ma niedawny materiał o LTX-2.5 na Trainium3, ale to hipoteza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy efekt niedawnej publikacji o Trainium3"
+  },
+  {
+   "entity_id": "ibm-granite-granite-docling-v2-2b",
+   "board": "hf_trending",
+   "change": "z #7 na #9",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "google-cellgemma-e4b",
+   "board": "hf_trending",
+   "change": "z #14 na #10",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "unsloth-inkling-2-mini-gguf",
+   "board": "hf_trending",
+   "change": "z #9 na #12",
+   "why": "Możliwe, że spadek idzie za modelem bazowym Inkling-2-Mini, który też stracił miejsca.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy spadek razem z modelem bazowym"
+  },
+  {
+   "entity_id": "mistralai-mistral-multimodal-embed-1b",
+   "board": "hf_trending",
+   "change": "z #8 na #13",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sulphurai-sulphur-3",
+   "board": "hf_trending",
+   "change": "z #5 na #14",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "poseljacob-inkling-2-mini-tweet-v5",
+   "board": "hf_trending",
+   "change": "z #13 na #15",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "qwen-qwen3-8-27b",
+   "board": "hf_trending",
+   "change": "z #19 na #16",
+   "why": "Możliwe, że wzrost wynika z zainteresowania rodziną Qwen po premierze Qwen4.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy efekt premiery Qwen4"
+  },
+  {
+   "entity_id": "lumineresearch-lumine2",
+   "board": "hf_trending",
+   "change": "nowy na #17",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "facebook-sam-3d-body-dinov3",
+   "board": "hf_trending",
+   "change": "nowy na #19",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "alesha-pro-looped-qwen3-8-flash-next",
+   "board": "hf_trending",
+   "change": "nowy na #20",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "nvidia-nemotron-labs-image-30b-a3b",
+   "board": "hf_trending",
+   "change": "wypadł z #11",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "atomicchat-inkling-2-mini-uncensored-gguf",
+   "board": "hf_trending",
+   "change": "wypadł z #15",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sand-ai-magi-2-preview",
+   "board": "hf_trending",
+   "change": "wypadł z #16",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sliderforthewin-looped-qwen3-8-27b",
+   "board": "hf_trending",
+   "change": "wypadł z #18",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "llamaindex-ocria-nano-1",
+   "board": "hf_trending",
+   "change": "wypadł z #20",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [
+  {
+   "entity_id": "nvda",
+   "move": "-27,15% w 7 dni",
+   "related_story": "Nvidia ogłasza Nemotron 4. Trzy rozmiary modelu, pierwszy trafi do użytku na początku 2027",
+   "story_date": "2026-12-02"
+  },
+  {
+   "entity_id": "smci",
+   "move": "-17,39% w 7 dni",
+   "related_story": "Nowe limity na chipy Nvidii uderzają w chińskie laboratoria. Dystans do USA może wzrosnąć",
+   "story_date": "2026-11-30"
+  },
+  {
+   "entity_id": "orcl",
+   "move": "-14,66% w 7 dni",
+   "related_story": "Cerebras rośnie o 17% po umowie z Nvidią. Nvidia policzy prompt, Cerebras wygeneruje tokeny",
+   "story_date": "2026-12-02"
+  }
+ ],
+ "closing": "Warto zobaczyć, jak Qwen4 wypada w niezależnych testach i jak szybko pojawi się wsparcie mlx-lm. Anthropic wejdzie do Nasdaq-100 21 grudnia, a nowe limity na chipy do Chin dalej będą wpływać na sektor.",
+ "weekly": null,
+ "monthly": null,
+ "spotlight": {
+  "company_id": "asml",
+  "model_id": "qwen3-8-max"
+ },
+ "minutes": 11,
+ "supplement_minutes": 0
+}

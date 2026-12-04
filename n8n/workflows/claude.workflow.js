@@ -34,11 +34,13 @@ const buildRequest = node({
       jsCode:
         "const i = $input.first().json;\n" +
         "const schema = typeof i.schema === 'string' ? JSON.parse(i.schema) : i.schema;\n" +
+        "// Half an emoji (a lone surrogate) makes the API reject the whole body as invalid JSON.\n" +
+        "const wellFormed = (s) => String(s == null ? '' : s).replace(/[\\uD800-\\uDBFF](?![\\uDC00-\\uDFFF])|(?<![\\uD800-\\uDBFF])[\\uDC00-\\uDFFF]/g, '\\uFFFD');\n" +
         "const body = {\n" +
         "  model: i.model,\n" +
         "  max_tokens: Number(i.max_tokens) || 16000,\n" +
-        "  system: i.system,\n" +
-        "  messages: [{ role: 'user', content: i.user }],\n" +
+        "  system: wellFormed(i.system),\n" +
+        "  messages: [{ role: 'user', content: wellFormed(i.user) }],\n" +
         "  output_config: { effort: i.effort || 'low', format: { type: 'json_schema', schema } },\n" +
         "};\n" +
         "return [{ json: { run_id: i.run_id, step: i.step, model: i.model, body } }];\n",

@@ -81,3 +81,10 @@ test('extractOgImage reads og:image in any attribute order and resolves it to ht
   assert.equal(extractOgImage('<p>no meta</p>', page), null);
   assert.equal(extractOgImage('', page), null);
 });
+
+test('extractArticleText never cuts an emoji in half at maxChars', () => {
+  const text = `${'a'.repeat(69)}😀 koniec`;
+  const out = extractArticleText(`<p>${text}</p>`, 70);
+  assert.doesNotMatch(out, /[\uD800-\uDBFF]$/);
+  assert.equal(out, 'a'.repeat(69));
+});

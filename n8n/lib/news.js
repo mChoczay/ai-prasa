@@ -96,7 +96,9 @@ function extractArticleText(html, maxChars = 12000) {
   const paragraphs = [...page.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => _plain(m[1])).filter((t) => t.length > MIN_PARAGRAPH_CHARS);
   const joined = paragraphs.join('\n\n');
   const text = joined.length >= MIN_PARAGRAPH_TEXT ? joined : _plain(page);
-  return text.slice(0, maxChars);
+  const cut = text.slice(0, maxChars);
+  // Never leave half of an emoji at the cut: the API rejects a lone surrogate in the request.
+  return /[\uD800-\uDBFF]$/.test(cut) ? cut.slice(0, -1) : cut;
 }
 
 const _OG_KEYS = ['og:image', 'og:image:url', 'og:image:secure_url'];

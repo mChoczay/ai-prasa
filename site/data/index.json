@@ -1,6 +1,17 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "kind": "daily",
+   "lead_title": "Qwen4-35B-A3B na Apache-2.0. Multimodalny model z kontekstem 1M działa od pierwszego dnia w popularnych runtime'ach",
+   "minutes": 10,
+   "categories": [
+    "modele",
+    "gielda",
+    "narzedzia"
+   ]
+  },
+  {
    "date": "2026-12-04",
    "kind": "daily",
    "lead_title": "Qwen4-35B-A3B na Apache-2.0. Multimodalny MoE z kontekstem 1M działa od pierwszego dnia w llama.cpp i vLLM",

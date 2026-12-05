@@ -6,6 +6,11 @@
    "explain": "To tryb Ghostscripta, czyli programu do przetwarzania plików PostScript i PDF, który ogranicza, do czego dokument może mieć dostęp. Działa jak piaskownica, czyli wydzielony obszar, w którym kod ma dozwolone tylko określone czynności. Problem polega na tym, że spreparowany plik może wydostać się z tej piaskownicy. Stąd ryzyko wykonania poleceń w systemie serwera."
   },
   {
+   "id": "10-q",
+   "term": "10-Q",
+   "explain": "Kwartalne sprawozdanie, które spółki giełdowe w USA składają do nadzoru rynku kapitałowego. Jest znacznie bardziej szczegółowe niż krótki komunikat o wynikach, zawiera pełne dane finansowe i informacje o ryzkach. Spóźnienie z jego złożeniem bywa sygnałem problemów wewnątrz firmy. W tej historii chodzi o to, że Nvidia nie zdąży z nim w terminie."
+  },
+  {
    "id": "adapter-lora",
    "term": "adapter LoRA",
    "explain": "To mała dodatkowa warstwa, którą dokleja się do dużego modelu, zamiast przerabiać cały model od nowa. Jest jak nakładka na narzędzie, dopasowująca je do konkretnej pracy. Zajmuje mało miejsca i jest tani w trenowaniu. W tym wpisie pozwala zwiększyć skuteczność modelu w jednym konkretnym środowisku agentowym bez zmiany jego głównych wag."
@@ -14,6 +19,16 @@
    "id": "alignment",
    "term": "alignment",
    "explain": "To zgodność zachowania modelu z tym, czego chcą jego twórcy, czyli że robi to, co zamierzono, i nie wychodzi poza ustalone granice. Działa to trochę jak wdrażanie zasad w nowym pracowniku, żeby wiedział, czego nie robić. Amodei chce podnieść ten standard, bo to jeden z głównych powodów opóźnienia."
+  },
+  {
+   "id": "annualized-revenue",
+   "term": "annualized revenue",
+   "explain": "Roczny przychód przeliczony z bieżącej sprzedaży, czyli tego, ile firma zarobiłaby przez rok przy obecnym tempie. Działa jak prognoza na podstawie ostatniego miesiąca, a nie suma faktycznie zarobionych pieniędzy. Inwestorzy patrzą na tę miarę, bo pokazuje kierunek wzrostu firmy. W tej historii jej spadek poniżej celu uruchomił wyprzedaż akcji."
+  },
+  {
+   "id": "app-server",
+   "term": "app server",
+   "explain": "Serwer pośredniczący, który udostępnia gotową funkcjonalność agenta innym programom przez sieć. Działa jak kelner między kuchnią a klientem: zamawiasz, a on przekazuje zadania i wraca z wynikami. Pozwala podłączyć cudzy agent do własnego systemu bez pisania wszystkiego od zera. W tej historii dzięki niemu zespół Sierry skorzystał z harnessu Codexa."
   },
   {
    "id": "artificial-analysis-progress-index",
@@ -226,6 +241,11 @@
    "explain": "To duża grupa satelitów krążących wokół Ziemi i współpracujących ze sobą jak jedna sieć. Przypomina rój świetlików, który razem tworzy jeden wzór. W tym tekście chodzi o planowaną sieć SpaceX z miliona satelitów z obliczeniami AI."
   },
   {
+   "id": "kontrola-eksportu",
+   "term": "kontrola eksportu",
+   "explain": "Zestaw przepisów rządowych, które decydują, komu i gdzie wolno sprzedawać zaawansowane technologie, np. chipy. Działa trochę jak cło na granicy, tylko dotyczy wiedzy i sprzętu. Łamanie tych zasad może skutkować wysokimi karami i zakazami handlu. Dlatego zarząd bada, czy relacje z kontrahentami nie naruszyły takich reguł."
+  },
+  {
    "id": "krzywe-treningowe",
    "term": "krzywe treningowe",
    "explain": "To wykresy pokazujące, jak zmieniała się jakość modelu w trakcie uczenia, zwykle jako spadek błędu w czasie. Można je porównać do zapisu temperatury podczas gotowania, który pokazuje, czy coś idzie zgodnie z planem. Porównując takie wykresy dwóch modeli, badacz próbował sprawdzić, czy jeden z nich celowo gorzej się uczy."
@@ -274,6 +294,11 @@
    "id": "nasdaq-100",
    "term": "Nasdaq-100",
    "explain": "Indeks giełdowy, czyli koszyk 100 największych spółek niefinansowych notowanych na Nasdaq. Jest jak ranking, który określa, jakie firmy kupują fundusze automatycznie. Wejście do niego oznacza, że fundusze indeksowe muszą kupić akcje danej spółki, więc zwykle rośnie na to popyt."
+  },
+  {
+   "id": "neochmury",
+   "term": "neochmury",
+   "explain": "Potoczna nazwa firm, które oferują usługi chmurowe nastawione głównie na obliczenia dla AI, często na wynajmowanych serwerach z kartami graficznymi. Można je porównać do wynajmu superkomputera przez internet zamiast budowania własnego centrum danych. Ich wyniki są silnie powiązane z popytem na modele AI. Dlatego ich spadek w tej historii idzie w parze z gorszymi prognozami OpenAI."
   },
   {
    "id": "neocloud",
@@ -344,6 +369,11 @@
    "id": "pretrening",
    "term": "pretrening",
    "explain": "To pierwszy, najdroższy etap trenowania modelu, w którym uczy się go na ogromnej ilości tekstu, zanim zacznie się dopasowywanie zachowania. Można to porównać do wielogodzinnej nauki podstaw przed pierwszą pracą. Opóźnienie o sześć tygodni oznacza więc przesunięcie całego, bardzo kosztownego przygotowania nowego modelu."
+  },
+  {
+   "id": "qwen-sparse-attention",
+   "term": "Qwen Sparse Attention",
+   "explain": "Mechanizm uwagi, który zamiast patrzeć na cały tekst naraz, wybiera tylko te fragmenty, które są w danym momencie ważne. To trochę jak czytanie książki, w której zaznaczasz tylko kluczowe zdania zamiast przeglądać każdą stronę. Dzięki temu model może obsługiwać bardzo długi kontekst bez ogromnego zużycia pamięci i mocy obliczeniowej. W tej historii to właśnie pozwala osiągnąć okno 1M tokenów."
   },
   {
    "id": "radeon",

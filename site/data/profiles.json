@@ -177,7 +177,7 @@
    ],
    "why_it_matters": "Bez sprzętu ASML nie da się produkować najnowocześniejszych chipów, więc firma stoi w samym centrum globalnego wyścigu o zaawansowane półprzewodniki i podlega ostrym kontrolom eksportu do Chin.",
    "updated_at": "2026-11-19",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-12-04",
    "image": null
   },
   {
@@ -728,6 +728,24 @@
    "image": null
   },
   {
+   "id": "minimax-m4",
+   "type": "model",
+   "name": "MiniMax-M4",
+   "aliases": "MiniMax",
+   "ticker": "",
+   "summary": "Model MiniMax-M4 jest oferowany przez firmę MiniMax. Podany tekst referencyjny opisuje firmę MiniMax Group, a nie sam model, więc szczegóły architektury i możliwości modelu nie są w nim zawarte. Według zestawienia rankingowego model zajmuje 15. miejsce na liście aa.",
+   "owner": "MiniMax (MiniMax Group Inc., Szanghaj)",
+   "key_products": [],
+   "why_it_matters": "Według zestawienia rankingowego aa model plasuje się na 15. miejscu wśród ocenianych modeli.",
+   "updated_at": "2026-12-05",
+   "last_spotlight_at": null,
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/MiniMax.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credit": "MiniMax / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:MiniMax.png"
+   }
+  },
+  {
    "id": "msft",
    "type": "company",
    "name": "Microsoft",
@@ -924,7 +942,7 @@
    ],
    "why_it_matters": "Qwen jest jednym z najmocniejszych chińskich modeli z otwartymi wagami i częstym punktem wyjścia dla społeczności open-source.",
    "updated_at": "2026-11-21",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-12-04",
    "image": null
   },
   {

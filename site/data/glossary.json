@@ -11,6 +11,11 @@
    "explain": "Kwartalne sprawozdanie, które spółki giełdowe w USA składają do nadzoru rynku kapitałowego. Jest znacznie bardziej szczegółowe niż krótki komunikat o wynikach, zawiera pełne dane finansowe i informacje o ryzkach. Spóźnienie z jego złożeniem bywa sygnałem problemów wewnątrz firmy. W tej historii chodzi o to, że Nvidia nie zdąży z nim w terminie."
   },
   {
+   "id": "acp",
+   "term": "ACP",
+   "explain": "To protokół, czyli umówiony sposób komunikacji, który łączy edytory kodu z agentami AI. Dzięki niemu jeden agent może działać w różnych programach, na przykład w VS Code czy JetBrains, bez osobnej integracji dla każdego z nich. W tej historii pozwala używać agenta Vibe bezpośrednio w środowisku programisty."
+  },
+  {
    "id": "adapter-lora",
    "term": "adapter LoRA",
    "explain": "To mała dodatkowa warstwa, którą dokleja się do dużego modelu, zamiast przerabiać cały model od nowa. Jest jak nakładka na narzędzie, dopasowująca je do konkretnej pracy. Zajmuje mało miejsca i jest tani w trenowaniu. W tym wpisie pozwala zwiększyć skuteczność modelu w jednym konkretnym środowisku agentowym bez zmiany jego głównych wag."
@@ -121,6 +126,11 @@
    "explain": "To sposób uczenia małego modelu na odpowiedziach większego. Przypomina ucznia, który przepisuje notatki od najlepszego kolegi zamiast samodzielnie studiować. W tekście podkreślono, że ten model uczy się bez tej metody, więc nie opiera się na cudzym modelu."
   },
   {
+   "id": "diarization",
+   "term": "diarization",
+   "explain": "To ustalanie, który fragment nagrania należy do którego mówcy, czyli kto w rozmowie w danym momencie mówi. Wyobraź sobie transkrypt spotkania, w którym każda wypowiedź ma podpisane imię. W tej historii to największa zmiana w modelu, więc to właśnie ona decyduje o jakości nowej wersji."
+  },
+  {
    "id": "django",
    "term": "Django",
    "explain": "To popularny framework do budowania stron i aplikacji internetowych w języku Python. Można go porównać do gotowego szkieletu domu, w którym większość instalacji już jest. W tekście chodzi o to, że narzędzie wspiera ten framework, ale tylko po dodatkowej instalacji."
@@ -161,9 +171,19 @@
    "explain": "To Federalna Komisja Łączności w USA, urząd, który wydaje zgody na używanie fal radiowych i wysyłanie satelitów. Można ją porównać do urzędu, który przydziela pasy na drodze powietrznej. W tej historii to właśnie FCC zgodziła się na ogromną liczbę satelitów SpaceX."
   },
   {
+   "id": "fleurs",
+   "term": "FLEURS",
+   "explain": "To publiczny zestaw nagrań mowy w wielu językach, na którym porównuje się systemy rozpoznawania mowy. Działa jak wspólny sprawdzian, dzięki któremu różne modele można uczciwie zestawić. Microsoft powołuje się na ten test, mówiąc o pierwszym miejscu w 64 językach."
+  },
+  {
    "id": "floodgates",
    "term": "Floodgates",
    "explain": "Nazwa metody opisanej w pracy, która przyspiesza generowanie tekstu w modelach pętlowych. Zgodnie z doniesieniami wynik ma być taki sam jak przy zwykłym dekodowaniu, czyli model nie odpowiada gorzej. Przyspieszenie ma sięgać nawet 7,5 raza."
+  },
+  {
+   "id": "frontier-ai-companies",
+   "term": "frontier AI companies",
+   "explain": "To określenie firm, które budują najmocniejsze modele AI, czyli największe i najbardziej zaawansowane systemy. Na chłopski rozum to „czołówka” wyścigu AI. W tej historii chodzi o to, że właśnie te firmy wykryły słabości w zabezpieczeniach internetu."
   },
   {
    "id": "gated-deltanet",
@@ -244,6 +264,11 @@
    "id": "kontrola-eksportu",
    "term": "kontrola eksportu",
    "explain": "Zestaw przepisów rządowych, które decydują, komu i gdzie wolno sprzedawać zaawansowane technologie, np. chipy. Działa trochę jak cło na granicy, tylko dotyczy wiedzy i sprzętu. Łamanie tych zasad może skutkować wysokimi karami i zakazami handlu. Dlatego zarząd bada, czy relacje z kontrahentami nie naruszyły takich reguł."
+  },
+  {
+   "id": "kryptografia-postkwantowa",
+   "term": "kryptografia postkwantowa",
+   "explain": "To nowe rodzaje szyfrowania, zaprojektowane tak, by przetrwały ataki przyszłych komputerów kwantowych. Obecne zamki w internecie mogłyby zostać złamane przez takie maszyny, więc trzeba je wymienić na bardziej odporne. W tej historii właśnie obawa, że AI pomoże w łamaniu szyfrów, wywołała nerwowość na rynku bitcoina."
   },
   {
    "id": "krzywe-treningowe",
@@ -371,6 +396,11 @@
    "explain": "To pierwszy, najdroższy etap trenowania modelu, w którym uczy się go na ogromnej ilości tekstu, zanim zacznie się dopasowywanie zachowania. Można to porównać do wielogodzinnej nauki podstaw przed pierwszą pracą. Opóźnienie o sześć tygodni oznacza więc przesunięcie całego, bardzo kosztownego przygotowania nowego modelu."
   },
   {
+   "id": "procrustes",
+   "term": "Procrustes",
+   "explain": "To matematyczna metoda dopasowania jednego zestawu punktów do drugiego przez obrót i skalowanie, tak by oba pasowały jak najlepiej. Działa jak nakładanie przezroczystej kalki na inną mapę, aż kontury się zgodzą. W tej historii pozwala przełożyć wewnętrzny opis faktów z jednego modelu na drugi."
+  },
+  {
    "id": "qwen-sparse-attention",
    "term": "Qwen Sparse Attention",
    "explain": "Mechanizm uwagi, który zamiast patrzeć na cały tekst naraz, wybiera tylko te fragmenty, które są w danym momencie ważne. To trochę jak czytanie książki, w której zaznaczasz tylko kluczowe zdania zamiast przeglądać każdą stronę. Dzięki temu model może obsługiwać bardzo długi kontekst bez ogromnego zużycia pamięci i mocy obliczeniowej. W tej historii to właśnie pozwala osiągnąć okno 1M tokenów."
@@ -389,6 +419,11 @@
    "id": "rekurencyjne-samodoskonalenie",
    "term": "rekurencyjne samodoskonalenie",
    "explain": "To sytuacja, w której system AI ulepsza samego siebie, a każda jego nowa wersja jest lepsza w projektowaniu kolejnej. Można to porównać do ucznia, który sam pisze coraz lepsze podręczniki dla siebie. W tym tekście firma mówi wprost, że do takiego stanu jest jeszcze daleko, bo agenty tylko pomagają w eksperymentach."
+  },
+  {
+   "id": "reprezentacje-wewnetrzne",
+   "term": "reprezentacje wewnętrzne",
+   "explain": "To zapis tego, jak model przechowuje w środku znaczenie słów i faktów, w postaci długich list liczb. Można to porównać do notatek, w których model trzyma własny sposób rozumienia tekstu. Badacze pokazują, że takie notatki jednego modelu da się częściowo przenieść do innego."
   },
   {
    "id": "reverse-acquihire",
@@ -419,6 +454,11 @@
    "id": "skille",
    "term": "skille",
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
+  },
+  {
+   "id": "ssrf",
+   "term": "SSRF",
+   "explain": "To rodzaj luki, w której serwer można zmusić do wysłania zapytania pod adres wskazany przez atakującego. Działa to trochę jak posłaniec, któremu ktoś podał cudzy adres i kazał tam zanieść list. Agent Mistrala analizuje taką podatność w usłudze na EC2, a potem proponuje poprawkę."
   },
   {
    "id": "stargate",

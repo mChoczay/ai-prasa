@@ -1,6 +1,16 @@
 {
  "editions": [
   {
+   "date": "2026-12-07",
+   "kind": "daily",
+   "lead_title": "NSA rozważa ograniczenia dla badań kryptograficznych z użyciem AI. Szczegółów jeszcze brak",
+   "minutes": 7,
+   "categories": [
+    "regulacje",
+    "narzedzia"
+   ]
+  },
+  {
    "date": "2026-12-06",
    "kind": "daily",
    "lead_title": "OpenAI i Anthropic znalazły słabości w kryptografii internetu. Przejście na szyfry postkwantowe ma ruszyć do połowy 2027",

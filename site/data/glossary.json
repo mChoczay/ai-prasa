@@ -21,6 +21,11 @@
    "explain": "To mała dodatkowa warstwa, którą dokleja się do dużego modelu, zamiast przerabiać cały model od nowa. Jest jak nakładka na narzędzie, dopasowująca je do konkretnej pracy. Zajmuje mało miejsca i jest tani w trenowaniu. W tym wpisie pozwala zwiększyć skuteczność modelu w jednym konkretnym środowisku agentowym bez zmiany jego głównych wag."
   },
   {
+   "id": "agentka-obcego-panstwa",
+   "term": "agentka obcego państwa",
+   "explain": "To osoba, która w USA działa na zlecenie rządu innego kraju i wpływa na sprawy tego rządu, często po cichu. Można to porównać do pełnomocnika, który reprezentuje kogoś za granicą, a nikomu o tym nie mówi. Ten status jest w prawie traktowany bardzo poważnie, bo dotyczy bezpieczeństwa państwa. W tej historii FBI sprawdza, czy Alice Huang mogła właśnie tak działać."
+  },
+  {
    "id": "alignment",
    "term": "alignment",
    "explain": "To zgodność zachowania modelu z tym, czego chcą jego twórcy, czyli że robi to, co zamierzono, i nie wychodzi poza ustalone granice. Działa to trochę jak wdrażanie zasad w nowym pracowniku, żeby wiedział, czego nie robić. Amodei chce podnieść ten standard, bo to jeden z głównych powodów opóźnienia."
@@ -166,6 +171,11 @@
    "explain": "Amerykańska ustawa regulująca kontrolę eksportu zaawansowanych technologii, czyli zasady wysyłania ich za granicę. Przewiduje za naruszenia kary, w tym do 20 lat więzienia. Na tej podstawie prokuratorzy oskarżają osoby przemycające chipy do Chin."
   },
   {
+   "id": "fara",
+   "term": "FARA",
+   "explain": "To amerykańska ustawa, która nakazuje rejestrować osoby działające w USA na rzecz obcych rządów. Jej celem jest jawność, żeby było wiadomo, kto i za czyje pieniądze lobbuje lub wpływa na politykę. Brak rejestracji jest traktowany jak poważne naruszenie prawa. Dlatego to właśnie na tej ustawie opiera się śledztwo wobec byłej menedżerki Megaspeed."
+  },
+  {
    "id": "fcc",
    "term": "FCC",
    "explain": "To Federalna Komisja Łączności w USA, urząd, który wydaje zgody na używanie fal radiowych i wysyłanie satelitów. Można ją porównać do urzędu, który przydziela pasy na drodze powietrznej. W tej historii to właśnie FCC zgodziła się na ogromną liczbę satelitów SpaceX."
@@ -194,6 +204,11 @@
    "id": "gguf",
    "term": "GGUF",
    "explain": "To format pliku, w którym zapisuje się model AI wraz z jego danymi i metadanymi, używany m.in. przez narzędzia do uruchamiania modeli lokalnie. Można go porównać do pudełka, w którym oprócz wag modelu leżą też instrukcje, jak z nim rozmawiać. Ważne w tej historii, bo złośliwe pliki udawały zwykłe modele w tym formacie i były pobierane przez wielu ludzi."
+  },
+  {
+   "id": "gorzka-lekcja",
+   "term": "gorzka lekcja",
+   "explain": "To nazwa eseju Richarda Suttona z 2019 roku, a w praktyce określenie ogólnej zasady z historii AI. Mówi, że proste metody ogólne, takie jak szukanie i uczenie się na dużej ilości danych, w końcu biją rozwiązania, w które wkładano ludzką wiedzę. Można to porównać do prostego, ale bardzo dużego silnika, który w końcu przegania ręcznie dopracowany mechanizm. Autorzy Hatchery opierają się na tej zasadzie, projektując pamięć agenta."
   },
   {
    "id": "ground-stop",
@@ -289,6 +304,11 @@
    "id": "limit-predkosci",
    "term": "limit prędkości",
    "explain": "To metafora oznaczająca celowe spowolnienie rozwoju AI, podobnie jak ograniczenie prędkości na drodze. Chodzi o regulacje, które wymuszałyby przerwy między kolejnymi generacjami modeli. W tym tekście to główny pomysł Amodei na prawo dotyczące AI."
+  },
+  {
+   "id": "log-zdarzen",
+   "term": "log zdarzeń",
+   "explain": "To dziennik, do którego system zapisuje kolejno wszystko, co się wydarzyło, i nigdy tych wpisów nie zmienia ani nie kasuje. Działa jak pamiętnik, w którym dopisuje się kolejne notatki, a stare zostają nietknięte. Agent może z niego czytać, zadając pytania, zamiast trzymać wszystko w skróconej, już przerobionej formie. W tym artykule to właśnie jego log autorzy Hatchery uważają za podstawę pamięci agenta."
   },
   {
    "id": "looped-transformer",

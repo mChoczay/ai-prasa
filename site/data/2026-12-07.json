@@ -1,0 +1,1282 @@
+{
+ "date": "2026-12-07",
+ "edition": "daily",
+ "generated_at": "2026-12-07T04:32:37.453Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, rynek półprzewodników mocno spadł, a w tle pojawił się nowy wątek: NSA rozważa ograniczenia dla pracy nad kryptografią z użyciem AI. Poniżej tylko to, co da się potwierdzić.",
+ "lead_story": {
+  "title": "NSA rozważa ograniczenia dla badań kryptograficznych z użyciem AI. Szczegółów jeszcze brak",
+  "category": "regulacje",
+  "status": "opinia",
+  "is_update": true,
+  "lede": "Reuters poinformował w niedzielę, że amerykańska NSA rozważa ograniczenia dla badań nad kryptografią prowadzonych z pomocą AI. Szczegółów planu nie znamy.",
+  "body": "Reuters opublikował w niedzielę doniesienie, że NSA, czyli amerykańska Agencja Bezpieczeństwa Narodowego, rozważa ograniczenia dla badań nad kryptografią prowadzonych z pomocą AI.\n\nNie wiadomo, kogo miałyby dotyczyć. Może chodzić o wytyczne dla laboratoriów, zasady dla pracowników agencji albo regulację całego rynku. Nie znamy też terminu ani formy.\n\nKontekst z ostatnich dni: OpenAI i Anthropic znalazły słabości w kryptografii internetu. Przejście na szyfry postkwantowe, czyli odporne na komputery kwantowe, ma ruszyć do połowy 2027 roku. Anthropic zapewniał, że jego nowe prace nie łamią obecnych standardów szyfrowania.\n\nBitcoin spadł poniżej 41 tys. dolarów po ostrzeżeniu NSA, bo rynek obawiał się AI łamiącego szyfrowanie.\n\nTo na razie doniesienie o rozważaniach, nie decyzja. Do czasu oficjalnego dokumentu lub komunikatu to sygnał kierunku, nie zmiana prawa.\n\nWarto sprawdzić, czy NSA lub Biały Dom zajmą oficjalne stanowisko, czy laboratoria AI skomentują sprawę i czy ograniczenia dotkną publikacji naukowych, czy tylko dostępu do modeli.",
+  "for_you": "Jeśli budujesz narzędzia do analizy kodu lub bezpieczeństwa z użyciem modeli, sprawdzaj, czy ewentualne ograniczenia obejmą też zastosowania defensywne. Na razie nic nie wymaga zmian w kodzie ani umowach z dostawcami.",
+  "sources": [
+   {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "primary": false
+   }
+  ],
+  "image_topic": "National Security Agency",
+  "image": null,
+  "may_affect": [
+   "claude-opus-5-5",
+   "gpt-6-2-astra",
+   "claude-fable-5-2"
+  ],
+  "disclaimer": null,
+  "image_fallback": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Seal_of_the_U.S._National_Security_Agency.svg/960px-Seal_of_the_U.S._National_Security_Agency.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "U.S. government / Public domain, Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._National_Security_Agency.svg"
+  },
+  "terms": [
+   "szyfry-postkwantowe"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Alice Huang pod lupą FBI. Śledczy badają, czy działała jako agentka obcego państwa",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "FBI sprawdza, czy Alice Huang, była menedżerka Megaspeed, złamała przepisy o agentach obcych państw, podaje CBS News. To postępowanie osobne od sprawy eksportu chipów.",
+   "body": "CBS News, cytowany przez CNBC, informuje, że FBI sprawdza, czy Alice Huang naruszyła ustawę FARA, czyli przepisy wymagające rejestracji osób działających w USA na rzecz obcego rządu. Chodzi też o drugi przepis, zakazujący takiej działalności bez powiadomienia władz.\n\nAlice Huang to była menedżerka Megaspeed, z którą romans miał Jensen Huang. Według CBS to postępowanie jest odrębne od wcześniejszego śledztwa w sprawie możliwego naruszenia kontroli eksportu, czyli przepisów ograniczających sprzedaż zaawansowanych technologii za granicę.\n\nW sobotę dyrektor CIA John Ratcliffe powiedział, że wywiad śledził Alice Huang oraz chińskie starania o ograniczone chipy Nvidii. Zapytany o jej związki z chińskim Ministerstwem Bezpieczeństwa Państwowego, wskazał, że obywatele Chin podlegają chińskiemu prawu, które zobowiązuje ich do dzielenia się informacjami z wywiadem.\n\nProkurator generalny Todd Blanche oświadczył w niedzielę, że prokuratorzy nie mają obecnie dowodów, by Nvidia lub Jensen Huang popełnili przestępstwo. Dodał, że śledztwa wobec innych firm i osób trwają. Zapytany o Alice Huang, powiedział, że nawet nie wie, czy jest szpiegiem.\n\nPresja Kongresu nie słabnie. Przewodniczący komisji bankowej Senatu Tim Scott nakazał Nvidii zachowanie dokumentów dotyczących Megaspeed. Z zapisu 253 stron przesłuchania w Izbie wynika, że Huang około 140 razy powiedział „nie przypominam sobie”.\n\nNie wiadomo, czy FBI postawi komukolwiek zarzuty.",
+   "for_you": "Jeśli planujesz moce obliczeniowe oparte na chipach Nvidii, śledź dalsze ograniczenia eksportowe i ich wpływ na dostępność sprzętu u dostawców chmurowych.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Nvidia",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108546282-1794232599187-2026-11-09T115214Z_950371170_RC2AKOA0JNIJ_RTRMADP_3_NVIDIA-PROBE-CEO.JPG?v=1794523681&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+   },
+   "may_affect": [
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "agentka-obcego-panstwa",
+    "fara"
+   ]
+  },
+  {
+   "title": "Pracownicy Commerce poszli do FBI. Według CBS Lutnick blokował sprawy o chipy Nvidii",
+   "category": "regulacje",
+   "status": "opinia",
+   "is_update": true,
+   "lede": "Według CBS News śledczy Departamentu Handlu przekazali sprawy do FBI, bo kierownictwo hamowało ich dochodzenia w sprawie chipów Nvidii trafiających do Chin. Rzecznik Lutnicka zaprzecza.",
+   "body": "CBS News, którego relację streszcza New Republic, opisuje sytuację w Biurze Przemysłu i Bezpieczeństwa (BIS), czyli urzędzie w Departamencie Handlu pilnującym eksportu wrażliwych technologii. Jeden z byłych urzędników mówi, że sprawy „umierały w Commerce”.\n\nWedług źródeł CBS sekretarz Howard Lutnick i szef BIS Jeffrey Kessler wstrzymywali dochodzenia wobec podmiotów podejrzewanych o sprzedaż chipów do Chin. Śledczy mieli więc wysłać część materiałów do FBI. Część tropów miała doprowadzić do spraw o przemyt chipów wartych miliardy dolarów.\n\nDochodzenia wokół Megaspeed miały być zniechęcane. Firma kupiła serwery Nvidii za 13 mld dolarów. Jedno ze źródeł mówi o 50 – 60 postępowaniach dotyczących chipów Nvidii trafiających do innych firm, które „wycięto” po spotkaniach z Jensenem Huangiem i głównym prawnikiem Nvidii Timem Teterem. Teter miał rozmawiać z Kesslerem kilka razy dziennie.\n\nRzecznik Lutnicka nazywa te zarzuty „całkowicie fałszywymi”. To relacja anonimowych źródeł, nie ustalenia potwierdzone dokumentami.\n\nTekst New Republic ma krytyczny ton i sugeruje związek z inwestycjami rodziny Lutnicka w Nvidię, ale żaden wskazany dokument go nie potwierdza. Huang przyznał natomiast w Senacie, że dzwonili do niego prezydent Trump i wiceprezydent Vance, zachęcając do powrotu na stanowisko szefa firmy.\n\nWarto obserwować, czy Kongres zażąda dokumentów z BIS.",
+   "for_you": "Jeśli budujesz na sprzęcie podlegającym kontroli eksportu, egzekwowanie przepisów może się zmieniać zależnie od wyniku tych śledztw.",
+   "sources": [
+    {
+     "name": "The New Republic",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "primary": false
+    }
+   ],
+   "image_topic": "Howard Lutnick",
+   "image": {
+    "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+    "credit": "newrepublic.com",
+    "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+   },
+   "may_affect": [
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "bis",
+    "kontrola-eksportu"
+   ]
+  },
+  {
+   "title": "Gurman: Apple może zbudować App Store dla agentów AI. Sam nazywa to podejściem z przeszłości",
+   "category": "narzedzia",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Mark Gurman z Bloomberga pisze, że Apple rozważa dołączanie do aplikacji własnego agenta AI, z którym połączy się Siri. Jego zdaniem to wciąż „przestarzałe podejście do oprogramowania”.",
+   "body": "Apple pracuje nad przekształceniem Siri w pełnoprawnego agenta AI, czyli asystenta wykonującego zadania za użytkownika, i nad integracją z usługami zewnętrznymi. Dotąd spekulowano, że rozszerzenia dostaną osobną sekcję w App Store.\n\nWedług Gurmana, cytowanego przez The Verge, firma może pójść dalej: aplikacja miałaby przychodzić razem z własnym agentem, do którego Siri się podłącza. Pozwoliłoby to zaktualizować model oprogramowania na erę AI bez porzucania App Store, który przynosi Apple duże zyski.\n\nGurman uważa jednak, że to może nie wystarczyć. Jako przykład podaje urządzenie HomeView. Jego zdaniem byłoby ciekawsze, gdyby powstało wokół agentów: jako autonomiczny zarządca domu, który proaktywnie podaje informacje i załatwia sprawy. Zamiast tego system to mieszanka iOS, tvOS i CarPlay z siatką aplikacji i widżetów.\n\nGurman jest na liście wiarygodnych źródeł w sprawie planów Apple, ale to jego ocena i raport o planach, nie ogłoszenie firmy. Apple niczego nie potwierdziło.\n\nNie wiadomo, kiedy ani w jakiej formie takie rozwiązanie by się pojawiło.",
+   "for_you": "Jeśli piszesz aplikacje na iOS, warto obserwować, czy Apple wprowadzi standard łączenia agentów z Siri, bo mógłby on zmienić sposób dystrybucji funkcji AI.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "primary": false
+    }
+   ],
+   "image_topic": "Siri",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+   },
+   "may_affect": [
+    "aapl"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/960px-Apple_logo_black.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Original: Rob Janoff / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg"
+   }
+  },
+  {
+   "title": "Pamięć agenta: SQL po logu zdarzeń dorównuje wyspecjalizowanym systemom. Tak twierdzą autorzy Hatchery",
+   "category": "narzedzia",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "Autorzy Hatchery twierdzą, że agent przeszukujący własny log zdarzeń zapytaniami SQL dorównuje wyspecjalizowanym systemom pamięci w głównych benchmarkach, a nawet je przewyższa. To eseje, nie niezależne testy.",
+   "body": "Autorzy odwołują się do „gorzkiej lekcji” Richarda Suttona: metody ogólne, jak wyszukiwanie i uczenie, wygrywają z rozwiązaniami opartymi na wiedzy ludzi. Stosują to do pamięci agentów.\n\nTwierdzą, że systemy pamięci tracą przy kompresji istotne informacje. Wyszukiwanie po niezmiennym logu zdarzeń odkłada kompresję do momentu zapytania. Proponują hierarchię widoków pochodnych nad takim logiem.\n\nDzielą systemy na trzy etapy: kodowanie, konsolidację i odczyt. Każdy może działać w pętli otwartej, czyli według sztywnych reguł, albo zamkniętej, czyli z korektą na podstawie sprzężenia zwrotnego. Mem0, Supermemory i Mastra to przykłady systemów otwartych: wyciągają fakty z rozmów i zapisują je w wektorowej bazie lub grafie.\n\nClaude, Codex i Letta stosują podejście hybrydowe. Podczas pracy agent aktualizuje pamięć narzędziami powłoki, a w czasie bezczynności działa głębsza konsolidacja. Letta nazywa to „sleep time compute”, Anthropic „dreaming”. Codex streszcza stare sesje do plików markdown w katalogu /memories.\n\nLiczb z benchmarków ani pełnej metodologii nie znamy, więc teza pozostaje deklaracją autorów.",
+   "for_you": "Zanim dołożysz do agenta osobną bazę wektorową, sprawdź, czy log zdarzeń z wyszukiwaniem pełnotekstowym i SQL nie wystarczy.",
+   "sources": [
+    {
+     "name": "Hatchery",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "primary": true
+    }
+   ],
+   "image_topic": "",
+   "image": {
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+    "credit": "hatchery.build",
+    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "log-zdarzen",
+    "gorzka-lekcja"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Piątkowa sesja była słaba w całym koszyku. Najmocniej spadły CoreWeave (-12,23%), Arm (-10,15%) i Oracle (-9,44%), a Nvidia straciła 7,81%, co przy spadku 30,64% w miesiąc pokazuje skalę przeceny. AMD (-8,01%), Broadcom (-7,82%) i Intel (-7,22%) poszły w ślad za nimi. Najmniej ucierpiały Meta (-0,29%) i Apple (-0,28%). Szeroki zakres spadków wskazuje raczej na ruch całego sektora niż na wiadomości o pojedynczej spółce. Ostatnie dni przyniosły śledztwa wokół eksportu chipów Nvidii do Chin i opóźniony raport 10-Q, ale żadne źródło nie łączy ich wprost z piątkowym ruchem.",
+  "mood": "Spadły wszystkie 18 spółek koszyka, a siedem z nich straciło ponad 7%.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 138.81,
+    "change_1d": -7.81,
+    "change_7d": -7.76,
+    "change_30d": -30.64,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 450,
+    "change_1d": -3.66,
+    "change_7d": -8.69,
+    "change_30d": -19.04,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 285.39,
+    "change_1d": -2.17,
+    "change_7d": 3.79,
+    "change_30d": -1.23,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 625.7,
+    "change_1d": -0.29,
+    "change_7d": -0.52,
+    "change_30d": -0.68,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 254.52,
+    "change_1d": -1.65,
+    "change_7d": 0.16,
+    "change_30d": -4.33,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 345.87,
+    "change_1d": -0.28,
+    "change_7d": -3.53,
+    "change_30d": -1.04,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 358.41,
+    "change_1d": -4.69,
+    "change_7d": 1.43,
+    "change_30d": -9.44,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 451.14,
+    "change_1d": -8.01,
+    "change_7d": 6.27,
+    "change_30d": -7.7,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 317.18,
+    "change_1d": -7.82,
+    "change_7d": 1.55,
+    "change_30d": -2.55,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 97.52,
+    "change_1d": -9.44,
+    "change_7d": -8.97,
+    "change_30d": -21.18,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 177.92,
+    "change_1d": -2.12,
+    "change_7d": 3.34,
+    "change_30d": 3.62,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 47.94,
+    "change_1d": -12.23,
+    "change_7d": 8.58,
+    "change_30d": -0.99,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 161.39,
+    "change_1d": -10.15,
+    "change_7d": -5.92,
+    "change_30d": -15.86,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1323.35,
+    "change_1d": -3.28,
+    "change_7d": -0.19,
+    "change_30d": -11.56,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 24.53,
+    "change_1d": -5.4,
+    "change_7d": 3.24,
+    "change_30d": -17.13,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 410.65,
+    "change_1d": -3.32,
+    "change_7d": 2.66,
+    "change_30d": 6.61,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 58.51,
+    "change_1d": -7.22,
+    "change_7d": 1.93,
+    "change_30d": 0.41,
+    "last_trade_date": "2026-12-04"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 727.08,
+    "change_1d": -4.47,
+    "change_7d": 12.39,
+    "change_30d": -8.57,
+    "last_trade_date": "2026-12-04"
+   }
+  ],
+  "as_of": "2026-12-04"
+ },
+ "rankings": {
+  "commentary": "Na LMArena prowadzą trzy modele Gemini 4, a Anthropic zajmuje miejsca 4-6. W Artificial Analysis na czele jest Claude Fable 5.2, tuż przed GPT-6.2 Astra. Na Hugging Face dominuje rodzina Qwen4-35B-A3B oraz jej warianty.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Gemini 4 Carbon jest na #1, a Gemini 4 Argon i Neon zajmują kolejne dwa miejsca."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 prowadzi przed GPT-6.2 Astra, a Gemini 4 Neon wyprzedza w tym zestawieniu Carbon."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Qwen4-35B-A3B jest #1, a w czołówce pojawiają się liczne kwantyzacje i warianty tego modelu, w tym nowy ISTA-DASLab na #7."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 65,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 55,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 55,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 51,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 50,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "MiniMax-M4",
+    "org": "MiniMax",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 43,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "score": 5174,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Amazon-FMR/Ergo",
+    "org": "Amazon-FMR",
+    "score": 2010,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "org": "unsloth",
+    "score": 1932,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "baidu/Unlimited-SVG",
+    "org": "baidu",
+    "score": 1752,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 628,
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 583.0999999999999,
+    "delta": 4
+   },
+   {
+    "rank": 7,
+    "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 445,
+    "delta": "new"
+   },
+   {
+    "rank": 8,
+    "model": "google/cellgemma-e4b",
+    "org": "google",
+    "score": 430,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Qwen/Qwen4-35B-A3B-FP8",
+    "org": "Qwen",
+    "score": 381,
+    "delta": 6
+   },
+   {
+    "rank": 10,
+    "model": "google/medgemma-2-26B-A4B-it",
+    "org": "google",
+    "score": 302,
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "strata-engine/Qwen4-35B-A3B-Strata",
+    "org": "strata-engine",
+    "score": 238,
+    "delta": 7
+   },
+   {
+    "rank": 12,
+    "model": "openbmb/MiniCPM5-15B-A2.5B",
+    "org": "openbmb",
+    "score": 235.5,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "ibm-granite/granite-docling-v2-2b",
+    "org": "ibm-granite",
+    "score": 224.5,
+    "delta": -6
+   },
+   {
+    "rank": 14,
+    "model": "sliderforthewin/Looped-Qwen4-35B-A3B",
+    "org": "sliderforthewin",
+    "score": 214,
+    "delta": 6
+   },
+   {
+    "rank": 15,
+    "model": "google/medgemma-2-E4B-it",
+    "org": "google",
+    "score": 201,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "black-forest-labs/flung-8b",
+    "org": "black-forest-labs",
+    "score": 199,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 186.5,
+    "delta": -3
+   },
+   {
+    "rank": 18,
+    "model": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+    "org": "OpenUncensored",
+    "score": 182,
+    "delta": "new"
+   },
+   {
+    "rank": 19,
+    "model": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 180.5,
+    "delta": -6
+   },
+   {
+    "rank": 20,
+    "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "org": "prism-ml",
+    "score": 178.5,
+    "delta": -14
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Qwen4-Max",
+      "org": "alibaba",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "image",
+    "label": "Obrazy",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-Image-2.5 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-Image-2.6 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-Image-2.5 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-Image-2",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "MAI-Image-2.7",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-Image-2.6 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "MAI-Image-2.6",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Grok Imagine Image 2.0",
+      "org": "xai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini Nano Banana 2.1",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Reve 2.1",
+      "org": "reve",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [],
+ "big_moves": [
+  {
+   "entity_id": "atomicchat-qwen4-35b-a3b-uncensored-gguf",
+   "board": "hf_trending",
+   "change": "z #10 na #6",
+   "why": "Możliwe, że to efekt popularności bazowego Qwen4-35B-A3B, który jest #1. Żadne źródło nie łączy tego ruchu z konkretnym zdarzeniem.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwy efekt popularności bazowego Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
+   "board": "hf_trending",
+   "change": "nowy na #7",
+   "why": "Możliwe, że to kolejna kwantyzacja zyskująca na fali zainteresowania Qwen4-35B-A3B. Brak źródła potwierdzającego przyczynę.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwa fala zainteresowania Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "qwen-qwen4-35b-a3b-fp8",
+   "board": "hf_trending",
+   "change": "z #15 na #9",
+   "why": "Możliwe, że wzrost wynika z popytu na lżejsze wersje popularnego modelu Qwen4. Brak źródła łączącego ruch z wydarzeniem.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwy popyt na lżejszy wariant Qwen4"
+  },
+  {
+   "entity_id": "strata-engine-qwen4-35b-a3b-strata",
+   "board": "hf_trending",
+   "change": "z #18 na #11",
+   "why": "Możliwe, że to pochodna popularności Qwen4-35B-A3B. Brak jednoznacznej przyczyny w źródłach.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwa pochodna popularności Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "ibm-granite-granite-docling-v2-2b",
+   "board": "hf_trending",
+   "change": "z #7 na #13",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że spadek wynika z wypierania przez warianty Qwen4.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwe wypieranie przez warianty Qwen4"
+  },
+  {
+   "entity_id": "sliderforthewin-looped-qwen4-35b-a3b",
+   "board": "hf_trending",
+   "change": "z #20 na #14",
+   "why": "Możliwe, że to kolejny wariant korzystający z popularności Qwen4-35B-A3B. Brak źródła potwierdzającego.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwa popularność bazowego Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "lightricks-ltx-2-5",
+   "board": "hf_trending",
+   "change": "z #14 na #17",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "Brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "openuncensored-qwen4-35b-a3b-uncensored",
+   "board": "hf_trending",
+   "change": "nowy na #18",
+   "why": "Możliwe, że to kolejny wariant wykorzystujący zainteresowanie Qwen4-35B-A3B. Brak źródła potwierdzającego.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwy kolejny wariant Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "orcarouter-qwen4-35b-a3b-abliterated-gguf",
+   "board": "hf_trending",
+   "change": "z #13 na #19",
+   "why": "Brak jednoznacznej przyczyny. Spadek następuje mimo ogólnej popularności modelu bazowego.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "Brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "prism-ml-ternary-bonsai-2-5-27b-gguf",
+   "board": "hf_trending",
+   "change": "z #6 na #20",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że miejsce zajęły nowsze warianty Qwen4.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "Możliwe wyparcie przez nowsze warianty Qwen4"
+  },
+  {
+   "entity_id": "kandinskylab-kandinsky-imagesr-2-0",
+   "board": "hf_trending",
+   "change": "wypadł z #9",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "Brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "mistralai-mistral-multimodal-embed-1b",
+   "board": "hf_trending",
+   "change": "wypadł z #19",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "Brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [],
+ "closing": "W tym tygodniu warto obserwować, czy NSA potwierdzi swoje plany oraz jak rynek zareaguje po piątkowej przecenie. Przed Nvidią wciąż kolejne kroki w sprawie eksportu chipów i przesłuchań w Kongresie.}",
+ "weekly": null,
+ "monthly": null,
+ "spotlight": {
+  "company_id": "pltr",
+  "model_id": "gemini-3-1-pro-preview"
+ },
+ "minutes": 7,
+ "supplement_minutes": 0
+}

@@ -36,6 +36,11 @@
    "explain": "Roczny przychód przeliczony z bieżącej sprzedaży, czyli tego, ile firma zarobiłaby przez rok przy obecnym tempie. Działa jak prognoza na podstawie ostatniego miesiąca, a nie suma faktycznie zarobionych pieniędzy. Inwestorzy patrzą na tę miarę, bo pokazuje kierunek wzrostu firmy. W tej historii jej spadek poniżej celu uruchomił wyprzedaż akcji."
   },
   {
+   "id": "apache-2-0",
+   "term": "Apache 2.0",
+   "explain": "To jedna z najbardziej swobodnych licencji open source, która pozwala za darmo używać, zmieniać i komercyjnie wykorzystywać oprogramowanie. Działa jak wypożyczenie narzędzia bez obowiązku oddawania ulepszeń. Dla dewelopera oznacza to, że modele Cohere można wbudowywać w swoje produkty bez prawnych przeszkód. Warto to wiedzieć przy wyborze modelu do projektu."
+  },
+  {
    "id": "app-server",
    "term": "app server",
    "explain": "Serwer pośredniczący, który udostępnia gotową funkcjonalność agenta innym programom przez sieć. Działa jak kelner między kuchnią a klientem: zamawiasz, a on przekazuje zadania i wraca z wynikami. Pozwala podłączyć cudzy agent do własnego systemu bez pisania wszystkiego od zera. W tej historii dzięki niemu zespół Sierry skorzystał z harnessu Codexa."
@@ -64,6 +69,11 @@
    "id": "backdoor",
    "term": "backdoor",
    "explain": "Ukryte zachowanie wpisane w model, które uruchamia się dopiero po specjalnym sygnale, zwanym wyzwalaczem. Model działa normalnie na zwykłych danych, więc trudno to zauważyć. Dla bezpieczeństwa to poważne zagrożenie, bo atakujący może sterować modelem bez wiedzy użytkowników."
+  },
+  {
+   "id": "benchmark",
+   "term": "benchmark",
+   "explain": "Benchmark to standardowy test, na którym porównuje się modele, na przykład zestaw zadań z matematyki albo programowania. Działa jak egzamin z tym samym arkuszem dla wszystkich uczniów. Problem w tym, że modele potrafią się do takich testów dopasować i wynik przestaje pokazywać prawdziwe możliwości. Dlatego Pachocki woli inną miarę."
   },
   {
    "id": "bis",
@@ -226,6 +236,11 @@
    "explain": "To środowisko, w którym model pracuje jako agent: zestaw narzędzi, instrukcji i zasad, przez które wykonuje zadania. Można to porównać do stanowiska pracy, na którym model działa, a nie do samego mózgu. Ten sam model może radzić sobie lepiej lub gorzej zależnie od harnessu. Dlatego autorzy dopasowują do niego osobny adapter."
   },
   {
+   "id": "hbm",
+   "term": "HBM",
+   "explain": "To rodzaj pamięci operacyjnej, który układa kilka warstw układów jedna na drugiej, żeby przesyłać dane bardzo szybko. Działa jak wielopiętrowy parking z szerokimi wjazdami, który obsługuje ogromny ruch naraz. Jest niezbędna w kartach do trenowania dużych modeli AI. Dlatego rynek przesuwa się w jej stronę, a producenci tradycyjnej pamięci DRAM mogą na tym stracić."
+  },
+  {
    "id": "hipoteza-riemanna",
    "term": "hipoteza Riemanna",
    "explain": "To jedno z najsłynniejszych nierozwiązanych pytań matematyki, dotyczące rozmieszczenia liczb pierwszych, czyli liczb podzielnych tylko przez 1 i siebie. Można to porównać do szukania reguły w rozkładzie kamyków na plaży, której od ponad 160 lat nikt nie potrafi jednoznacznie udowodnić. Jest na liście Problemów Milenijnych, za których rozwiązanie grozi nagroda miliona dolarów. Dlatego wiadomość o ewentualnym dowodzie jest tak głośna, choć na razie nie został on potwierdzony przez niezależnych ekspertów."
@@ -244,6 +259,11 @@
    "id": "hybrydowa-architektura",
    "term": "hybrydowa architektura",
    "explain": "To sposób zbudowania modelu, w którym łączy się dwa różne mechanizmy przetwarzania tekstu. Większość warstw działa w sposób pamiętający stan, a mniejsza część patrzy na cały tekst naraz. Dzięki temu model zużywa mniej pamięci przy długich wejściach, co ma znaczenie przy dużych dokumentach."
+  },
+  {
+   "id": "interoperable-context",
+   "term": "Interoperable Context",
+   "explain": "To nazwa wspólnych standardów, które mają pozwolić przenosić „wiedzę” agenta AI między różnymi produktami. Działa to trochę jak uniwersalny format pliku, który otworzysz w każdym edytorze. Dla użytkownika oznacza to, że umiejętności i instrukcje nie przepadają przy zmianie dostawcy. Firmy zobowiązały się do tego publicznie, ale szczegóły standardu dopiero powstaną."
   },
   {
    "id": "ipo",
@@ -316,6 +336,11 @@
    "explain": "To rodzaj sieci neuronowej, w której ta sama grupa warstw działa kilka razy pod rząd, a każdy kolejny przebieg poprawia wynik poprzedniego. Przypomina pętlę, w której ktoś wielokrotnie przerabia ten sam szkic, zamiast pisać kolejne strony. Dzięki temu model może być „głębszy” bez dokładania nowych parametrów. W tej historii to nowość Z.ai, a takie modele pojawiają się dopiero od niedawna."
   },
   {
+   "id": "market-perform",
+   "term": "market perform",
+   "explain": "To ocena analityka z banku inwestycyjnego, która oznacza rekomendację „trzymaj”, czyli że akcja będzie zachowywać się zgodnie z rynkiem. Działa jak ocena w szkolnym dzienniku, która mówi, że nie ma ani dobrze, ani źle. Obniżka z „kupuj” do tego poziomu sygnalizuje, że analityk nie wierzy już w mocny wzrost. W tekście to właśnie ta zmiana wywołała spadek kursu Microna."
+  },
+  {
    "id": "mcp",
    "term": "MCP",
    "explain": "To standard, dzięki któremu programy AI mogą w uporządkowany sposób korzystać z zewnętrznych usług, na przykład poczty czy kalendarza. Można to porównać do wspólnego gniazdka, do którego pasują różne wtyczki. W tym tekście oznacza, że agenci mają od 2027 roku korzystać z Gmaila i Dysku tylko przez oficjalne serwery Google."
@@ -339,6 +364,11 @@
    "id": "nasdaq-100",
    "term": "Nasdaq-100",
    "explain": "Indeks giełdowy, czyli koszyk 100 największych spółek niefinansowych notowanych na Nasdaq. Jest jak ranking, który określa, jakie firmy kupują fundusze automatycznie. Wejście do niego oznacza, że fundusze indeksowe muszą kupić akcje danej spółki, więc zwykle rośnie na to popyt."
+  },
+  {
+   "id": "ndaa",
+   "term": "NDAA",
+   "explain": "To roczna ustawa o budżecie obronnym USA, do której Kongres dokleja różne przepisy niezwiązane z wojskiem. Działa jak wielka paczka, do której wrzuca się pilne poprawki, bo przejdzie ona na pewno. Politycy chcą dorzucić do niej przepisy o kontroli chipów AI. Czy im się to uda, jest niepewne, bo sytuacja polityczna jest napięta."
   },
   {
    "id": "neochmury",
@@ -504,6 +534,11 @@
    "id": "tajemnice-handlowe",
    "term": "tajemnice handlowe",
    "explain": "To poufne informacje firmy, takie jak plany produktów, technologie czy dane produkcyjne, które dają przewagę nad konkurencją. Ich ujawnienie lub wykorzystanie przez inną firmę jest traktowane jak kradzież i może być podstawą procesu sądowego. W tej sprawie obie firmy oskarżają się nawzajem o takie przejęcie."
+  },
+  {
+   "id": "terminal-bench-2-1",
+   "term": "Terminal-Bench 2.1",
+   "explain": "To test, w którym model agenta dostaje realne zadania w wierszu poleceń i musi je wykonać w izolowanym środowisku. Działa trochę jak egzamin praktyczny na stanowisku pracy, a nie test z teorii. Wynik to procent rozwiązanych zadań, więc wzrost z 56,2% do 70,8% jest dużą poprawą. Pokazuje, że dobry adapter potrafi zmienić zachowanie małego modelu."
   },
   {
    "id": "trainium3",

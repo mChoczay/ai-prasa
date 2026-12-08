@@ -1,6 +1,17 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "kind": "daily",
+   "lead_title": "OpenAI, Nvidia, Microsoft i Notion obiecują wspólne standardy dla agentów. Umiejętności i instrukcje mają działać między platformami",
+   "minutes": 10,
+   "categories": [
+    "narzedzia",
+    "regulacje",
+    "gielda"
+   ]
+  },
+  {
    "date": "2026-12-07",
    "kind": "daily",
    "lead_title": "NSA rozważa ograniczenia dla badań kryptograficznych z użyciem AI. Szczegółów jeszcze brak",

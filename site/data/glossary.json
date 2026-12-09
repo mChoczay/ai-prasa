@@ -26,6 +26,11 @@
    "explain": "To osoba, która w USA działa na zlecenie rządu innego kraju i wpływa na sprawy tego rządu, często po cichu. Można to porównać do pełnomocnika, który reprezentuje kogoś za granicą, a nikomu o tym nie mówi. Ten status jest w prawie traktowany bardzo poważnie, bo dotyczy bezpieczeństwa państwa. W tej historii FBI sprawdza, czy Alice Huang mogła właśnie tak działać."
   },
   {
+   "id": "algorytmy-postkwantowe",
+   "term": "algorytmy postkwantowe",
+   "explain": "Są to następcy obecnych algorytmów szyfrujących, zaprojektowani tak, by przetrwali atak komputera kwantowego. Można o nich myśleć jak o mocniejszym zamku, który ma wytrzymać nowe narzędzia włamywaczy. Zakaz dotyczy prób znajdowania w nich słabych punktów."
+  },
+  {
    "id": "alignment",
    "term": "alignment",
    "explain": "To zgodność zachowania modelu z tym, czego chcą jego twórcy, czyli że robi to, co zamierzono, i nie wychodzi poza ustalone granice. Działa to trochę jak wdrażanie zasad w nowym pracowniku, żeby wiedział, czego nie robić. Amodei chce podnieść ten standard, bo to jeden z głównych powodów opóźnienia."
@@ -104,6 +109,11 @@
    "id": "chapter-11",
    "term": "Chapter 11",
    "explain": "To amerykańskie postępowanie upadłościowe, w którym firma nie musi od razu zamykać działalności, tylko może się przekształcić lub sprzedać część majątku. Działa trochę jak przerwa na uporządkowanie długów przed podjęciem decyzji. W tej sprawie dzięki niemu można sprzedać historię czatów, a prokuratorzy chcą temu zapobiec."
+  },
+  {
+   "id": "ci",
+   "term": "CI",
+   "explain": "To systemy ciągłej integracji, czyli automaty, które same budują i testują oprogramowanie przed wydaniem. Działają jak taśma w fabryce, na której powstaje gotowy produkt. Jeśli ktoś dostanie się do takiej taśmy, może podmienić to, co trafia do użytkowników."
   },
   {
    "id": "cobra",
@@ -221,6 +231,11 @@
    "explain": "To nazwa eseju Richarda Suttona z 2019 roku, a w praktyce określenie ogólnej zasady z historii AI. Mówi, że proste metody ogólne, takie jak szukanie i uczenie się na dużej ilości danych, w końcu biją rozwiązania, w które wkładano ludzką wiedzę. Można to porównać do prostego, ale bardzo dużego silnika, który w końcu przegania ręcznie dopracowany mechanizm. Autorzy Hatchery opierają się na tej zasadzie, projektując pamięć agenta."
   },
   {
+   "id": "gpu-nvidii",
+   "term": "GPU Nvidii",
+   "explain": "To procesory graficzne, na których trenuje się i uruchamia duże modele AI, a w tej historii są to ich serwery. Są objęte ograniczeniami eksportowymi, bo mają ogromne znaczenie dla rozwoju AI. Przemyt tych serwerów to obejście zakazów sprzedaży do Chin."
+  },
+  {
    "id": "ground-stop",
    "term": "ground stop",
    "explain": "Ground stop to decyzja urzędu lotnictwa o wstrzymaniu wszystkich lotów na danym obszarze, zwykle na kilka godzin. Samoloty pozostają na lotniskach, dopóki problem nie zostanie usunięty. W tym przypadku FAA wstrzymała loty w całym kraju przez awarię systemów danych."
@@ -291,6 +306,11 @@
    "explain": "To program, który ocenia dane i przypisuje im etykietę, na przykład „bezpieczne” albo „podejrzane”. Działa podobnie jak kontroler na lotnisku, który sprawdza każdego pasażera osobno. W tej historii klasyfikatory oceniają pojedyncze zapytania, więc łatwo przeoczają atak rozłożony na wiele małych kroków."
   },
   {
+   "id": "klucze-api",
+   "term": "klucze API",
+   "explain": "To osobiste przepustki, które pozwalają programom korzystać z usługi i płacić za nią. Działają podobnie jak karta wejściowa do budynku przypisana konkretnemu programowi. W tej historii pokazują, który ruch pochodzi od agentów, a który od ludzi."
+  },
+  {
    "id": "konstelacja",
    "term": "konstelacja",
    "explain": "To duża grupa satelitów krążących wokół Ziemi i współpracujących ze sobą jak jedna sieć. Przypomina rój świetlików, który razem tworzy jeden wzór. W tym tekście chodzi o planowaną sieć SpaceX z miliona satelitów z obliczeniami AI."
@@ -321,6 +341,11 @@
    "explain": "To język programowania i narzędzie, w którym dowody matematyczne zapisuje się w formie kodu, który komputer może sprawdzić krok po kroku. Działa trochę jak kompilator, który odrzuca błędne dowody zamiast błędnego programu. Dzięki temu poprawność dowodu nie zależy tylko od zaufania do autora. Społeczność potwierdziła, że ten ogromny dowód jest w tym systemie poprawny."
   },
   {
+   "id": "lidar",
+   "term": "lidar",
+   "explain": "To czujnik laserowy, który mierzy odległości, wysyłając wiązki światła i odbierając ich odbicia. Działa jak bardzo precyzyjny miernik, tworzący chmurę punktów opisującą kształt obiektów. Zwykle jest drogi i wymaga długiego skanowania."
+  },
+  {
    "id": "limit-predkosci",
    "term": "limit prędkości",
    "explain": "To metafora oznaczająca celowe spowolnienie rozwoju AI, podobnie jak ograniczenie prędkości na drodze. Chodzi o regulacje, które wymuszałyby przerwy między kolejnymi generacjami modeli. W tym tekście to główny pomysł Amodei na prawo dotyczące AI."
@@ -334,6 +359,11 @@
    "id": "looped-transformer",
    "term": "looped transformer",
    "explain": "To rodzaj sieci neuronowej, w której ta sama grupa warstw działa kilka razy pod rząd, a każdy kolejny przebieg poprawia wynik poprzedniego. Przypomina pętlę, w której ktoś wielokrotnie przerabia ten sam szkic, zamiast pisać kolejne strony. Dzięki temu model może być „głębszy” bez dokładania nowych parametrów. W tej historii to nowość Z.ai, a takie modele pojawiają się dopiero od niedawna."
+  },
+  {
+   "id": "mapa-neuronowa",
+   "term": "mapa neuronowa",
+   "explain": "To wewnętrzna reprezentacja otoczenia, w której model zapisuje, gdzie co się znajduje i jak zmienia się to w czasie. Można ją porównać do mapy, którą sam sobie rysujesz podczas spaceru po mieście. W tej historii to właśnie ona jest wynikiem działania Vegi."
   },
   {
    "id": "market-perform",
@@ -369,6 +399,11 @@
    "id": "ndaa",
    "term": "NDAA",
    "explain": "To roczna ustawa o budżecie obronnym USA, do której Kongres dokleja różne przepisy niezwiązane z wojskiem. Działa jak wielka paczka, do której wrzuca się pilne poprawki, bo przejdzie ona na pewno. Politycy chcą dorzucić do niej przepisy o kontroli chipów AI. Czy im się to uda, jest niepewne, bo sytuacja polityczna jest napięta."
+  },
+  {
+   "id": "nemesiis",
+   "term": "NemesIIS",
+   "explain": "To nazwa luki w oprogramowaniu Microsoftu, polegającej na połączeniu kilku drobnych błędów logicznych, które razem dają poważny problem. Podobnie jak domino, pojedynczy kamyczek nie przewróci wszystkiego, ale ich łańcuch już tak. Ten błąd dotyczy zarówno Exchange, jak i SharePoint."
   },
   {
    "id": "neochmury",
@@ -431,6 +466,11 @@
    "explain": "To etap dopracowywania modelu po jego wstępnym wyuczeniu na ogromnej ilości danych. Przypomina szlifowanie diamentu po wydobyciu: model już wie dużo, ale dopiero dodatkowe uczenie nadaje mu pożądane zachowania. W tej historii chodzi o możliwość takiego dopracowania na nowych maszynach."
   },
   {
+   "id": "poswiadczenia",
+   "term": "poświadczenia",
+   "explain": "To klucze i hasła, które pozwalają systemom i ludziom udowodnić, że mają prawo do dostępu. Działają jak zapasowe klucze do budynku. Jeśli wpadną w niepowołane ręce, ktoś może wejść tam, gdzie nie powinien."
+  },
+  {
    "id": "pozew-wzajemny",
    "term": "pozew wzajemny",
    "explain": "To pozew złożony w odpowiedzi na pozew, który wcześniej wniosła druga strona. Działa jak kontratak w sporze sądowym, w którym każdy zarzuca drugiemu to samo. Tutaj OpenAI odpowiada na skargę Apple, oskarżając je o podobne naruszenia."
@@ -459,6 +499,11 @@
    "id": "radeon",
    "term": "Radeon",
    "explain": "To marka kart graficznych firmy AMD, używanych w komputerach i stacjach roboczych. Działają podobnie jak karty Nvidia, ale są produkowane przez inną firmę. W tym tekście testowano na nich, jak szybko modele AI działają lokalnie."
+  },
+  {
+   "id": "rce",
+   "term": "RCE",
+   "explain": "Skrót od zdalnego wykonania kodu, czyli sytuacji, w której atakujący uruchamia własne polecenia na cudzym serwerze z innego komputera. To jak zdalne sterowanie cudzym komputerem bez fizycznego dostępu do niego. Dlatego jest to jedna z najgroźniejszych kategorii luk."
   },
   {
    "id": "refresh-token",

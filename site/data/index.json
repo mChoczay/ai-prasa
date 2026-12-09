@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "kind": "daily",
+   "lead_title": "Anthropic zakazuje Claude'owi badań nad łamaniem kryptografii. Polityka obejmuje Opus 5.5, Fable 5.2 i Mythos 5.2",
+   "minutes": 11,
+   "categories": [
+    "regulacje",
+    "modele",
+    "narzedzia",
+    "rankingi"
+   ]
+  },
+  {
    "date": "2026-12-08",
    "kind": "daily",
    "lead_title": "OpenAI, Nvidia, Microsoft i Notion obiecują wspólne standardy dla agentów. Umiejętności i instrukcje mają działać między platformami",

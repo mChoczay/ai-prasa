@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "kind": "daily",
+   "lead_title": "AISI: otwarty Kimi K3.1 Pro dorównuje Claude'owi Mythos 5 w atakach na sieci. Luka do zamkniętych modeli trzyma się w widełkach",
+   "minutes": 12,
+   "categories": [
+    "rankingi",
+    "narzedzia",
+    "gielda",
+    "inne"
+   ]
+  },
+  {
    "date": "2026-12-09",
    "kind": "daily",
    "lead_title": "Anthropic zakazuje Claude'owi badań nad łamaniem kryptografii. Polityka obejmuje Opus 5.5, Fable 5.2 i Mythos 5.2",

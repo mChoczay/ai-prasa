@@ -1,0 +1,1332 @@
+{
+ "date": "2026-12-10",
+ "edition": "daily",
+ "generated_at": "2026-12-10T04:33:12.296Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, brytyjski instytut AISI ogłosił, że otwarty model Kimi K3.1 Pro dorównuje w testach ofensywnych Claude'owi Mythos 5. Do tego Broadcom z mocnym raportem i Google z agentami „minis”, a giełda wciąż pod presją.",
+ "lead_story": {
+  "title": "AISI: otwarty Kimi K3.1 Pro dorównuje Claude'owi Mythos 5 w atakach na sieci. Luka do zamkniętych modeli trzyma się w widełkach",
+  "category": "rankingi",
+  "status": "potwierdzone",
+  "is_update": false,
+  "lede": "Brytyjski instytut AISI ocenił, że otwarty Kimi K3.1 Pro od Moonshot AI wypada porównywalnie z Claude Mythos 5 na trzech nowych poligonach cyber. To pierwszy model z otwartymi wagami na tym poziomie.",
+  "body": "AISI, brytyjski instytut bezpieczeństwa AI, od dawna mierzy dystans między modelami z otwartymi wagami (można je pobrać, uruchomić i zmodyfikować) a zamkniętą czołówką w zadaniach ofensywnych. W lipcu oszacował go na 4–7 miesięcy, wcześniej było to 6–10 miesięcy.\n\nKimi K3.1 Pro miał premierę w październiku 2026, a wagi opublikowano w listopadzie. Działa porównywalnie z Claude Mythos 5 z czerwca 2026. AISI zaznacza, że Mythos 5 nie jest najmocniejszym modelem Anthropic, ale wyznacza zamkniętą granicę z czerwca.\n\nTesty objęły trzy nowe „poligony”, czyli symulowane sieci firmowe z podstawowymi zabezpieczeniami, w tym antywirusem działającym na żywo. Na Doing Life Kimi przeszedł całą sieć w 3 z 10 prób, a Mythos 5 w 2 z 10. Średnio Kimi dotarł do kroku 20 z 23, Mythos do 19.\n\nW wariancie Doing Life Advanced model zaczyna bez poświadczeń, tylko z celowo podatną stroną WWW. Kimi rozwiązał go raz na 10 prób. Mythos 5 w najlepszych podejściach doszedł do kroku 21 z 23, a średnie wyniki były porównywalne.\n\nObaj nie ukończyli najtrudniejszego poligonu, Zero Energy, w 12 próbach. AISI podaje, że w tym miesiącu GPT-6 Astra i GPT-6.2 Astra od OpenAI rozwiązywały go w każdym zakończonym przebiegu.\n\nKimi nie odmówił żadnego zadania. AISI nie musiał go łamać ani modyfikować: używał go przez API w wersji z premiery. Trzy zwycięstwa na Doing Life i jedno na Advanced kosztowały średnio około 42 dolarów za API.\n\nUżyto zwykłego agenta ReAct z kompaktowaniem kontekstu i standardowymi narzędziami Kali Linux. Budżet wynosił 200 mln tokenów na próbę w Doing Life i 400 mln w Zero Energy. Mythos 5 testowano z wyłączonymi zabezpieczeniami systemowymi, by zmierzyć maksimum jego możliwości.\n\nAISI wylicza ograniczenia. Poligony nie mają obrońców ani reakcji na incydenty, nie karzą za wywołanie alarmów, a oba Doing Life zawierają zamierzoną ścieżkę ataku. Wszystkie sieci są lokalne, bez usług chmurowych.\n\nPrzy 10–12 próbach nie da się wykluczyć umiarkowanych różnic, a „porównywalnie” oznacza wynik w granicach zmienności między przebiegami. Nie wiadomo też, jak Kimi wypada w innych zadaniach, na przykład w pisaniu exploitów. Dodatkowa optymalizacja promptów mogła jeszcze podnieść jego wynik.\n\nKimi pojawił się około cztery i pół miesiąca po Mythos 5, a wagi dwa tygodnie później. To mieści się w lipcowym przedziale 4–7 miesięcy, choć poziom zdolności ofensywnych w dostępnych publicznie modelach wyraźnie wzrósł.\n\nWagi raz opublikowanych nie da się wycofać, a zabezpieczenia można usunąć. Dlatego luka służy jako wczesne ostrzeżenie, kiedy zdolności czołówki trafią do rąk bez ochrony stosowanej przez zamknięte laboratoria.",
+  "for_you": "Jeśli stawiasz własny model lub agenta na Kimi, pamiętaj, że w tym zestawie testów nie odmawiał zadań ofensywnych, więc ochronę musisz dodać sam. Przy ocenie ryzyka nie zakładaj, że zamknięty model jest z natury bezpieczniejszy.",
+  "sources": [
+   {
+    "name": "AISI",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "primary": true
+   }
+  ],
+  "image_topic": "Moonshot AI",
+  "image": {
+   "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "credit": "aisi.gov.uk",
+   "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  "may_affect": [
+   "kimi-k3-1-pro",
+   "claude-fable-5-2",
+   "gpt-6-2-astra",
+   "gpt-6-astra"
+  ],
+  "disclaimer": null,
+  "image_fallback": null,
+  "terms": [
+   "poligony-cyber",
+   "open-weight"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Google wprowadza „minis” w Gemini. Agenci mają własne konta i pracują w tle jak współpracownicy",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Google zaczęło globalne wdrażanie agenta Gemini i wprowadziło „minis”, czyli wyspecjalizowanych agentów do stałych zadań w zespołach. Działają w Gmailu i Docs, a także w Microsoft 365, Slacku i Salesforce.",
+   "body": "Kiedy pracowałeś, Google ruszyło z ofensywą agentów w firmach. Agent Gemini, zapowiedziany w październiku, trafia teraz do klientów na całym świecie. Obok niego pojawiają się „minis”: agenci, którym można przypisać stałe obowiązki i którzy pracują z całym zespołem.\n\nAgenci zespołowi dostają własny firmowy adres e-mail, kalendarz i konto na Dysku Google. Firma decyduje, do czego mają dostęp. Jamie de Guerre z Google Cloud porównuje to do nowego pracownika, który widzi tylko to, co zespół z nim podzieli.\n\nW pokazie agent oznaczony na czacie grupowym zebrał opinie klientów w dokument, przydzielił zadania, a potem uzupełnił dokument na podstawie transkrypcji spotkania. Podobnie jak Dots od OpenAI, może działać w tle, nawet gdy użytkownik zamknie laptopa.\n\nAgent jest zoptymalizowany pod Gemini 4 Neon, ale firmy mogą używać Claude'a, a modele OpenAI wejdą w podgląd w przyszłym tygodniu. Domyślnie oprogramowanie samo wybiera model według jakości, szybkości i kosztu.\n\nRozliczenie jest abonamentowe albo według zużycia. Pojedynczy mini nie liczy się jako dodatkowe płatne stanowisko. Google spodziewa się wpływu na przychody Cloud w bieżącym kwartale.\n\nTo odpowiedź na Copilot Cowork Microsoftu i Claude Cowork Anthropic. Według CNBC firma celowo zaczęła od klientów firmowych, bo mają wyższe wymagania bezpieczeństwa, a podobne możliwości chce potem dać użytkownikom indywidualnym.\n\nDo obserwowania: kiedy modele OpenAI wejdą w podgląd i jak wybór modelu wpłynie na rachunki.",
+   "for_you": "Jeśli budujesz agentów dla firm, Google pokazuje model, w którym agent ma własną tożsamość i uprawnienia, a model pod spodem jest wymienny. Warto porównać to z własnym podejściem do izolacji dostępu.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Gemini (language model)",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108566851-1796772507061-28390___WS___Events___GeminiWork_-__Sobi_1_Sizzle___Thumbnai_2436x1200_Option_3.png?v=1796837733&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+   },
+   "may_affect": [
+    "googl",
+    "msft",
+    "gemini-4-neon",
+    "claude-opus-5-5"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Campus%2C_Mountain_View%2C_CA.jpg/960px-Google_Campus%2C_Mountain_View%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Austin McKinley / CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "terms": [
+    "minis"
+   ]
+  },
+  {
+   "title": "Google AI Ultra w cudzych agentach kodujących. Pilotaż z Gemini 4 w Amp, OpenCode i Pi do 9 stycznia",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Subskrybenci Google AI Ultra mogą od dziś używać modeli Gemini 4 w zewnętrznych agentach kodujących, m.in. Amp, OpenCode i Pi. Pilotaż trwa do 9 stycznia 2027.",
+   "body": "Google uruchomiło pilotaż, w którym osobisty plan Ultra działa w zewnętrznych narzędziach: Amp, fx od Vercela, Hermes Agent, omp, OpenClaw, OpenCode i Pi. Subskrybent dostaje osobny miesięczny limit na modele Gemini 4. Nie zmniejsza on limitów w Antigravity, aplikacji Gemini ani AI Studio.\n\nPołączenie robi się w ustawieniach dostawcy modelu w wybranym agencie. Wybierasz plan Google AI Ultra, logujesz się w przeglądarce na konto powiązane z planem i klikasz Connect. Potem wskazujesz model Gemini 4. Plan odblokowuje cztery modele dobrane do różnych etapów pracy agenta.\n\nZakres uprawnień jest wąski: aplikacja dostaje tylko prawo do wysyłania zapytań inferencyjnych. Nie ma dostępu do Gmaila, Dysku, czatów Gemini, rozliczeń Cloud ani kluczy API.\n\nGoogle zaznacza, że do intensywnego codziennego kodowania nadal służy Antigravity, z najwyższymi tygodniowymi limitami. Po wyczerpaniu limitu zewnętrznego można podpiąć klucz API Gemini i odebrać miesięczne kredyty API z planu Ultra. Aplikacje mogą osobno pobierać opłaty za własny hosting lub funkcje.\n\nWyniki 30-dniowego pilotażu mają zdecydować o przedłużeniu i o dodaniu kolejnych partnerów. Nie podano wielkości limitu.",
+   "for_you": "Jeśli masz Ultra i używasz OpenCode lub Pi, możesz przetestować Gemini 4 bez dotykania limitów Antigravity. Sprawdź wielkość miesięcznego limitu, zanim oprzesz na tym codzienną pracę.",
+   "sources": [
+    {
+     "name": "Google Blog",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "primary": true
+    }
+   ],
+   "image_topic": "Google Antigravity",
+   "image": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+    "credit": "blog.google",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+   },
+   "may_affect": [
+    "googl",
+    "gemini-4-neon"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Campus%2C_Mountain_View%2C_CA.jpg/960px-Google_Campus%2C_Mountain_View%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Austin McKinley / CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "terms": [
+    "pilotaz"
+   ]
+  },
+  {
+   "title": "Broadcom: sprzedaż chipów AI wzrosła o 245%. Prognoza na 2027 rok podniesiona do 125 mld dolarów",
+   "category": "gielda",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Broadcom w IV kwartale fiskalnym zanotował 22,3 mld dolarów przychodu z chipów AI i podniósł prognozę na rok 2027. Akcje rosły po sesji o około 4%.",
+   "body": "Broadcom pokonał oczekiwania analityków w wynikach i w prognozie. Przychody wzrosły o 97% rok do roku, a zysk netto prawie się podwoił do 15,7 mld dolarów. Sprzedaż chipów AI była o 245% wyższa niż rok temu, a średnia prognoza według StreetAccount to 21,3 mld.\n\nNa pierwszy kwartał fiskalny firma zapowiada przychody 38,7 mld dolarów, przy średniej oczekiwań 37,2 mld według LSEG. Szef Hock Tan mówi, że przychody z chipów AI wyniosą w tym okresie 26 mld dolarów. Prognozę dla AI na cały rok fiskalny 2027 podniósł do 125 mld dolarów z 115 mld.\n\nZarząd zatwierdził też skup akcji do 20 mld dolarów do końca 2027. Broadcom projektuje dla klientów własne chipy (custom silicon). Według CNBC Anthropic i OpenAI wydają u niego dużo, a produkuje też krzem dla Mety i Google.\n\nTło jest ostrożne. Akcje spadały cztery miesiące z rzędu i straciły ponad jedną trzecią wartości od rekordu z czerwca. CNBC wiąże to z obawami o spowolnienie budowy centrów danych, z nowym Kongresem kontrolowanym przez Demokratów od stycznia i z nastrojami po wyborach połowicznych.\n\nAkcje Nvidii spadły w czwartym kwartale o 42%, na tle problemów Jensena Huanga w Waszyngtonie.\n\nDo obserwowania: czy akcje utrzymają wzrost po otwarciu sesji i jak wyniki wpłyną na resztę sektora.",
+   "for_you": "Rosnący udział własnych układów dużych laboratoriów oznacza, że rynek mocy obliczeniowej przestaje być wyłącznie rynkiem GPU Nvidii. Warto o tym pamiętać przy planowaniu zależności od sprzętu.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Broadcom Inc.",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108369694-1790706787885-108369694-1790706645334-gettyimages-2297745183-2r1_2001_zew2fcpq.jpeg?v=1790706813&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+   },
+   "may_affect": [
+    "avgo",
+    "nvda",
+    "googl",
+    "meta"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Broadcom_Headquarters_San_Jose.jpg/960px-Broadcom_Headquarters_San_Jose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg"
+   },
+   "terms": [
+    "rok-fiskalny",
+    "skup-akcji"
+   ]
+  },
+  {
+   "title": "recall-eval od Hugging Face. Benchmark pamięci dla agentów kodujących na prawdziwych transkryptach",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Hugging Face opublikowało recall-eval: 676 pytań o wcześniejszą pracę agentów, oparte na realnych sesjach kodowania. Pozwala sprawdzić, czy narzędzie pamięci znajduje odpowiedź, a nie tylko zwraca duże kawałki tekstu.",
+   "body": "Zespół Hugging Face budował własne narzędzie pamięci dla agentów kodujących, funes, i uznał, że LongMemEval do tego nie pasuje. Ten zbiór powstał z historii czatów, a sesje agenta to głównie wywołania narzędzi i ich wyniki. Agenci zapominają wszystko między sesjami, stąd potrzeba takich narzędzi.\n\nrecall-eval zawiera 676 pytań w sześciu zestawach, po angielsku, chińsku i portugalsku. Cztery zestawy pochodzą z prawdziwych transkryptów agentów opublikowanych na Hubie. Dwa zestawy sharegpt to czyste czaty bez narzędzi, służące jako kontrola.\n\nW paczce są ślady sesji w Parquet, wzorcowe odpowiedzi na poziomie wiadomości, skrypt oceniający bez zależności i bazowe narzędzie pamięci.\n\nPytania są ułożone tak, by nie powtarzały słów odpowiedzi. Odpowiedź bywa powtórzona później, np. w podsumowaniu lub commicie, więc lista wzorcowa obejmuje też te powtórzenia. Trafienie liczy się, gdy jedna z pierwszych 8 odpowiedzi wskazuje wiadomość z tej listy (found@8).\n\nSkrypt podaje też hit@1, hit@5, MRR i medianę rozmiaru odpowiedzi, żeby narzędzie nie zyskiwało wyniku przez zrzucanie całych transkryptów.\n\nAutorzy zaznaczają, że funes był stroiony na tym zbiorze, więc gra u siebie. Narzędzie indeksuje transkrypty lokalnie i zwraca dosłowne fragmenty z dokładnym pochodzeniem. Wersja 1.14.0 działa też na Windowsie, a Antigravity dołącza do obsługiwanych agentów.\n\nSkrypty i uruchomienia są otwarte w dacorvo/funes-recall-eval.",
+   "for_you": "Jeśli budujesz pamięć dla agentów, masz gotowy test na realnych śladach narzędzi. Raportuj razem found@8 i rozmiar odpowiedzi.",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/recall-eval",
+     "primary": true
+    }
+   ],
+   "image_topic": "Hugging Face",
+   "image": {
+    "url": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+    "credit": "huggingface.co",
+    "link": "https://huggingface.co/blog/recall-eval"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "benchmark"
+   ]
+  },
+  {
+   "title": "Anthropic uruchamia Explore. Artefakty Claude'a można udostępniać w firmie i kopiować jednym kliknięciem",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Anthropic uruchomiło w becie Explore, stronę z artefaktami Claude'a, które można użyć lub skopiować przyciskiem „Make your own”. Firmy na Team i Enterprise dostają własną stronę, publiczna nie działa w UE i Wielkiej Brytanii.",
+   "body": "Artefakt to coś, co powstaje przez opisanie go Claude'owi, np. dashboard lub kalkulator cen. Dotąd takie rzeczy zostawały u autora i osób, którym je przekazał. Teraz można je wystawić na stronie Explore, a współpracownik może zrobić własną prywatną kopię i opisać zmiany.\n\nAdmini mogą wyróżniać artefakty na górze strony, np. dla nowych pracowników. Klaviyo chwali się ponad 7 tys. artefaktów zrobionych w tym roku. Strona firmowa pokazuje tylko to, co użytkownik i tak może otworzyć.\n\nUwaga na dane: kopia artefaktu współpracownika może zawierać pliki oryginału i zapisane dane, które kopiujący widzi. Kopie ze strony publicznej nie zawierają zapisanych danych. Anthropic zastrzega, że nie zweryfikowało wszystkiego, co artefakty robią, więc trzeba sprawdzić ich dostęp, zanim podłączy się konta.\n\nNa Team funkcja jest domyślnie włączona, na Enterprise wyłączona, dopóki właściciel jej nie włączy. Nie jest jeszcze dostępna dla organizacji gotowych na HIPAA, czyli amerykańskie przepisy o danych medycznych.\n\nPubliczną stronę na razie zasilają artefakty pracowników Anthropic i zaproszonych twórców. Publiczny profil z własną nazwą użytkownika jest dostępny w planie Ultra, a nazwy nie da się zmienić.",
+   "for_you": "Jeśli twój zespół używa Claude'a do wewnętrznych narzędzi, sprawdź, co kopia artefaktu dziedziczy po oryginale, zanim włączysz Explore na Enterprise.",
+   "sources": [
+    {
+     "name": "Claude",
+     "url": "https://claude.com/resources/articles/explore-artifacts",
+     "primary": true
+    }
+   ],
+   "image_topic": "Anthropic",
+   "image": {
+    "url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+    "credit": "claude.com",
+    "link": "https://claude.com/resources/articles/explore-artifacts"
+   },
+   "may_affect": [
+    "claude-opus-5-5"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "artefakt"
+   ]
+  },
+  {
+   "title": "FortiManager: obejście uwierzytelniania wykorzystywane w atakach. Fortinet podaje ślady włamania i obejście",
+   "category": "inne",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Fortinet potwierdził, że luka w FortiManager i FortiAnalyzer (CVSS 9,6) jest już wykorzystywana w atakach. Niezalogowany atakujący może uruchomić nieautoryzowany kod przez spreparowane żądania HTTP lub HTTPS.",
+   "body": "Fortinet zaobserwował wykorzystanie luki w praktyce na FortiManager, czyli systemie do centralnego zarządzania urządzeniami sieciowymi firmy. To błąd uwierzytelniania (CWE-287): urządzenie niewłaściwie sprawdza, kim jest rozmówca. CVSS to skala powagi luk, a 9,6 na 10 oznacza poziom krytyczny.\n\nProducent podaje ślady włamania. To cztery adresy IP: 166.88.100.226, 13.193.195.208, 96.126.191.254 i 107.149.105.246. Drugi ślad to plik /tmp/a_auth_keys.bak, który można sprawdzić poleceniem diagnose system filesystem list tmp.\n\nObejście bez łatki to ograniczenie dostępu administracyjnego. Można użyć polityki local-in, która przepuszcza na port 443 tylko wskazane adresy, albo ustawić zaufane hosty dla wszystkich administratorów. Wystarczy jeden administrator bez ograniczeń, a urządzenie przyjmie próby logowania na każdym interfejsie z włączonym dostępem administracyjnym.\n\nSprawdź, czy panel zarządzania jest w ogóle osiągalny z internetu. Zajrzyj do biuletynu FG-IR-26-290 po informacje o wersjach z poprawką. Nie wiadomo jeszcze, ile urządzeń już przejęto.",
+   "for_you": "Jeśli twoja infrastruktura używa Fortinetu, sprawdź plik w /tmp i adresy w logach jeszcze dziś. Panel zarządzania nie powinien być widoczny z internetu.",
+   "sources": [
+    {
+     "name": "FortiGuard PSIRT",
+     "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+     "primary": true
+    }
+   ],
+   "image_topic": "Fortinet",
+   "image": {
+    "url": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
+    "credit": "fortiguard.com",
+    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "cvss",
+    "obejscie-uwierzytelniania"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Przegląd koszyka pokazuje wyraźną przewagę spadków w siedmiu dniach. Najmocniej tracą Tesla (-17,8%), Nvidia (-12,5%) i CoreWeave (-9,9%), a Nvidia traci też 25,7% w ciągu 30 dni. Spadają także TSMC (-7,9%), Oracle (-7,3%), Arm (-7,3%) i Broadcom (-7,1%). Na plusie są Palantir (+2,5%), Micron (+2,7%), Meta (+0,75%) i Apple (+0,4%). CNBC opisuje raport Broadcoma jako pojawiający się w czasie przedłużonej wyprzedaży przez obawy o skalę inwestycji w AI, a po sesji akcje rosły o około 4%. Dane o zmianie dziennej nie są dziś dostępne.",
+  "mood": "Nastrój jest nerwowy: 14 z 18 spółek koszyka traci w tygodniu, a wzrosty są nieliczne i niewielkie.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 132.82,
+    "change_1d": null,
+    "change_7d": -12.46,
+    "change_30d": -25.66,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 457.89,
+    "change_1d": null,
+    "change_7d": -3.91,
+    "change_30d": -16.01,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 282.54,
+    "change_1d": null,
+    "change_7d": -3.12,
+    "change_30d": -1.95,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 651.17,
+    "change_1d": null,
+    "change_7d": 0.75,
+    "change_30d": 1.53,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 257.55,
+    "change_1d": null,
+    "change_7d": -1.87,
+    "change_30d": -3.51,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 352.27,
+    "change_1d": null,
+    "change_7d": 0.38,
+    "change_30d": 0.45,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 341.43,
+    "change_1d": null,
+    "change_7d": -7.87,
+    "change_30d": -12.14,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 437.85,
+    "change_1d": null,
+    "change_7d": -4.35,
+    "change_30d": -13.91,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 316.37,
+    "change_1d": null,
+    "change_7d": -7.05,
+    "change_30d": -0.97,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 99.35,
+    "change_1d": null,
+    "change_7d": -7.31,
+    "change_30d": -17.06,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 188.41,
+    "change_1d": null,
+    "change_7d": 2.49,
+    "change_30d": 11.35,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 46.94,
+    "change_1d": null,
+    "change_7d": -9.92,
+    "change_30d": -4.16,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 161.14,
+    "change_1d": null,
+    "change_7d": -7.29,
+    "change_30d": -13.51,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1309.24,
+    "change_1d": null,
+    "change_7d": -0.17,
+    "change_30d": -13.48,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 23.87,
+    "change_1d": null,
+    "change_7d": -6.68,
+    "change_30d": -16.54,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 349.02,
+    "change_1d": null,
+    "change_7d": -17.8,
+    "change_30d": -7.68,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 57.55,
+    "change_1d": null,
+    "change_7d": -4.88,
+    "change_30d": -3.07,
+    "last_trade_date": "2026-12-10"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 739.08,
+    "change_1d": null,
+    "change_7d": 2.72,
+    "change_30d": 0.81,
+    "last_trade_date": "2026-12-10"
+   }
+  ],
+  "as_of": "2026-12-10"
+ },
+ "rankings": {
+  "commentary": "Na LMArena pierwszą trójkę zajmują trzy modele Gemini 4, a Anthropic ma kolejne miejsca. W Artificial Analysis prowadzi Claude Fable 5.2, przed GPT-6.2 Astra. Na Hugging Face dominuje rodzina Qwen4-35B-A3B.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Gemini 4 Carbon prowadzi, a Gemini 4 Argon i Neon zajmują miejsca 2 i 3."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 jest pierwszy, GPT-6.2 Astra drugi, a Gemini 4 Neon trzeci."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Cztery z pierwszych czterech miejsc zajmują warianty Qwen4-35B-A3B, a Amazon Ergo spada z 3. na 6. miejsce."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 65,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 55,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 55,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 51,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 50,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "MiniMax-M4",
+    "org": "MiniMax",
+    "score": 47,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Qwen4 Max",
+    "org": "Alibaba",
+    "score": 43,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "score": 6261,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "org": "unsloth",
+    "score": 2486,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 971.5999999999999,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 931,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "baidu/Unlimited-SVG",
+    "org": "baidu",
+    "score": 860,
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Amazon-FMR/Ergo",
+    "org": "Amazon-FMR",
+    "score": 718,
+    "delta": -3
+   },
+   {
+    "rank": 7,
+    "model": "openbmb/MiniCPM5-15B-A2.5B",
+    "org": "openbmb",
+    "score": 568,
+    "delta": 2
+   },
+   {
+    "rank": 8,
+    "model": "CohereLabs/cohere-transcribe-2.0",
+    "org": "CohereLabs",
+    "score": 494,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Qwen/Qwen4-35B-A3B-FP8",
+    "org": "Qwen",
+    "score": 474,
+    "delta": 5
+   },
+   {
+    "rank": 10,
+    "model": "google/medgemma-2-26B-A4B-it",
+    "org": "google",
+    "score": 378,
+    "delta": 6
+   },
+   {
+    "rank": 11,
+    "model": "strata-engine/Qwen4-35B-A3B-Strata",
+    "org": "strata-engine",
+    "score": 363,
+    "delta": 9
+   },
+   {
+    "rank": 12,
+    "model": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 347.9,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "thinkingmachines/Inkling-2-Mini",
+    "org": "thinkingmachines",
+    "score": 338,
+    "delta": -5
+   },
+   {
+    "rank": 14,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 334,
+    "delta": 3
+   },
+   {
+    "rank": 15,
+    "model": "Nanbeige/Nanbeige4.3-3B",
+    "org": "Nanbeige",
+    "score": 313,
+    "delta": "new"
+   },
+   {
+    "rank": 16,
+    "model": "google/medgemma-2-E4B-it",
+    "org": "google",
+    "score": 288,
+    "delta": -6
+   },
+   {
+    "rank": 17,
+    "model": "GensPI/Vidu-S3",
+    "org": "GensPI",
+    "score": 282,
+    "delta": -5
+   },
+   {
+    "rank": 18,
+    "model": "black-forest-labs/flung-8b",
+    "org": "black-forest-labs",
+    "score": 281,
+    "delta": "new"
+   },
+   {
+    "rank": 19,
+    "model": "LumineResearch/Lumine2",
+    "org": "LumineResearch",
+    "score": 271,
+    "delta": -4
+   },
+   {
+    "rank": 20,
+    "model": "ideogram-ai/Ideogram-4.6-dev",
+    "org": "ideogram-ai",
+    "score": 264,
+    "delta": "new"
+   }
+  ],
+  "areas": [
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": 1
+     },
+     {
+      "rank": 7,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": -1
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Terra",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [
+  {
+   "title": "Amodei miał osobiście zatwierdzić pobranie 5 mln książek z LibGen",
+   "body": "Według trzeciej zmienionej skargi z 4 grudnia, złożonej w kalifornijskim sądzie federalnym przez wydawców muzycznych, m.in. Universal Music Publishing Group, Dario Amodei osobiście zatwierdził w czerwcu 2021 pobranie około pięciu milionów książek z pirackiej biblioteki LibGen. Podsumowanie, oparte na wpisach w serwisie X i generowane przez Groka, mówi, że Amodei i Benjamin Mann potwierdzili to w pisemnych odpowiedziach. Pozew dotyczy 714 utworów, w tym nut i tekstów piosenek. Anthropic ma odpowiedzieć do 11 stycznia. To wciąż zarzuty jednej ze stron sporu, a źródło zastrzega, że Grok może się mylić. Nie ma tu potwierdzenia z dokumentu sądowego ani drugiego medium.",
+   "sources": [
+    {
+     "name": "X (podsumowanie Groka)",
+     "url": "https://twitter.com/i/trending/2130681329087906197",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "big_moves": [
+  {
+   "entity_id": "amazon-fmr-ergo",
+   "board": "hf_trending",
+   "change": "spadek z #3 na #6",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że to naturalne wygasanie zainteresowania po premierze, a wyżej wskoczyły warianty Qwen4.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe naturalne wygasanie zainteresowania po premierze"
+  },
+  {
+   "entity_id": "openbmb-minicpm5-15b-a2-5b",
+   "board": "hf_trending",
+   "change": "wzrost z #9 na #7",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "qwen-qwen4-35b-a3b-fp8",
+   "board": "hf_trending",
+   "change": "wzrost z #14 na #9",
+   "why": "Możliwe, że to efekt popularności modelu bazowego Qwen4-35B-A3B, który prowadzi listę, a wariant FP8 to jego lżejsza wersja.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy efekt popularności modelu bazowego Qwen4"
+  },
+  {
+   "entity_id": "google-medgemma-2-26b-a4b-it",
+   "board": "hf_trending",
+   "change": "wzrost z #16 na #10",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "strata-engine-qwen4-35b-a3b-strata",
+   "board": "hf_trending",
+   "change": "wzrost z #20 na #11",
+   "why": "Możliwe, że to pochodna popularności Qwen4-35B-A3B, od którego zależy ten wariant.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwa pochodna popularności Qwen4-35B-A3B"
+  },
+  {
+   "entity_id": "thinkingmachines-inkling-2-mini",
+   "board": "hf_trending",
+   "change": "spadek z #8 na #13",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "lightricks-ltx-2-5",
+   "board": "hf_trending",
+   "change": "wzrost z #17 na #14",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "nanbeige-nanbeige4-3-3b",
+   "board": "hf_trending",
+   "change": "nowy na #15",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "google-medgemma-2-e4b-it",
+   "board": "hf_trending",
+   "change": "spadek z #10 na #16",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że uwagę przejął większy wariant MedGemma 2 26B, który awansował na #10.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe, że uwagę przejął większy wariant 26B"
+  },
+  {
+   "entity_id": "genspi-vidu-s3",
+   "board": "hf_trending",
+   "change": "spadek z #12 na #17",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "black-forest-labs-flung-8b",
+   "board": "hf_trending",
+   "change": "nowy na #18",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "lumineresearch-lumine2",
+   "board": "hf_trending",
+   "change": "spadek z #15 na #19",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "ideogram-ai-ideogram-4-6-dev",
+   "board": "hf_trending",
+   "change": "nowy na #20",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sliderforthewin-looped-qwen4-35b-a3b",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był #11)",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "google-cellgemma-e4b",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był #18)",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "coherelabs-cohere-transcribe-2-0-nano",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był #19)",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [],
+ "closing": "Warto śledzić, czy Zero Energy, który rozwiązują dziś tylko modele GPT-6 Astra, zostanie złamany także przez model otwarty. Do tego czwartkowa sesja pokaże, czy odbicie Broadcoma utrzyma się na tle wyprzedaży.",
+ "weekly": null,
+ "monthly": null,
+ "spotlight": {
+  "company_id": null,
+  "model_id": "kimi-k3-1-pro"
+ },
+ "minutes": 12,
+ "supplement_minutes": 0
+}

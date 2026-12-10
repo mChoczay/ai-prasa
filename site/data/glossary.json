@@ -51,6 +51,11 @@
    "explain": "Serwer pośredniczący, który udostępnia gotową funkcjonalność agenta innym programom przez sieć. Działa jak kelner między kuchnią a klientem: zamawiasz, a on przekazuje zadania i wraca z wynikami. Pozwala podłączyć cudzy agent do własnego systemu bez pisania wszystkiego od zera. W tej historii dzięki niemu zespół Sierry skorzystał z harnessu Codexa."
   },
   {
+   "id": "artefakt",
+   "term": "artefakt",
+   "explain": "W tym kontekście to gotowy wynik pracy, na przykład dashboard albo kalkulator cen, który powstaje przez opisanie go Claude'owi. Działa jak szablon lub gotowe narzędzie, które można pokazać innym. Dotąd zostawało u autora, a teraz można je udostępnić w firmie. Warto uważać, bo kopia może zawierać dane, które kopiujący zobaczy."
+  },
+  {
    "id": "artificial-analysis-progress-index",
    "term": "Artificial Analysis Progress Index",
    "explain": "Wspólna skala wyników modeli AI, pozwalająca porównać różne wersje testów w jednym miejscu. Działa jak uniwersalny termometr, który mierzy różne choroby tą samą miarą. Dzięki niej można było policzyć, o ile dni otwarte modele spóźniają się za zamkniętymi."
@@ -129,6 +134,11 @@
    "id": "cuda",
    "term": "CUDA",
    "explain": "To platforma programistyczna Nvidii, dzięki której programy wykorzystują karty graficzne do obliczeń. Większość narzędzi AI została napisana właśnie pod nią, więc działa najpewniej na kartach Nvidii. Autor tekstu nie mógł porównać wyniku z CUDA, bo nie miał rzetelnych danych z tej platformy."
+  },
+  {
+   "id": "cvss",
+   "term": "CVSS",
+   "explain": "To skala, która pokazuje, jak poważna jest luka bezpieczeństwa, od 0 do 10. Działa jak etykieta na produkcie mówiąca, jak bardzo jest niebezpieczny. Wynik 9,6 oznacza poziom krytyczny, więc taką lukę trzeba łatać bardzo szybko. W tej historii ten wynik pokazuje, że błąd w FortiManager jest bardzo groźny."
   },
   {
    "id": "dear-imgui",
@@ -376,6 +386,11 @@
    "explain": "To standard, dzięki któremu programy AI mogą w uporządkowany sposób korzystać z zewnętrznych usług, na przykład poczty czy kalendarza. Można to porównać do wspólnego gniazdka, do którego pasują różne wtyczki. W tym tekście oznacza, że agenci mają od 2027 roku korzystać z Gmaila i Dysku tylko przez oficjalne serwery Google."
   },
   {
+   "id": "minis",
+   "term": "minis",
+   "explain": "To wyspecjalizowani agenci AI, którym przypisuje się stałe zadania w zespole, na przykład zbieranie opinii czy przygotowywanie raportów. Działają jak mały, stale przydzielony pomocnik, a nie jednorazowe okno czatu. Mogą mieć własny adres e-mail i konto na Dysku, a firma decyduje, do czego mają dostęp. W tej historii Google wprowadza je jako nową formę pracy agentów w firmach."
+  },
+  {
    "id": "mixture-of-experts",
    "term": "Mixture-of-Experts",
    "explain": "To sposób budowy modelu, w którym zamiast jednej wielkiej sieci pracuje wiele wyspecjalizowanych części, a na każde zapytanie uruchamiana jest tylko kilka z nich. Przypomina zespół ekspertów, z którego do konkretnego zadania wybiera się dwóch czy trzech najlepszych. Dzięki temu model jest pojemny, ale szybki i tańszy w działaniu. W tym przypadku aktywne jest tylko 3,4 mld z 26,4 mld parametrów."
@@ -421,6 +436,11 @@
    "explain": "OAuth to standard, dzięki któremu aplikacja dostaje dostęp do Twojego konta w innym serwisie bez znajomości hasła. Zamiast hasła użytkownik klika zgodę, a serwis wydaje aplikacji specjalny klucz. Dzięki temu można odebrać dostęp w każdej chwili, nie zmieniając hasła."
   },
   {
+   "id": "obejscie-uwierzytelniania",
+   "term": "obejście uwierzytelniania",
+   "explain": "To sytuacja, w której ktoś omija mechanizm sprawdzający tożsamość, czyli ssprawdzenie, czy jest uprawniony do wejścia. Działa jak złodziej, który wchodzi do budynku tylnymi drzwiami, zamiast pokazać przepustkę. W tej historii atakujący nie musi się logować, żeby uruchomić własny kod na urządzeniu zarządzającym sieciami."
+  },
+  {
    "id": "obwod-kwantowy",
    "term": "obwód kwantowy",
    "explain": "To zestaw kroków, które mówią komputerowi kwantowemu, jakie operacje ma wykonać, podobnie jak przepis mówi kucharzowi, co ma zrobić po kolei. Jego jakość decyduje o tym, czy obliczenie w ogóle zmieści się w możliwościach dzisiejszego sprzętu. W tej historii agenci poprawiają takie przepisy, a potem dowodzą matematycznie, że działają poprawnie."
@@ -451,9 +471,19 @@
    "explain": "Modele, w których ten sam zestaw warstw przechodzi się wielokrotnie, zamiast budować wiele różnych warstw jedna za drugą. Można regulować liczbę przejść, a liczba parametrów pozostaje taka sama. Wiąże się to z tematem przyspieszenia, bo więcej przejść oznacza więcej obliczeń na jeden token."
   },
   {
+   "id": "pilotaz",
+   "term": "pilotaż",
+   "explain": "To krótki test nowej usługi na ograniczonej grupie użytkowników, zanim firma udostępni ją wszystkim. Działa jak przymierzanie ubrania w sklepie przed zakupem. W tej historii Google sprawdza, jak plan Ultra działa w zewnętrznych narzędziach, i ustawia termin zakończenia testu na 9 stycznia 2027."
+  },
+  {
    "id": "ple",
    "term": "PLE",
    "explain": "Parametry osadzeń per warstwa, czyli dodatkowe tablice wag, z których model czerpie informacje o tokenie na każdym poziomie. Działają trochę jak podręczna ściąga przy każdej warstwie, dzięki czemu model jest większy na papierze, ale nie wszystkie te parametry obciążają obliczenia. W tej historii wyjaśnia, dlaczego 35 mld głównych parametrów daje w sumie około 56 mld."
+  },
+  {
+   "id": "poligony-cyber",
+   "term": "poligony cyber",
+   "explain": "To symulowane sieci firmowe, w których testuje się, czy model AI potrafi przeprowadzić atak hakerski. Działają jak tor treningowy dla hakerów, tylko że zamiast prawdziwej firmy atakuje się sztuczne, kontrolowane środowisko. Dzięki temu można porównać, jak dobrze różne modele radzą sobie z włamaniami, bez ryzyka dla prawdziwych systemów. W tej historii to właśnie na takich poligonach wypadł Kimi K3.1 Pro."
   },
   {
    "id": "polaczenia-rezydualne",
@@ -526,6 +556,11 @@
    "explain": "To sposób przejęcia firmy, w którym duża spółka kupuje technologię i zatrudnia założycieli oraz zespół, ale nie przejmuje samej firmy w całości. Można to porównać do wykupienia od piekarni przepisu i całej załogi, bez kupowania samego lokalu i szyldu. Takie umowy bywają pod lupą regulatorów, bo omijają część formalności przy przejęciach."
   },
   {
+   "id": "rok-fiskalny",
+   "term": "rok fiskalny",
+   "explain": "To dwunastomiesięczny okres rozliczeniowy, który firma wybiera sama i który nie musi pokrywać się z rokiem kalendarzowym. Działa jak rok szkolny, który zaczyna się we wrześniu, a nie w styczniu. Dzięki temu można porównać wyniki firmy z jej własnym cyklem finansowym. W tej historii Broadcom podaje przychody i prognozy właśnie w takich okresach."
+  },
+  {
    "id": "router-ai",
    "term": "router AI",
    "explain": "To pośrednik, który odbiera zapytanie do modelu i decyduje, do którego dostawcy je wysłać. Działa jak dyspozytor w taksówkach, który kieruje kurs do właściwego kierowcy. Problem polega na tym, że aby wybrać dostawcę, router musi przeczytać treść zapytania, więc widzi w niej także hasła i klucze. Stąd ryzyko wycieku wrażliwych danych."
@@ -549,6 +584,11 @@
    "id": "skille",
    "term": "skille",
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
+  },
+  {
+   "id": "skup-akcji",
+   "term": "skup akcji",
+   "explain": "To sytuacja, w której firma odkupuje własne akcje od inwestorów, często za pieniądze z zysków. Działa trochę jak właściciel, który wykupuje część udziałów w swoim biznesie, żeby pozostałym było ich mniej. Zwykle ma to podnieść wartość pozostałych akcji. W tej historii zarząd zatwierdził skup na kwotę do 20 mld dolarów."
   },
   {
    "id": "ssrf",

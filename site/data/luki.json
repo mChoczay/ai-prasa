@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-04T05:30:16.721Z",
+ "updated_at": "2026-12-11T05:30:18.597Z",
  "vulns": [
+  {
+   "key": "CVE-2024-4099",
+   "cve_id": "CVE-2024-4099",
+   "product": "GitLab",
+   "summary": "Ukryte instrukcje prompt injection w funkcji AI GitLaba mogły wpłynąć na zachowanie agentów; producent załatał tę lukę w 2024 roku.",
+   "severity": "niska",
+   "status": "patched",
+   "fixed_in": "17.2.8",
+   "first_date": "2026-12-11",
+   "checked_at": "2026-12-11T05:30:17.047Z",
+   "patched_at": "2026-12-11T05:30:17.047Z",
+   "story": {
+    "date": "2026-12-11",
+    "n": 3,
+    "title": "GitLab 19.2+ ukrywa na stronach instrukcje dla agentów AI. Admin nie może tego wyłączyć"
+   }
+  },
   {
    "key": "CVE-2026-99362",
    "cve_id": "CVE-2026-99362",
@@ -112,7 +129,7 @@
    "status": "open",
    "fixed_in": "",
    "first_date": "2026-11-22",
-   "checked_at": "2026-12-04T05:30:15.011Z",
+   "checked_at": "2026-12-11T05:30:17.047Z",
    "patched_at": "",
    "story": {
     "date": "2026-11-22",

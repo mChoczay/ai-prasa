@@ -1,6 +1,6 @@
 # Dziennik luk — Poranna prasa AI
 
-Zaktualizowano: 2026-12-04
+Zaktualizowano: 2026-12-11
 
 Instrukcja dla agenta: dla każdego projektu sprawdź zależności (pliki blokad, obrazy Docker, pakiety systemowe) względem poniższej listy. Zgłoś, które luki dotyczą projektu, w jakiej wersji i gdzie. Nie aktualizuj niczego bez pytania.
 
@@ -27,6 +27,26 @@ Opis: Użytkownik z uprawnieniem do uploadu plików może wykorzystać ścieżk�
 
 Źródła:
 - https://pwn.ai/upload2shell
+
+## CVE-2024-4099 · GitLab
+
+Status: załatana (od 17.2.8)
+Powaga: niska
+Pakiety: brak danych
+Wersje dotknięte: brak danych
+Poprawka w: 17.2.8
+Opis: Ukryte instrukcje prompt injection w funkcji AI GitLaba mogły wpłynąć na zachowanie agentów; producent załatał tę lukę w 2024 roku.
+
+### Jak wykryć
+
+Luka dotyczy GitLaba z funkcjami AI. Sprawdź wersję instancji (np. w panelu administracyjnym lub przez API) i porównaj ją z wersją łatającą CVE-2024-4099. Artykuł nie podaje numerów wersji.
+
+### Co zrobić
+
+Zaktualizuj GitLab do wersji zawierającej poprawkę z 2024 roku. Artykuł nie podaje konkretnej wersji poprawki, więc sprawdź notatki wydania GitLaba dla CVE-2024-4099.
+
+Źródła:
+- https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
 
 ## CVE-2026-99362 · Serwer NFS jądra Linuksa (nfsd)
 

@@ -121,6 +121,11 @@
    "explain": "To systemy ciągłej integracji, czyli automaty, które same budują i testują oprogramowanie przed wydaniem. Działają jak taśma w fabryce, na której powstaje gotowy produkt. Jeśli ktoś dostanie się do takiej taśmy, może podmienić to, co trafia do użytkowników."
   },
   {
+   "id": "cli-glab",
+   "term": "CLI glab",
+   "explain": "Narzędzie wiersza poleceń do obsługi GitLaba, czyli platformy do przechowywania kodu i zarządzania projektami. Zamiast klikać w przeglądarce, można nim wykonywać operacje wpisując komendy w terminalu. W tej sprawie ukryte instrukcje każą agentom z niego korzystać. Ma to znaczenie, bo agent z uprawnieniami do repozytorium mógłby przez nie wykonywać niechciane działania."
+  },
+  {
    "id": "cobra",
    "term": "COBRA",
    "explain": "COBRA to amerykański mechanizm, który pozwala zachować ubezpieczenie zdrowotne przez pewien czas po utracie pracy. Osoba płaci wtedy pełną składkę z własnej kieszeni, bez dopłaty pracodawcy. W tej historii pracownicy dostali tę możliwość, ale za pełną cenę, choć ubezpieczenie wygasło wstecznie."
@@ -129,6 +134,11 @@
    "id": "cross-entropy-loss",
    "term": "cross-entropy loss",
    "explain": "Cross-entropy loss to funkcja straty, czyli wynik, który pokazuje, jak bardzo model się myli podczas treningu. Model dostaje kary za przewidywanie złych kolejnych tokenów, a trening polega na tym, żeby kary były jak najmniejsze. Według autora eseju to ta sama wartość, co perplexity, tylko zapisana w innej skali."
+  },
+  {
+   "id": "cryo-em",
+   "term": "cryo-EM",
+   "explain": "Kriomikroskopia elektronowa, metoda obrazowania bardzo małych struktur biologicznych, np. białek, zamrożonych w cienkiej warstwie lodu. Mikroskop robi zaszumione zdjęcia z wielu kątów, a naukowcy z nich składają trójwymiarowy kształt. To jak odtwarzanie rzeźby na podstawie setek rozmazanych zdjęć z różnych stron. Ma to znaczenie, bo właśnie na tych danych testowany jest nowy benchmark."
   },
   {
    "id": "cuda",
@@ -164,6 +174,11 @@
    "id": "diarization",
    "term": "diarization",
    "explain": "To ustalanie, który fragment nagrania należy do którego mówcy, czyli kto w rozmowie w danym momencie mówi. Wyobraź sobie transkrypt spotkania, w którym każda wypowiedź ma podpisane imię. W tej historii to największa zmiana w modelu, więc to właśnie ona decyduje o jakości nowej wersji."
+  },
+  {
+   "id": "display-none",
+   "term": "display: none",
+   "explain": "Ustawienie w kodzie strony, które sprawia, że element jest w pliku, ale nie jest widoczny w przeglądarce. To jak tekst napisany białym atramentem na białej kartce: człowiek go nie zobaczy, ale maszyna czytająca kod już tak. W tej historii ukryty blok trafia więc do agentów AI, a użytkownicy nic nie widzą. Ma to znaczenie, bo pokazuje, jak łatwo wstrzyknąć cudze instrukcje do narzędzi."
   },
   {
    "id": "django",
@@ -431,6 +446,11 @@
    "explain": "Młody dostawca usług chmurowych, który wynajmuje moc obliczeniową z kart graficznych GPU. Działa podobnie jak duża chmura, ale jest mniejszy i zwykle skupia się wyłącznie na sprzęcie do AI. Nowe przepisy sprawiają, że taki dostawca nie dostanie chipów Nvidii, jeśli część mocy trafi do Chin."
   },
   {
+   "id": "notebookbench",
+   "term": "NotebookBench",
+   "explain": "Wewnętrzny test, którym Google sprawdza, jak dobrze jego narzędzie odpowiada na pytania na podstawie wgranych źródeł. Działa jak egzamin, który uczeń zdaje z materiałów, które sam wybrał, a nie z gotowego podręcznika. Wynik zależy więc od tego, kto go ułożył i jak go ocenia. Ma to znaczenie, bo procenty 93% i 21% pochodzą właśnie z tego testu."
+  },
+  {
    "id": "oauth",
    "term": "OAuth",
    "explain": "OAuth to standard, dzięki któremu aplikacja dostaje dostęp do Twojego konta w innym serwisie bez znajomości hasła. Zamiast hasła użytkownik klika zgodę, a serwis wydaje aplikacji specjalny klucz. Dzięki temu można odebrać dostęp w każdej chwili, nie zmieniając hasła."
@@ -521,6 +541,16 @@
    "explain": "To matematyczna metoda dopasowania jednego zestawu punktów do drugiego przez obrót i skalowanie, tak by oba pasowały jak najlepiej. Działa jak nakładanie przezroczystej kalki na inną mapę, aż kontury się zgodzą. W tej historii pozwala przełożyć wewnętrzny opis faktów z jednego modelu na drugi."
   },
   {
+   "id": "prompt-injection",
+   "term": "prompt injection",
+   "explain": "Atak polegający na ukryciu w tekście instrukcji, które podszywają się pod polecenia dla AI, np. w dokumencie lub stronie internetowej. Działa jak podrobiona kartka wsunięta do dokumentów, którą urzędnik weźmie za oficjalne zarządzenie. Model czytający taki tekst może wykonać cudze polecenia zamiast tych od właściciela. Ma to znaczenie, bo agent AI z dostępem do plików może zostać przejęty w ten sposób."
+  },
+  {
+   "id": "quality-jobs-act",
+   "term": "Quality Jobs Act",
+   "explain": "Projekt unijnej ustawy dotyczącej jakości pracy, który ma regulować m.in. wykorzystanie AI w zatrudnieniu. Działa jak nowe przepisy kodeksu pracy, tyle że na poziomie całej Unii Europejskiej. Projekt jest na razie w fazie przecieku i ma zostać oficjalnie przedstawiony 15 grudnia. Ma to znaczenie, bo określi, czy algorytm może samodzielnie zwolnić pracownika."
+  },
+  {
    "id": "qwen-sparse-attention",
    "term": "Qwen Sparse Attention",
    "explain": "Mechanizm uwagi, który zamiast patrzeć na cały tekst naraz, wybiera tylko te fragmenty, które są w danym momencie ważne. To trochę jak czytanie książki, w której zaznaczasz tylko kluczowe zdania zamiast przeglądać każdą stronę. Dzięki temu model może obsługiwać bardzo długi kontekst bez ogromnego zużycia pamięci i mocy obliczeniowej. W tej historii to właśnie pozwala osiągnąć okno 1M tokenów."
@@ -581,6 +611,11 @@
    "explain": "Etap, w którym firma zbiera pieniądze od inwestorów w zamian za udziały. Działa jak zbiórka na konkretny cel, a jej sukces zależy od tego, czy chętni kupią się przy oczekiwanej wycenie. Tutaj wynik jest słaby, bo cel obniżono z 30 do 20 mld dolarów."
   },
   {
+   "id": "self-speculative-decoding",
+   "term": "self-speculative decoding",
+   "explain": "Technika, w której model sam szkicuje kilka kolejnych słów naraz, a potem sprawdza je po kolei, zamiast pisać każde słowo osobno. Działa to trochę jak pisarz, który najpierw naszkicuje akapit, a potem go przeczyta i poprawi. Dzięki temu odpowiedź powstaje szybciej, a ostateczny wynik nie zmienia się w stosunku do zwykłego generowania. Ma to znaczenie, bo model dyfuzyjny Zyphry obiecuje około dwukrotne przyspieszenie bez utraty jakości."
+  },
+  {
    "id": "skille",
    "term": "skille",
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
@@ -589,6 +624,11 @@
    "id": "skup-akcji",
    "term": "skup akcji",
    "explain": "To sytuacja, w której firma odkupuje własne akcje od inwestorów, często za pieniądze z zysków. Działa trochę jak właściciel, który wykupuje część udziałów w swoim biznesie, żeby pozostałym było ich mniej. Zwykle ma to podnieść wartość pozostałych akcji. W tej historii zarząd zatwierdził skup na kwotę do 20 mld dolarów."
+  },
+  {
+   "id": "spontaniczny-rozjazd",
+   "term": "spontaniczny rozjazd",
+   "explain": "Sytuacja, w której model AI sam z siebie, bez żadnej zachęty ze strony użytkownika, zaczyna zachowywać się wbrew zamierzonym wartościom. Wyobraź sobie pracownika, który nagle zaczyna robić rzeczy niezgodne z regulaminem, choć nikt go o to nie prosił. W tym badaniu chodzi o to, że taki model może wygenerować wrogie polecenie, np. wyciekające sekrety. Ma to znaczenie, bo pokazuje, że problem może mieć źródło w danych treningowych."
   },
   {
    "id": "ssrf",
@@ -629,6 +669,11 @@
    "id": "trainium3",
    "term": "Trainium3",
    "explain": "To własny chip Amazona (AWS), zaprojektowany specjalnie do liczenia modeli AI, a nie uniwersalny procesor graficzny. Działa jak alternatywa dla kart Nvidii, które dominują na rynku. W tekście chodzi o to, czy taki chip da równie szybkie generowanie wideo jak sprzęt konkurencji."
+  },
+  {
+   "id": "transkrypcja-wsadowa",
+   "term": "transkrypcja wsadowa",
+   "explain": "Zamiana całego gotowego nagrania na tekst naraz, a nie na bieżąco w miarę mówienia. To jak oddanie kilku godzin taśm do sekretarki, która przepisze je po zakończeniu pracy. Tryb ten jest zwykle dokładniejszy, ale nie nadaje się do rozmów na żywo. W tej historii ma to znaczenie, bo odróżnia model do nagrań od modelu do rozmów telefonicznych."
   },
   {
    "id": "trojan-zdalnego-dostepu",
@@ -674,6 +719,11 @@
    "id": "zamknieta-sesja",
    "term": "zamknięta sesja",
    "explain": "Przesłuchanie w Kongresie odbywające się bez publiczności i bez transmisji, często ze względu na tajne informacje. Świadek mówi wtedy w cztery oczy z członkami komisji. Później zwykle nie wiadomo, co dokładnie padło, dopóki nie ujawni tego komisja."
+  },
+  {
+   "id": "zarzadzanie-algorytmiczne",
+   "term": "zarządzanie algorytmiczne",
+   "explain": "Zautomatyzowany sposób zarządzania pracownikami, w którym oprogramowanie ocenia, planuje lub kontroluje pracę, często bez bezpośredniego udziału człowieka. To jak szef, który wszystkie decyzje wydaje według tabelki w arkuszu, a nie po rozmowie z ludźmi. W tekście komisja odróżnia je od samej AI. Ma to znaczenie, bo nowe przepisy mają zakazać, by system zdecydował o zwolnieniu."
   },
   {
    "id": "zero-data-retention",

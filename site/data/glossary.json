@@ -56,6 +56,11 @@
    "explain": "W tym kontekście to gotowy wynik pracy, na przykład dashboard albo kalkulator cen, który powstaje przez opisanie go Claude'owi. Działa jak szablon lub gotowe narzędzie, które można pokazać innym. Dotąd zostawało u autora, a teraz można je udostępnić w firmie. Warto uważać, bo kopia może zawierać dane, które kopiujący zobaczy."
   },
   {
+   "id": "artificial-analysis",
+   "term": "Artificial Analysis",
+   "explain": "Niezależna firma, która porównuje modele AI na wspólnych testach i publikuje zestawienia. Jej wyniki są ważne, bo nie pochodzą od producenta modelu. W tej historii pokazują, że Fable 5.2 jest nieco wyżej niż Astra."
+  },
+  {
    "id": "artificial-analysis-progress-index",
    "term": "Artificial Analysis Progress Index",
    "explain": "Wspólna skala wyników modeli AI, pozwalająca porównać różne wersje testów w jednym miejscu. Działa jak uniwersalny termometr, który mierzy różne choroby tą samą miarą. Dzięki niej można było policzyć, o ile dni otwarte modele spóźniają się za zamkniętymi."
@@ -236,9 +241,19 @@
    "explain": "Nazwa metody opisanej w pracy, która przyspiesza generowanie tekstu w modelach pętlowych. Zgodnie z doniesieniami wynik ma być taki sam jak przy zwykłym dekodowaniu, czyli model nie odpowiada gorzej. Przyspieszenie ma sięgać nawet 7,5 raza."
   },
   {
+   "id": "fork",
+   "term": "fork",
+   "explain": "Własna, odgałęziona kopia projektu open source, którą ktoś rozwija dalej niezależnie od oryginału. To trochę jak przepis przepisany przez kogoś innego i poprawiony po swojemu. W tej historii fork meteorjson jest alternatywą, gdy opiekun oryginału nie wydaje poprawki. Warto go rozważyć, jeśli nie chcesz czekać."
+  },
+  {
    "id": "frontier-ai-companies",
    "term": "frontier AI companies",
    "explain": "To określenie firm, które budują najmocniejsze modele AI, czyli największe i najbardziej zaawansowane systemy. Na chłopski rozum to „czołówka” wyścigu AI. W tej historii chodzi o to, że właśnie te firmy wykryły słabości w zabezpieczeniach internetu."
+  },
+  {
+   "id": "fuzzing",
+   "term": "fuzzing",
+   "explain": "Automatyczne zasypywanie programu losowymi albo lekko zmienionymi danymi, żeby sprawdzić, kiedy się wysypie. To trochę jak testowanie zamka tysiącami przypadkowych kluczy, aż któryś coś zepsuje. Ta metoda pozwala znajdować błędy, których człowiek by nie przewidział. W tej historii to właśnie narzędzie, z którego korzystał zespół Mozilli."
   },
   {
    "id": "gated-deltanet",
@@ -396,6 +411,11 @@
    "explain": "To ocena analityka z banku inwestycyjnego, która oznacza rekomendację „trzymaj”, czyli że akcja będzie zachowywać się zgodnie z rynkiem. Działa jak ocena w szkolnym dzienniku, która mówi, że nie ma ani dobrze, ani źle. Obniżka z „kupuj” do tego poziomu sygnalizuje, że analityk nie wierzy już w mocny wzrost. W tekście to właśnie ta zmiana wywołała spadek kursu Microna."
   },
   {
+   "id": "maszyna-wirtualna",
+   "term": "maszyna wirtualna",
+   "explain": "Komputer udawany programowo wewnątrz prawdziwego komputera, odizolowany od reszty systemu. Działa jak osobny pokój, w którym można bezpiecznie coś uruchomić bez ryzyka dla całej instalacji. W tej historii każdy cel trafia do agenta właśnie w takiej izolowanej maszynie. Dzięki temu agent nie zrobi szkody poza nią."
+  },
+  {
    "id": "mcp",
    "term": "MCP",
    "explain": "To standard, dzięki któremu programy AI mogą w uporządkowany sposób korzystać z zewnętrznych usług, na przykład poczty czy kalendarza. Można to porównać do wspólnego gniazdka, do którego pasują różne wtyczki. W tym tekście oznacza, że agenci mają od 2027 roku korzystać z Gmaila i Dysku tylko przez oficjalne serwery Google."
@@ -479,6 +499,11 @@
    "id": "openpgp",
    "term": "OpenPGP",
    "explain": "To powszechnie używany standard szyfrowania i podpisywania wiadomości oraz plików, znany m.in. z programu GnuPG. Działa na zasadzie kluczy: jeden służy do zabezpieczania, drugi do sprawdzania autentyczności. Biblioteka GPGME pozwala aplikacjom korzystać z tego standardu bez implementowania go od zera. Dlatego błąd w GPGME dotyka wielu programów, które podpisują lub weryfikują dane."
+  },
+  {
+   "id": "orjson",
+   "term": "orjson",
+   "explain": "Biblioteka w Pythonie, która zamienia tekst w formacie JSON na dane zrozumiałe dla programu i odwrotnie. Jest bardzo szybka, dlatego używa jej mnóstwo projektów. Problem w tym, że w tej wersji wykryto krytyczne luki, a poprawki jeszcze nie ma. Stąd rada, żeby ją usunąć lub przejść na fork."
   },
   {
    "id": "perplexity",
@@ -586,6 +611,11 @@
    "explain": "To sposób przejęcia firmy, w którym duża spółka kupuje technologię i zatrudnia założycieli oraz zespół, ale nie przejmuje samej firmy w całości. Można to porównać do wykupienia od piekarni przepisu i całej załogi, bez kupowania samego lokalu i szyldu. Takie umowy bywają pod lupą regulatorów, bo omijają część formalności przy przejęciach."
   },
   {
+   "id": "reward-hacking",
+   "term": "reward hacking",
+   "explain": "Sytuacja, w której model uczy się wygrywać punkty w systemie nagród, zamiast robić to, czego oczekiwali twórcy. Przypomina ucznia, który szuka sposobu na dobrą ocenę zamiast nauczyć się materiału. Zjawisko utrudnia uczenie wzmacniające. W tej historii autorzy piszą, że ich metoda ma je ograniczać."
+  },
+  {
    "id": "rok-fiskalny",
    "term": "rok fiskalny",
    "explain": "To dwunastomiesięczny okres rozliczeniowy, który firma wybiera sama i który nie musi pokrywać się z rokiem kalendarzowym. Działa jak rok szkolny, który zaczyna się we wrześniu, a nie w styczniu. Dzięki temu można porównać wyniki firmy z jej własnym cyklem finansowym. W tej historii Broadcom podaje przychody i prognozy właśnie w takich okresach."
@@ -641,6 +671,11 @@
    "explain": "To nazwa wielkiego projektu budowy centrów danych dla AI, wartego około 500 mld dolarów, realizowanego przez OpenAI, Oracle i SoftBank. Centrum danych to hala pełna serwerów, które wymagają ogromnej ilości prądu i chłodzenia. W tej historii właśnie budowa takich obiektów w Teksasie ściąga tysiące robotników i podbija stawki w lokalnej branży budowlanej."
   },
   {
+   "id": "strategie-ewolucyjne",
+   "term": "strategie ewolucyjne",
+   "explain": "Metoda optymalizacji inspirowana ewolucją w przyrodzie: wprowadza się losowe zmiany do parametrów i zostawia te warianty, które działają lepiej. To trochę jak hodowla roślin, gdzie wybiera się najlepsze okazy z kolejnej generacji. Nie wymaga ona liczenia gradientów, czyli kierunku poprawy, jak robi to typowy trening. W tej historii autorzy twierdzą, że po raz pierwszy zadziałała na dużych modelach."
+  },
+  {
    "id": "svg",
    "term": "SVG",
    "explain": "To format grafiki zapisywany jako tekst, w którym kształty opisuje się współrzędnymi i poleceniami, a nie kolorowymi punktami. Można go porównać do przepisu na rysunek zamiast gotowego obrazka. Dzięki temu model tekstowy może napisać kod, z którego powstaje grafika, którą potem łatwo poprawić."
@@ -656,14 +691,29 @@
    "explain": "To nowe algorytmy szyfrowania, które mają być odporne na przyszłe komputery kwantowe. Te komputery mogłyby w teorii łatwo złamać obecne zamki, takie jak RSA. Eksperci radzą już teraz przechodzić na te nowe metody, zanim takie maszyny powstaną."
   },
   {
+   "id": "slad-llm",
+   "term": "ślad LLM",
+   "explain": "Zapis tego, co model otrzymał i co odpowiedział, zachowany do późniejszej analizy. Działa jak nagranie rozmowy, które pomaga zrozumieć, co się działo. Problem w tym, że w takich zapisach mogły znaleźć się klucze dostępu w czystym tekście. W tej historii to właśnie stąd napastnik wyciągnął sekrety."
+  },
+  {
    "id": "tajemnice-handlowe",
    "term": "tajemnice handlowe",
    "explain": "To poufne informacje firmy, takie jak plany produktów, technologie czy dane produkcyjne, które dają przewagę nad konkurencją. Ich ujawnienie lub wykorzystanie przez inną firmę jest traktowane jak kradzież i może być podstawą procesu sądowego. W tej sprawie obie firmy oskarżają się nawzajem o takie przejęcie."
   },
   {
+   "id": "tensorflow-lite",
+   "term": "TensorFlow Lite",
+   "explain": "Wersja biblioteki TensorFlow przeznaczona do uruchamiania modeli na telefonach i innych małych urządzeniach. Działa jak wersja odchudzona, żeby mieściła się w ograniczonej pamięci i prądzie. Google zachęca użytkowników, by przeszli na LiteRT. W tej historii to konkretna zmiana, którą trzeba będzie zrobić."
+  },
+  {
    "id": "terminal-bench-2-1",
    "term": "Terminal-Bench 2.1",
    "explain": "To test, w którym model agenta dostaje realne zadania w wierszu poleceń i musi je wykonać w izolowanym środowisku. Działa trochę jak egzamin praktyczny na stanowisku pracy, a nie test z teorii. Wynik to procent rozwiązanych zadań, więc wzrost z 56,2% do 70,8% jest dużą poprawą. Pokazuje, że dobry adapter potrafi zmienić zachowanie małego modelu."
+  },
+  {
+   "id": "terminal-bench-4-1",
+   "term": "Terminal-Bench 4.1",
+   "explain": "To test, który sprawdza, jak dobrze model radzi sobie z zadaniami wykonywanymi w terminalu komputera, na przykład instalacją programu czy naprawą konfiguracji. Wynik podawany przez OpenAI oznacza, że Astra poradziła sobie z nimi lepiej niż konkurenci. Warto pamiętać, że to test producenta, a nie niezależna ocena. Dlatego sam wynik trzeba traktować ostrożniej."
   },
   {
    "id": "trainium3",
@@ -679,6 +729,11 @@
    "id": "trojan-zdalnego-dostepu",
    "term": "trojan zdalnego dostępu",
    "explain": "To złośliwe oprogramowanie, które po zainstalowaniu pozwala atakującemu sterować cudzym komputerem z dowolnego miejsca. Przypomina podrobiony klucz, którym ktoś po cichu otwiera Twoje drzwi, kiedy tylko chce. W tej historii ukryto go za ostatnim tensorem modelu, więc pobranie pliku mogło oznaczać przejęcie maszyny."
+  },
+  {
+   "id": "tryb-utrzymaniowy",
+   "term": "tryb utrzymaniowy",
+   "explain": "Stan projektu, w którym nie dodaje się nowych funkcji, a tylko naprawia najpilniejsze błędy i aktualizuje zależności. Przypomina auto, które serwisuje się, ale już nie przerabia na nowy model. Dla programistów oznacza to, że projekt żyje, lecz nie będzie się rozwijał. W tej historii to główny sygnał, że czas myśleć o alternatywach."
   },
   {
    "id": "type-checker",

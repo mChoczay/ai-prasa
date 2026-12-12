@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "kind": "daily",
+   "lead_title": "GPT-6.3 Astra od OpenAI. Na Terminal-Bench 4.1 wyprzedza Gemini 4 Neon i Claude Fable 5.2",
+   "minutes": 10,
+   "categories": [
+    "modele",
+    "narzedzia",
+    "inne",
+    "inwestycje"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "kind": "daily",
    "lead_title": "ZAYA1.5-8B-Diffusion: mały model dla agentów dekoduje do 2,1 razy szybciej. Apache 2.0, wsparcie vLLM od pierwszego dnia",

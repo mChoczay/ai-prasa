@@ -410,7 +410,7 @@
    ],
    "why_it_matters": "Wariant Flash pozwala Google konkurować ceną i szybkością działania w masowych zastosowaniach.",
    "updated_at": "2026-11-21",
-   "last_spotlight_at": null,
+   "last_spotlight_at": "2026-12-11",
    "image": null
   },
   {
@@ -611,6 +611,25 @@
    "why_it_matters": "Stanowi wariant ogólnego przeznaczenia w ofercie OpenAI, obok wariantu do trudniejszej pracy zawodowej.",
    "updated_at": "2026-11-22",
    "last_spotlight_at": "2026-11-25",
+   "image": null
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "type": "model",
+   "name": "GPT-6.3 Astra",
+   "aliases": "GPT-6.3 Astra Max",
+   "ticker": "",
+   "summary": "GPT-6.3 Astra to model językowy OpenAI z rodziny GPT-6, wprowadzony przez firmę jako kolejna wersja linii Astra. Linia Astra jest przeznaczona do wymagających zadań zawodowych, takich jak dokumenty, prezentacje, arkusze kalkulacyjne, kod i badania naukowe. W rankingu Artificial Analysis model zajmuje drugie miejsce, o punkt za Fable 5.2 Max.",
+   "owner": "OpenAI",
+   "key_products": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra",
+    "GPT-6 Astra",
+    "GPT-6 Sol"
+   ],
+   "why_it_matters": "Należy do ścisłej czołówki rankingu Artificial Analysis, tuż za modelem Fable 5.2 Max.",
+   "updated_at": "2026-12-12",
+   "last_spotlight_at": null,
    "image": null
   },
   {

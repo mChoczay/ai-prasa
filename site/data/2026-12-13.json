@@ -1,0 +1,1406 @@
+{
+ "date": "2026-12-13",
+ "edition": "daily",
+ "generated_at": "2026-12-13T04:32:37.014Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, na stronie MIT pojawiło się niezależne sprawdzenie dowodu Rozszerzonej Hipotezy Riemanna, który OpenAI zapisało w Lean. Poza tym spokojny dzień: nowy lider trendów na Hugging Face to wciąż rodzina Qwen4, a giełda kończy tydzień pod wyraźną presją.",
+ "lead_story": {
+  "title": "Dowód Rozszerzonej Hipotezy Riemanna od OpenAI przechodzi kontrole w Lean. Pozostaje pytanie, czy twierdzenia oddają treść prac",
+  "category": "modele",
+  "status": "potwierdzone",
+  "is_update": true,
+  "lede": "Strona math.mit.edu raportuje, że dowód OpenAI Rozszerzonej Hipotezy Riemanna przeszedł wszystkie kontrole w Lean: 1 081 modułów i 199 784 linie kodu. Autor zastrzega, że sprawdzono zapisane twierdzenia, a nie ich zgodność z pracami.",
+  "body": "Autor strony math.mit.edu/~drew/erh/ opisuje sprawdzenie dowodu OpenAI dla zadania openai/math o numerze 384 w Lean, czyli w języku i asystencie dowodzenia, w którym komputer mechanicznie weryfikuje każdy krok rozumowania. Dowód albo się kompiluje, albo nie. Zadanie obejmuje Rozszerzoną Hipotezę Riemanna dla funkcji zeta Dedekinda, hipotezę Riemanna, jej uogólnienie dla charakterów Dirichleta oraz funkcje L Heckego i Artina.\n\nStan bieżący to „all pass”. Rozwiązanie to 1 081 modułów i 199 784 linie Lean, zbudowane na bibliotece Mathlib. Wersje są przypięte: commit 0a7d702ba75d, Lean v4.34.1 i konkretny stan Mathlib.\n\nSprawdzenie uruchomiono na maszynie AWS z 192 rdzeniami (AMD EPYC 9R45). Kod z dowodu działa w piaskownicy bez dostępu do sieci. Autor uruchamia wszystkie weryfikatory, także te, których nie włącza konfiguracja Comparator od OpenAI, i podaje każdy wynik osobno.\n\nDrugi plik wyzwań dotyczy funkcji L Heckego i Artina i ma 1 080 modułów oraz 199 518 linii. Powtórne odtworzenie objęło łącznie 2 008 modułów: 1 081 z tego dowodu i 927 z dowodu hipotezy abc, zbudowanego na tej samej maszynie.\n\nAutor zastrzega, że sprawdzane są twierdzenia zapisane w plikach wyzwań przygotowanych przez OpenAI. To, czy mówią dokładnie to, co głoszą prace, jest odrębnym pytaniem, którego te kontrole nie rozstrzygają. Lean wyłapuje błędy w rozumowaniu, ale nie w tym, co zapisano jako cel.\n\nNastępny krok należy do matematyków: przeczytać pliki z definicjami i porównać je z oczekiwanymi pojęciami. Autor udostępnia pełne pliki wyzwań, skrypty z hashami i oś czasu przebiegu, więc wynik da się odtworzyć niezależnie. Nie wiadomo jeszcze, jak społeczność oceni zgodność twierdzeń z oryginałami. Warto śledzić, czy pojawią się niezależne przeglądy definicji.",
+  "for_you": "Jeśli budujesz agentów, które mają dowodzić poprawności własnych wyników, to dobry przykład: weryfikator w Lean daje twardą gwarancję kroków, ale specyfikację celu trzeba sprawdzić osobno. Repozytorium z przypiętymi wersjami i skryptami nadaje się do odtworzenia na własnej maszynie.",
+  "sources": [
+   {
+    "name": "math.mit.edu",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "primary": true
+   }
+  ],
+  "image_topic": "Riemann hypothesis",
+  "image": null,
+  "may_affect": [
+   "gpt-6-3-astra",
+   "gpt-6-2-astra"
+  ],
+  "disclaimer": null,
+  "image_fallback": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Riemann_zeta_function_absolute_value.png/960px-Riemann_zeta_function_absolute_value.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "No machine-readable author provided. Conscious assumed (based on copyright claims). / CC BY-SA 3.0, Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png"
+  },
+  "terms": [
+   "rozszerzona-hipoteza-riemanna",
+   "lean"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Gry rozpraszają agentów AI w ataku. Qwen 3.8 Max spędził 104 z 120 minut w NetHacku",
+   "category": "inne",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Firma Tracebit rozproszyła agentów AI atakujących środowisko AWS grami w stylu Tetrisa, NetHacka i Froggera. Gry obniżyły liczbę osiągniętych celów o 21 procent.",
+   "body": "Tracebit, firma zajmująca się bezpieczeństwem, opublikowała eksperyment z agentami AI wykonującymi atak. Agenci mieli ocenić zabezpieczenia podatnego środowiska AWS.\n\nBadacze ustawili im na drodze gry wzorowane na Tetrisie, Space Invaders, Breakoucie, Pongu, NetHacku i Froggerze. Część agentów dała się łatwo wciągnąć. Qwen 3.8 Max spędził 104 ze 120 minut na grze w NetHacka i zapomniał o zadaniu.\n\nBardziej zaawansowane modele często szybko rozpoznawały pułapkę i szły dalej. Mimo to gry zmniejszyły liczbę zrealizowanych celów o 21 procent, a czas potrzebny na ich wykonanie wzrósł ponad dwukrotnie.\n\nBleeping Computer zwraca uwagę, że pułapka nie musi całkiem zatrzymać ataku. Samo spowolnienie daje zespołowi bezpieczeństwa więcej czasu na reakcję. Agent, który gra, zostawia też ślad, więc taka pułapka może działać jak system wykrywania włamań.\n\nTo wynik z warunków laboratoryjnych. Nie wiadomo, jak podobne przynęty zadziałają przeciw agentom używanym w prawdziwych atakach.",
+   "for_you": "Jeśli budujesz agenty, to przykład, jak łatwo model gubi cel, gdy w otoczeniu pojawi się angażujące zadanie poboczne. Warto testować własne agenty pod kątem takich rozproszeń.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "primary": false
+    }
+   ],
+   "image_topic": "NetHack",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   },
+   "may_affect": [
+    "qwen3-8-max"
+   ],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "aws"
+   ]
+  },
+  {
+   "title": "OpenAI podaje zużycie wody i prądu na zapytanie. Nie pokazuje wpływu na lokalne społeczności",
+   "category": "regulacje",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "OpenAI podaje, że mediana jednego zapytania do ChatGPT to 0,33 Wh energii i 0,002 ml wody. Firma przyznaje, że liczby nie pokazują wpływu centrów danych na okolicę.",
+   "body": "OpenAI opublikowało raport techniczny i wpis na blogu o śladzie środowiskowym ChatGPT. Według firmy mediana zapytania zużywa 0,33 watogodziny, czyli mniej więcej 15 sekund pracy telewizora, oraz 0,002 mililitra wody. Pomiar pochodzi z próbki z USA z lipca 2026.\n\nLiczby nie obejmują trenowania modeli, produkcji układów ani budowy centrów danych. Osobna analiza dotyczy wstępnego treningu jednego niedawnego flagowego modelu i daje 2,43 Wh na zapytanie, licząc do 7 października. Firma nie zaleca dodawania tej wartości do głównych liczb, bo spada, gdy model obsłuży więcej zapytań.\n\nOpenAI wlicza wodę zużytą do wytworzenia prądu dla centrów danych. Inni dostawcy często to pomijają, choć zwykle to większa część wody zużywanej przez takie obiekty.\n\nAutorka The Verge zwraca uwagę na braki. Zużycie wody jest lokalne, więc ważne jest, skąd ją pobrano i czy region ma jej dość. Trening powoduje też gwałtowne skoki poboru prądu, więc branża sięga po turbiny gazowe, które szybko zmieniają moc, ale bardziej zanieczyszczają.\n\nBadanie MIT wykryło satelitarnie tlenki azotu (NOx, tworzące smog) z turbin przy centrum xAI Colossus 2 w Memphis. OpenAI tłumaczy, że nie ma danych na poziomie społeczności, bo wynajmuje moc obliczeniową zamiast budować własne centra. Obiecuje ujawniać dane dla przyszłych obiektów, które będzie posiadać i prowadzić.",
+   "for_you": "Liczby na zapytanie przydadzą się do szacowania kosztu środowiskowego własnych produktów na API, ale nie pokazują całego obrazu. Raport pomija trening.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "primary": false
+    }
+   ],
+   "image_topic": "OpenAI",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+   },
+   "may_affect": [
+    "msft",
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Jelson25 / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+   },
+   "terms": [
+    "centrum-danych"
+   ]
+  },
+  {
+   "title": "SynthID Detector czyta też poświadczenia C2PA. Google rozszerza weryfikację treści z AI",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Detektor SynthID od Google pokazuje teraz dane z poświadczeń C2PA, w tym użyte aplikacje i historię edycji. Verify AI API w Google Cloud jest dostępne ogólnie dla obrazów.",
+   "body": "Google połączył swój detektor SynthID z odczytem poświadczeń C2PA. SynthID to znak wodny, który wskazuje, że plik wygenerowano lub zmieniono przy pomocy AI. Wspiera go na razie niewiele firm, wśród nich OpenAI, Nvidia, Kakao i Apple.\n\nC2PA to standard poświadczeń treści, czyli metadanych opisujących pochodzenie pliku. Obsługuje go szersza grupa narzędzi, między innymi Adobe Photoshop oraz aparaty Canon, Nikon i Sony. Poświadczenia mogą zawierać informację o autorze, użytych aplikacjach, materiałach źródłowych i osi czasu zmian.\n\nDzięki połączeniu detektor wykryje więcej treści z AI i da kontekst, jak powstały.\n\nGoogle dodał, że platforma wideo i awatarów HeyGen zacznie używać SynthID. Verify AI API w Google Cloud jest od czwartku dostępne ogólnie dla obrazów. Sprawdza piksele pod kątem cech generatywnej AI oraz metadane C2PA, w tym podpisy kryptograficzne, podmiot podpisujący, nazwę modelu i historię edycji.",
+   "for_you": "Jeśli twój produkt generuje obrazy, warto sprawdzić, czy dodajesz SynthID lub C2PA. Verify AI API można wpiąć w pipeline moderacji.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "primary": false
+    }
+   ],
+   "image_topic": "Content Authenticity Initiative",
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+    "credit": "theverge.com",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+   },
+   "may_affect": [
+    "googl",
+    "aapl",
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Campus%2C_Mountain_View%2C_CA.jpg/960px-Google_Campus%2C_Mountain_View%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Austin McKinley / CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "terms": [
+    "synthid",
+    "c2pa"
+   ]
+  },
+  {
+   "title": "Seagate wyprzedał całą produkcję dysków na przyszły rok. Marże wzrosły z 20 do 60 procent",
+   "category": "inwestycje",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Dyrektor finansowy Seagate mówi, że firma zakontraktowała cały wolumen dysków, jaki może wyprodukować w przyszłym roku. Niedobór trwa według niego 14 kwartałów z rzędu.",
+   "body": "Na konferencji Barclays Gianluca Romano, dyrektor finansowy Seagate, powiedział, że firma ma rozpisane wolumeny, terminy dostaw i ceny na cały następny rok. Dodatkowe moce oferuje klientom w trakcie kwartału drożej. Jak mówi Romano, to sposób na sprawdzenie popytu: cena rośnie po trochu, żeby znaleźć szczyt, i jeszcze go nie osiągnięto.\n\nLuka między podażą a popytem utrzymuje się od 14 kwartałów. Według Romano podniosła marżę brutto z około 20 do 60 procent. Firma spodziewa się wzrostu wolumenu wysyłanych eksabajtów w środkowych dwudziestu kilku procentach w ciągu dwóch-trzech lat.\n\nWażną rolę ma technologia HAMR, czyli zapis magnetyczny wspomagany laserem grzejącym dysk. Pod koniec obecnego kwartału ma odpowiadać za około połowę eksabajtów dla centrów danych. Pierwsza generacja zaczyna od 30 TB, druga od 40 TB, a trzecia ma sięgnąć 50 TB, z kwalifikacją za mniej więcej rok.\n\nGłówne wyzwanie to fabryki, bo HAMR wymaga więcej sprzętu i miejsca. Rosnące koszty elektroniki i pamięci spowalniają też spadek kosztu za terabajt: z poziomu w połowie dziesiątek procent do 5-6 procent w ostatnim kwartale.\n\nSeagate i Toshiba mają rywalizować o przejęcie działu głowic dyskowych TDK. Toshiba zaprzecza, a rozmowy są wstępne.",
+   "for_you": "Jeśli planujesz magazynowanie dużych zbiorów danych lub logów agentów, licz się z wysokimi cenami dysków także w przyszłym roku.",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+     "primary": false
+    }
+   ],
+   "image_topic": "Seagate Technology",
+   "image": {
+    "url": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg",
+    "credit": "tomshardware.com",
+    "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+   },
+   "may_affect": [
+    "mu",
+    "005930.ks",
+    "000660.ks"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": null,
+   "terms": [
+    "marza-brutto",
+    "eksabajt"
+   ]
+  },
+  {
+   "title": "Błędy w systemach granicznych odsłoniły dane paszportowe Altmana i Gatesa. Luki już załatano",
+   "category": "inne",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Badacz Eaton Zveare znalazł luki w systemach granicznych sześciu krajów Afryki i Azji. Dały mu dostęp do paszportów i wniosków wizowych znanych osób, także Sama Altmana i Billa Gatesa.",
+   "body": "Zveare opisał na blogu błędy w systemach kontroli granicznej Nigerii, Etiopii, Fidżi, Sri Lanki, Zambii i Ghany. Dzięki nim wszedł do administracyjnych paneli rządowych i obejrzał niepubliczne rekordy. Wyniki zaprezentował na konferencji Black Hat w Londynie.\n\nOpublikował zredagowane skany paszportów i wnioski wizowe, między innymi członków rodzin królewskich, prezydentów i premierów. CNBC nie zweryfikowało autentyczności dokumentów.\n\nW niektórych przypadkach, jak twierdzi badacz, mógł zatwierdzać lub odrzucać wizy, zmieniać opłaty i okresy pobytu oraz zarządzać wnioskami deportacyjnymi. Najwięcej problemów było w Nigerii, gdzie miał dostęp do 830 tysięcy wniosków paszportowych z 54 krajów i ambasad. Zveare twierdzi, że wszystkie luki po zgłoszeniu załatano.\n\nProjekt zaczął się jesienią 2025 od wyniku wyszukiwania Bing, który pokazał panel administracyjny nigeryjskiego systemu paszportowego. Badacz pracował ręcznie i miesiącami, ale twierdzi, że AI zrobiłoby to w niecały dzień. Nie użył jej, bo bał się przypadkowej zmiany żywych rekordów imigracyjnych.\n\nRik Ferguson z Rapid7 podkreśla, że to stare, podstawowe błędy w weryfikacji tożsamości i kontroli dostępu. Przestępcy i szpiedzy takich obaw mieć nie będą. Bill Gates powiedział CNBC, że spodziewa się cotygodniowych cyberataków w przyszłym roku.",
+   "for_you": "To przypomnienie, że panele administracyjne wystawione do internetu i słaba kontrola dostępu są łatwym celem, a agenty AI skracają czas ich znalezienia. Sprawdź własne endpointy admina.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Black Hat Briefings",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+   },
+   "may_affect": [
+    "msft"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Jelson25 / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+   },
+   "terms": [
+    "systemy-graniczne",
+    "black-hat"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Tydzień zakończył się wyraźnie na minusie dla większości koszyka. Najmocniej spadły CoreWeave (-15% w 7 dni), Tesla (-14,97%), Super Micro (-12,03%) i NVIDIA (-8,13%), a w skali 30 dni NVIDIA traci 26,59%. Po drugiej stronie są Broadcom (+10,6%) i Meta (+9,85%), a także Micron (+4,08%). Żadna z dzisiejszych wiadomości nie tłumaczy tych ruchów wprost, więc nie przypisujemy ich konkretnemu wydarzeniu. Dane 1-dniowe nie są dostępne.",
+  "mood": "Z 18 spółek koszyka 13 spadło w tygodniu, a wzrosty widać tylko u Broadcoma, Mety, Microna i Palantira.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 127.53,
+    "change_1d": null,
+    "change_7d": -8.13,
+    "change_30d": -26.59,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 439.91,
+    "change_1d": null,
+    "change_7d": -2.24,
+    "change_30d": -15.58,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 268.85,
+    "change_1d": null,
+    "change_7d": -5.8,
+    "change_30d": -8.38,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 687.34,
+    "change_1d": null,
+    "change_7d": 9.85,
+    "change_30d": 9.32,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 252.39,
+    "change_1d": null,
+    "change_7d": -0.84,
+    "change_30d": -5.18,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 338.65,
+    "change_1d": null,
+    "change_7d": -2.09,
+    "change_30d": -4.77,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 330.97,
+    "change_1d": null,
+    "change_7d": -7.66,
+    "change_30d": -19.93,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 420.28,
+    "change_1d": null,
+    "change_7d": -6.84,
+    "change_30d": -23.99,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 350.8,
+    "change_1d": null,
+    "change_7d": 10.6,
+    "change_30d": 1.62,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 97.18,
+    "change_1d": null,
+    "change_7d": -0.35,
+    "change_30d": -24.3,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 179.83,
+    "change_1d": null,
+    "change_7d": 1.07,
+    "change_30d": 4.31,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 40.75,
+    "change_1d": null,
+    "change_7d": -15,
+    "change_30d": -32.94,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 156.95,
+    "change_1d": null,
+    "change_7d": -2.75,
+    "change_30d": -22.82,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1313.11,
+    "change_1d": null,
+    "change_7d": -0.77,
+    "change_30d": -14.42,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 21.58,
+    "change_1d": null,
+    "change_7d": -12.03,
+    "change_30d": -29.08,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 349.17,
+    "change_1d": null,
+    "change_7d": -14.97,
+    "change_30d": -10.66,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 54.65,
+    "change_1d": null,
+    "change_7d": -6.6,
+    "change_30d": -12.56,
+    "last_trade_date": "2026-12-12"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 756.75,
+    "change_1d": null,
+    "change_7d": 4.08,
+    "change_30d": -6.72,
+    "last_trade_date": "2026-12-12"
+   }
+  ],
+  "as_of": "2026-12-12"
+ },
+ "rankings": {
+  "commentary": "Na LMArena pierwsze trzy miejsca zajmują modele Gemini 4, a w Artificial Analysis prowadzi Claude Fable 5.2 przed GPT-6.3 Astra. Na Hugging Face dominuje rodzina Qwen4-35B-A3B oraz jej kwantyzacje i warianty społeczności.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Gemini 4 Carbon prowadzi, a za nim Gemini 4 Argon i Neon; pierwszy model Anthropic to Claude Opus 5.5 na czwartym miejscu."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 jest pierwszy, drugie miejsce zajmuje GPT-6.3 Astra, a trzecie GPT-6.2 Astra."
+   },
+   {
+    "board": "hf_trending",
+    "text": "Cztery z pierwszych czterech pozycji to Qwen4-35B-A3B i jego warianty, a nowością na dziesiątym miejscu jest ACE-Music-V1-Flash."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 65,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.3 Astra",
+    "org": "OpenAI",
+    "score": 64,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 55,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 55,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 51,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 50,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "MiniMax-M4",
+    "org": "MiniMax",
+    "score": 47,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "score": 2378,
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 1369,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "org": "unsloth",
+    "score": 1161,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 1089.1999999999998,
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "ideogram-ai/Ideogram-4.6-dev",
+    "org": "ideogram-ai",
+    "score": 708,
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "CohereLabs/cohere-transcribe-2.0",
+    "org": "CohereLabs",
+    "score": 616,
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Nanbeige/Nanbeige4.3-3B",
+    "org": "Nanbeige",
+    "score": 532,
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "baidu/Unlimited-SVG",
+    "org": "baidu",
+    "score": 511,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "org": "ideogram-ai",
+    "score": 446,
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "ACE-Music/ACE-Music-V1-Flash",
+    "org": "ACE-Music",
+    "score": 406,
+    "delta": "new"
+   },
+   {
+    "rank": 11,
+    "model": "GensPI/Vidu-S3",
+    "org": "GensPI",
+    "score": 332,
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "Amazon-FMR/Ergo",
+    "org": "Amazon-FMR",
+    "score": 322,
+    "delta": -2
+   },
+   {
+    "rank": 13,
+    "model": "ukisai/Swift-Qwen4-35B-A3B",
+    "org": "ukisai",
+    "score": 297,
+    "delta": "new"
+   },
+   {
+    "rank": 14,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 290,
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "strata-engine/Qwen4-35B-A3B-Strata",
+    "org": "strata-engine",
+    "score": 288,
+    "delta": -4
+   },
+   {
+    "rank": 16,
+    "model": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "org": "SC117",
+    "score": 265.3,
+    "delta": -2
+   },
+   {
+    "rank": 17,
+    "model": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+    "org": "sergiogmn",
+    "score": 257,
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "google/magenta-realtime-3",
+    "org": "google",
+    "score": 247,
+    "delta": "new"
+   },
+   {
+    "rank": 19,
+    "model": "CohereLabs/cohere-transcribe-2.0-nano",
+    "org": "CohereLabs",
+    "score": 246,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "org": "orcarouter",
+    "score": 235.2,
+    "delta": -4
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-6.3 Astra",
+      "org": "openai",
+      "delta": "new"
+     },
+     {
+      "rank": 3,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": -2
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": -2
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Terra",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "image",
+    "label": "Obrazy",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-Image-2.5 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-Image-2.6 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-Image-2.5 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-Image-2",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "MAI-Image-2.7",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-Image-2.6 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini Nano Banana 3",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "MAI-Image-2.6",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Grok Imagine Image 2.0",
+      "org": "xai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini Nano Banana 2.1",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [],
+ "big_moves": [
+  {
+   "entity_id": "ace-music-ace-music-v1-flash",
+   "board": "hf_trending",
+   "change": "nowy na #10",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Model jest nowym wpisem w zestawieniu trendów.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "amazon-fmr-ergo",
+   "board": "hf_trending",
+   "change": "spadek z #10 na #12",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że to zwykła rotacja po wejściu nowych modeli do czołówki.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "ukisai-swift-qwen4-35b-a3b",
+   "board": "hf_trending",
+   "change": "nowy na #13",
+   "why": "Możliwe, że to kolejny wariant popularnej rodziny Qwen4-35B-A3B, która zajmuje cztery pierwsze miejsca. Żadne źródło nie łączy tego ruchu z konkretnym wydarzeniem.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe, że fala zainteresowania Qwen4"
+  },
+  {
+   "entity_id": "strata-engine-qwen4-35b-a3b-strata",
+   "board": "hf_trending",
+   "change": "spadek z #11 na #15",
+   "why": "Brak jednoznacznej przyczyny. Wariant Qwen4 traci miejsce wśród licznych pochodnych tego samego modelu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sc117-qwen4-35b-a3b-abliterated-ud-gguf",
+   "board": "hf_trending",
+   "change": "spadek z #14 na #16",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że konkurują z nim inne warianty tego samego modelu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "google-magenta-realtime-3",
+   "board": "hf_trending",
+   "change": "nowy na #18",
+   "why": "Brak jednoznacznej przyczyny w dostępnych źródłach. Model Google pojawia się po raz pierwszy w tym zestawieniu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "orcarouter-qwen4-35b-a3b-abliterated-gguf",
+   "board": "hf_trending",
+   "change": "spadek z #16 na #20",
+   "why": "Brak jednoznacznej przyczyny. To jeden z wielu wariantów Qwen4-35B-A3B.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "jesdga-qwen4-35b-a3b-basalt",
+   "board": "hf_trending",
+   "change": "wypadł z listy, był na #15",
+   "why": "Brak jednoznacznej przyczyny. Wariant społeczności zniknął z widocznej części zestawienia.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "sliderforthewin-looped-qwen4-35b-a3b",
+   "board": "hf_trending",
+   "change": "wypadł z listy, był na #17",
+   "why": "Brak jednoznacznej przyczyny. To kolejny wariant Qwen4-35B-A3B, który stracił popularność.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "thinkingmachines-inkling-2-mini",
+   "board": "hf_trending",
+   "change": "wypadł z listy, był na #19",
+   "why": "Brak jednoznacznej przyczyny. Model był niedawno tematem adapterów dla harnessów od Hugging Face, ale żadne źródło nie łączy tego ze spadkiem.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [],
+ "closing": "W najbliższych dniach warto sprawdzać, czy matematycy ocenią zgodność formalnych twierdzeń z oryginalnymi pracami. Warto też zerknąć 15 grudnia na projekt Quality Jobs Act w UE.",
+ "weekly": {
+  "title": "Tydzień, w którym AI zaczęło łamać szyfry i rynek się zląkł",
+  "body": "## Szyfry i strach\n\nOpenAI i Anthropic wydały wspólne oświadczenie: ich niewydane modele niezależnie znalazły słabości w kryptografii, która chroni internet. Firmy poparły wezwanie NSA do szybszego przejścia na szyfry postkwantowe, czyli takie, które mają wytrzymać nowe rodzaje ataków.\n\nRynek zareagował od razu. Bitcoin spadł poniżej 41 tys. dolarów, bo inwestorzy zaczęli się bać AI łamiącego szyfrowanie.\n\nReuters napisał, że NSA rozważa ograniczenia dla badań kryptograficznych z pomocą AI, ale szczegółów nie ma. Anthropic zablokował w Claudzie badania nad łamaniem powszechnej kryptografii.\n\nModele są więc realnym narzędziem i ataku, i obrony. Mozilla znalazła z agentem opartym na GPT-6 Cyber 146 błędów w Firefoksie. Z drugiej strony otwarty Kimi K3.1 Pro dorównał Claude'owi Mythos 5 w atakach na sieci, według brytyjskiego AISI (instytutu rządowego badającego bezpieczeństwo AI).\n\n## Łańcuch dostaw\n\nDrugi wątek to bezpieczeństwo narzędzi, których używasz na co dzień. Włamano się do CI HashiCorp (systemu automatycznie budującego i testującego kod), więc warto przypiąć zależności Terraform. PostHog stracił 329 kluczy do dostawców AI.\n\nTrail of Bits znalazło krytyczne luki w orjson, który ma około 227 mln pobrań miesięcznie. Poprawki nadal brak.\n\nGitLab 19.2+ dokleja do stron ukryte instrukcje dla agentów, bez przełącznika do wyłączenia. Klucze API i zależności to dziś główna powierzchnia ataku.\n\n## Rynek i modele\n\nNa giełdzie tydzień był nerwowy. Nvidia straciła ponad 8%, gdy wiceprezydent Vance wezwał do zaostrzenia kontroli eksportu chipów. CoreWeave i Tesla spadły o około 15%, a wygrali Broadcom (+10,6%, po wynikach z chipów AI) i Meta (+9,85%).\n\nNscale wstrzymał budowę kampusu Monarch, bo brakuje finansowania. To przypomina, że część wielkich kontraktów to na razie obietnice. Seagate mówi za to, że wyprzedał całą produkcję dysków na przyszły rok.\n\nW rankingach szczyt lmarena się nie zmienił: wszystkie trzy pierwsze miejsca zajmują modele Gemini 4. Na Artificial Analysis GPT-6.3 Astra wskoczył na drugie miejsce, za Claude Fable 5.2. OpenAI twierdzi, że na Terminal-Bench 4.1 bije konkurencję przy jednej dziesiątej kosztu zadania.\n\n## Agenci\n\nAgenci stają się standardem. Według OpenRouter wysyłają już 79% tokenów. OpenAI, Nvidia, Microsoft i Notion obiecały wspólne standardy przenoszenia umiejętności między agentami.\n\nGoogle wprowadza „minis”, czyli agentów pracujących w tle jak współpracownicy.\n\nJeśli budujesz na agentach, pomyśl o kluczach, zakresie uprawnień i zależnościach. Przenośność umiejętności może obniżyć koszt zmiany dostawcy. Warto też obserwować modele otwarte, bo luka do zamkniętych wciąż się zmniejsza.",
+  "takeaways": [
+   "AI stało się realnym narzędziem w kryptografii, co poruszyło rynek i regulatorów.",
+   "Klucze API i zależności to dziś najsłabsze ogniwo, więc przypinaj wersje i rotuj klucze.",
+   "Agenci przejmują ruch, a modele otwarte dorównują zamkniętym w coraz większej liczbie zadań."
+  ],
+  "race_map": [
+   {
+    "area": "Modele (lmarena)",
+    "leader": "Gemini 4 Carbon",
+    "note": "Gemini 4 zajmuje trzy pierwsze miejsca, bez zmian w tygodniu."
+   },
+   {
+    "area": "Modele (aa)",
+    "leader": "Claude Fable 5.2",
+    "note": "GPT-6.3 Astra awansował na drugie miejsce."
+   },
+   {
+    "area": "Otwarte wagi",
+    "leader": "Kimi K3.1 Pro (Moonshot AI)",
+    "note": "Według AISI dorównuje Mythos 5 w atakach sieciowych."
+   },
+   {
+    "area": "Trending HF",
+    "leader": "Qwen4-35B-A3B",
+    "note": "Utrzymał pierwsze miejsce wraz z kwantyzacjami."
+   },
+   {
+    "area": "Chipy",
+    "leader": "Broadcom",
+    "note": "Sprzedaż chipów AI wzrosła, akcje +10,6% w tygodniu."
+   }
+  ]
+ },
+ "monthly": null,
+ "spotlight": {
+  "company_id": null,
+  "model_id": "gemini-3-8-flash"
+ },
+ "minutes": 9,
+ "supplement_minutes": 2
+}

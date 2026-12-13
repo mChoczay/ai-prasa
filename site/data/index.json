@@ -1,6 +1,19 @@
 {
  "editions": [
   {
+   "date": "2026-12-13",
+   "kind": "daily",
+   "lead_title": "Dowód Rozszerzonej Hipotezy Riemanna od OpenAI przechodzi kontrole w Lean. Pozostaje pytanie, czy twierdzenia oddają treść prac",
+   "minutes": 9,
+   "categories": [
+    "modele",
+    "inne",
+    "regulacje",
+    "narzedzia",
+    "inwestycje"
+   ]
+  },
+  {
    "date": "2026-12-12",
    "kind": "daily",
    "lead_title": "GPT-6.3 Astra od OpenAI. Na Terminal-Bench 4.1 wyprzedza Gemini 4 Neon i Claude Fable 5.2",

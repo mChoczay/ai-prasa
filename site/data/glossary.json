@@ -81,6 +81,11 @@
    "explain": "To systemy uzbrojenia, które same wybierają i atakują cele, bez bezpośredniej decyzji człowieka w każdym momencie. Można to porównać do samochodu, który sam decyduje, kiedy i gdzie hamować, ale z dużo poważniejszymi skutkami. Dlatego państwa i organizacje, takie jak Czerwony Krzyż, chcą ustalić wiążące zasady jej użycia. Na razie w Genewie udało się tylko uzgodnić, że trzeba o tym rozmawiać."
   },
   {
+   "id": "aws",
+   "term": "AWS",
+   "explain": "Amazon Web Services, czyli chmura obliczeniowa Amazona, na której firmy stawiają swoje serwery i usługi. W tej historii to środowisko było celowo podatne, a agenci AI mieli je przeanalizować. Wyciek lub przejęcie zasobów w chmurze to typowy skutek błędów konfiguracji."
+  },
+  {
    "id": "backdoor",
    "term": "backdoor",
    "explain": "Ukryte zachowanie wpisane w model, które uruchamia się dopiero po specjalnym sygnale, zwanym wyzwalaczem. Model działa normalnie na zwykłych danych, więc trudno to zauważyć. Dla bezpieczeństwa to poważne zagrożenie, bo atakujący może sterować modelem bez wiedzy użytkowników."
@@ -101,14 +106,29 @@
    "explain": "To obraz zbudowany z siatki pikseli, czyli kropek w określonych kolorach, jak zdjęcie w formacie JPG czy PNG. Przypomina mozaikę, w której każdy kafelek ma ustalony kolor i nie da się łatwo zmienić kształtu linii. Ten artykuł pokazuje, że zamiast generować bitmapy, lepiej, by model pisał kod grafiki, bo wtedy wszystko da się edytować."
   },
   {
+   "id": "black-hat",
+   "term": "Black Hat",
+   "explain": "Jedna z najbardziej znanych światowych konferencji poświęconych bezpieczeństwu komputerowemu, na której badacze pokazują swoje odkrycia. Prezentacja na takiej konferencji oznacza, że błędy zostały opisane publicznie. Dlatego ważne jest, że luki zostały już załatane."
+  },
+  {
    "id": "blackwell",
    "term": "Blackwell",
    "explain": "To nazwa architektury układów graficznych Nvidia, czyli generacji chipów używanych do obliczeń AI. Różne generacje różnią się wydajnością, podobnie jak kolejne modele samochodów tego samego producenta. W tekście mowa o tym, że takie układy trafią do centrów danych Cerebras."
   },
   {
+   "id": "c2pa",
+   "term": "C2PA",
+   "explain": "Standard zapisywania informacji o pochodzeniu pliku, czyli tak zwanych poświadczeń. Działa jak metryczka dołączona do zdjęcia: mówi, kto je zrobił, czym je edytowano i jakie były źródła. Coraz więcej aparatów i programów graficznych go obsługuje."
+  },
+  {
    "id": "cache-promptu",
    "term": "cache promptu",
    "explain": "Pamięć podręczna, w której serwer zapamiętuje już przeczytaną część rozmowy, żeby nie liczyć jej od nowa przy każdym kolejnym zapytaniu. Działa jak zakładka w książce, która pozwala wrócić tam, gdzie się skończyło. Dzięki niej długie sesje agenta są tańsze, ale zmiana wcześniejszych elementów zwykle ją unieważnia."
+  },
+  {
+   "id": "centrum-danych",
+   "term": "centrum danych",
+   "explain": "Ogromna hala z tysiącami serwerów, które liczą dla usług online, w tym dla ChatGPT. Pracują non stop, dlatego zużywają dużo prądu i potrzebują chłodzenia, często wodą. W tej historii ważne jest, że same wyliczenia na jedno zapytanie nie mówią, jak takie obiekty wpływają na okoliczne miasta i ich mieszkańców."
   },
   {
    "id": "chain-of-thought",
@@ -209,6 +229,11 @@
    "id": "ebpf",
    "term": "eBPF",
    "explain": "To technologia Linuksa, która pozwala wstawić małe, bezpieczne programy w wybrane miejsca działającego systemu, bez jego restartu. Działa jak sprytny czujnik założony na konkretnych drzwiach, który przepuszcza jednych gości, a innych zatrzymuje. W tej historii to właśnie dzięki niej można tymczasowo zablokować lukę, zanim pojawi się poprawka."
+  },
+  {
+   "id": "eksabajt",
+   "term": "eksabajt",
+   "explain": "Jednostka pojemności danych, równa miliardowi gigabajtów. Używa się jej przy mierzeniu łącznej ilości danych, jaką firma wysyła w postaci dysków. Pozwala to porównać sprzedaż w skali całego rynku."
   },
   {
    "id": "exploit",
@@ -409,6 +434,11 @@
    "id": "market-perform",
    "term": "market perform",
    "explain": "To ocena analityka z banku inwestycyjnego, która oznacza rekomendację „trzymaj”, czyli że akcja będzie zachowywać się zgodnie z rynkiem. Działa jak ocena w szkolnym dzienniku, która mówi, że nie ma ani dobrze, ani źle. Obniżka z „kupuj” do tego poziomu sygnalizuje, że analityk nie wierzy już w mocny wzrost. W tekście to właśnie ta zmiana wywołała spadek kursu Microna."
+  },
+  {
+   "id": "marza-brutto",
+   "term": "marża brutto",
+   "explain": "Różnica między ceną sprzedaży produktu a kosztem jego wytworzenia, wyrażona w procentach przychodu. Jeśli marża rośnie z 20 do 60 procent, firma zarabia znacznie więcej na każdym sprzedanym dysku. Taki wzrost zwykle oznacza, że klienci płacą wysoką cenę, bo towaru brakuje."
   },
   {
    "id": "maszyna-wirtualna",
@@ -631,6 +661,11 @@
    "explain": "To kierowanie zapytania od użytkownika do konkretnego serwera, który ma odpowiedzieć. Działa jak poczta, która decyduje, do którego okienka trafi list. W tej historii chodzi o to, czy trasa prowadziła tam, gdzie firma deklarowała, bo od tego zależy, kto widzi treść promptów."
   },
   {
+   "id": "rozszerzona-hipoteza-riemanna",
+   "term": "Rozszerzona Hipoteza Riemanna",
+   "explain": "To jedno z najważniejszych otwartych pytań w matematyce, dotyczące rozkładu liczb pierwszych. Dotyczy nie tylko klasycznej funkcji zeta, ale też jej uogólnień dla innych struktur algebraicznych. Dowód tej hipotezy byłby przełomem, bo wpłynąłby na wiele dziedzin matematyki i kryptografii. W tej historii chodzi o to, że komputer sprawdził formalnie poprawność dowodu, a nie o to, że hipoteza została udowodniona przez człowieka w pełni zrozumiały."
+  },
+  {
    "id": "rsa-2048",
    "term": "RSA-2048",
    "explain": "To popularny sposób szyfrowania, który chroni m.in. połączenia w internecie i transakcje bankowe, oparty na bardzo dużych liczbach pierwszych. Można go porównać do zamka, którego klucz jest praktycznie niemożliwy do odgadnięcia metodą prób. Plotki mówiły, że został złamany, a firma temu zaprzecza, więc jest to kluczowe dla oceny całej historii."
@@ -679,6 +714,16 @@
    "id": "svg",
    "term": "SVG",
    "explain": "To format grafiki zapisywany jako tekst, w którym kształty opisuje się współrzędnymi i poleceniami, a nie kolorowymi punktami. Można go porównać do przepisu na rysunek zamiast gotowego obrazka. Dzięki temu model tekstowy może napisać kod, z którego powstaje grafika, którą potem łatwo poprawić."
+  },
+  {
+   "id": "synthid",
+   "term": "SynthID",
+   "explain": "Niewidoczny znak wodny, który Google wkleja w obrazy, nagrania i tekst wygenerowane przez AI. Człowiek go nie zauważy, ale specjalne narzędzie potrafi go odczytać. Dzięki temu można sprawdzić, czy treść powstała przy udziale AI."
+  },
+  {
+   "id": "systemy-graniczne",
+   "term": "systemy graniczne",
+   "explain": "Komputerowe systemy, w których państwo rejestruje wnioski wizowe i dane podróżnych na granicach. Zawierają wrażliwe informacje osobiste, takie jak skany paszportów. Jeśli mają luki, osoba z zewnątrz może wejść do rządowych paneli tak jak urzędnik."
   },
   {
    "id": "szablon-czatu",

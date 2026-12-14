@@ -341,6 +341,11 @@
    "explain": "To sposób zbudowania modelu, w którym łączy się dwa różne mechanizmy przetwarzania tekstu. Większość warstw działa w sposób pamiętający stan, a mniejsza część patrzy na cały tekst naraz. Dzięki temu model zużywa mniej pamięci przy długich wejściach, co ma znaczenie przy dużych dokumentach."
   },
   {
+   "id": "infohash",
+   "term": "infohash",
+   "explain": "To odcisk palca torrenta, czyli krótki kod, po którym programy rozpoznają, o który zestaw plików chodzi. Powstaje jako skrót z opisu plików w torrencie, więc każda zmiana w opisie daje zupełnie inny kod. Różne narzędzia pakują ten sam folder na swój sposób, przez co dostają różne kody i użytkownicy rozpraszają się na osobne roje. Pirateface chce, by wszystkie dawały identyczny kod, dzięki czemu wszyscy trzymają się jednego roju."
+  },
+  {
    "id": "interoperable-context",
    "term": "Interoperable Context",
    "explain": "To nazwa wspólnych standardów, które mają pozwolić przenosić „wiedzę” agenta AI między różnymi produktami. Działa to trochę jak uniwersalny format pliku, który otworzysz w każdym edytorze. Dla użytkownika oznacza to, że umiejętności i instrukcje nie przepadają przy zmianie dostawcy. Firmy zobowiązały się do tego publicznie, ale szczegóły standardu dopiero powstaną."
@@ -494,6 +499,11 @@
    "id": "neocloud",
    "term": "neocloud",
    "explain": "Młody dostawca usług chmurowych, który wynajmuje moc obliczeniową z kart graficznych GPU. Działa podobnie jak duża chmura, ale jest mniejszy i zwykle skupia się wyłącznie na sprzęcie do AI. Nowe przepisy sprawiają, że taki dostawca nie dostanie chipów Nvidii, jeśli część mocy trafi do Chin."
+  },
+  {
+   "id": "neuralese",
+   "term": "neuralese",
+   "explain": "To umowny język, w którym modele AI przekazują sobie informacje za pomocą wewnętrznych liczb, a nie zwykłych słów. Można to porównać do dwóch kolegów, którzy zamiast mówić, podają sobie kody z tabeli, której nikt inny nie zna. Dla nadzoru jest to problem, bo człowiek nie może łatwo sprawdzić, o czym agenci rozmawiają. Badacze zgadzają się, że zjawisko istnieje, ale różnią się w ocenie, jak poważne jest ryzyko."
   },
   {
    "id": "notebookbench",

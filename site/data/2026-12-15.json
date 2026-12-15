@@ -1,0 +1,1471 @@
+{
+ "date": "2026-12-15",
+ "edition": "daily",
+ "generated_at": "2026-12-15T04:33:14.225Z",
+ "quiet_day": false,
+ "greeting": "Kiedy pracowałeś, OpenAI pokazało Skydive, czyli sterowanie komputerem w czasie rzeczywistym. Na giełdzie dalej dominują spadki w sektorze chipów, a Broadcom i Micron idą pod prąd.",
+ "lead_story": {
+  "title": "OpenAI pokazuje Skydive. Model steruje Makiem na żywo, zadania w OSWorld 2.1 zajmują 2 minuty zamiast 11",
+  "category": "modele",
+  "status": "potwierdzone",
+  "is_update": false,
+  "lede": "OpenAI udostępniło Skydive w aplikacji ChatGPT na macOS: model widzi ekran na żywo i na polecenie głosowe lub tekstowe klika, pisze i nawiguje po aplikacjach. Firma twierdzi, że działa ponad 10 razy szybciej niż dotychczasowe sterowanie komputerem w ChatGPT.",
+  "body": "OpenAI wprowadziło Skydive, interfejs, w którym mówisz lub piszesz, co ma zostać zrobione, a model wykonuje to na twoim pulpicie. Widzisz jego działania, możesz dawać uwagi i zmieniać kierunek w trakcie. Model potrafi też rysować na nakładce nad ekranem: zakreślić miejsce, w które masz kliknąć, albo dodać adnotację.\n\nSzybkość wynika z przebudowy mechanizmu. Wcześniej sterowanie działało w pętli: zrzut ekranu, wysłanie do modelu, kolejny zrzut po akcji. Teraz Skydive wysyła ciągły obraz wideo całego pulpitu, więc model widzi ekran także w trakcie akcji.\n\nGłos trafia do modelu jako strumień tokenów audio. OpenAI mówi, że przebudowało stos inferencji pod strumieniowanie audio i obrazu, i twierdzi, że obrazy, wideo i dźwięk z aplikacji nie są przechowywane.\n\nLiczby pochodzą od samego OpenAI. Czas reakcji ma być 17 razy krótszy na poziomie Default i 26 razy krótszy na poziomie Fastest, w porównaniu z tym samym modelem (GPT-6.1 Terra, tryb Fast) w obecnym trybie komputerowym ChatGPT.\n\nNa benchmarku OSWorld 2.1, który sprawdza zadania w programach desktopowych, trafność była podobna, ale zadanie zajmowało około 2 minut zamiast 11. Dla porównania firma podaje medianę czasu człowieka: 1,6 godziny na zadanie.\n\nZabezpieczenia sprawdzają w czasie rzeczywistym, co Skydive zamierza powiedzieć lub zrobić, i mogą zablokować odpowiedź albo zatrzymać akcję, zanim się wykona. Sesję zatrzymasz przyciskiem na ekranie, dwukrotnym Escape albo skrótem, którym ją włączasz.\n\nDostępność jest wąska. Skydive trafia do użytkowników Pro poza Europejskim Obszarem Gospodarczym, Wielką Brytanią i Szwajcarią oraz do wszystkich użytkowników Business Premium na świecie. Wersja na Windows i dostęp dla Pro w tych regionach mają przyjść wkrótce, bez daty.\n\nZużycie liczy się do istniejących limitów ChatGPT i Codex, także podczas nasłuchiwania. Wszyscy z dostępem dostają szybkość Default, a użytkownicy planu ChatGPT Pro 500 także Fastest, za wyższy koszt. Można też ustawić szybkość ruchu myszy, wolniejszą do śledzenia kliknięć albo maksymalnie szybką.\n\nNie wiadomo jeszcze, czy Skydive trafi do API. Bez tego nie zbudujesz na nim własnych agentów, a OpenAI nie podało planów w tej sprawie.",
+  "for_you": "Jeśli budujesz agentów sterujących komputerem, ciągłe wideo zamiast zrzutów ekranu skraca zadania kilkukrotnie, więc warto czekać na API i porównać je z pętlą zrzutów. Na razie to produkt na macOS dla wybranych planów, a limity dzielisz z Codexem.",
+  "sources": [
+   {
+    "name": "OpenAI: Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "primary": true
+   }
+  ],
+  "image_topic": "OpenAI",
+  "image": {
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "credit": "openai.com",
+   "link": "https://openai.com/index/meet-skydive"
+  },
+  "may_affect": [
+   "gpt-6-1-terra",
+   "gpt-6-3-astra",
+   "msft",
+   "aapl",
+   "googl"
+  ],
+  "disclaimer": null,
+  "image_fallback": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/960px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "Jelson25 / Public domain, Wikimedia Commons",
+   "link": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+  },
+  "terms": [
+   "osworld-2-1",
+   "zrzut-ekranu",
+   "nakladka"
+  ]
+ },
+ "stories": [
+  {
+   "title": "Gemini Agent rusza w aplikacji Gemini. Działa między aplikacjami Google, ale nie w Europie",
+   "category": "narzedzia",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Google zaczyna udostępniać Gemini Agent w USA, Kanadzie, Australii i Korei Południowej. Agent wykonuje wieloetapowe zadania w poczcie, na Dysku i w kalendarzu.",
+   "body": "Kiedy pracowałeś, Google ruszył z Gemini Agent, czyli asystentem, który nie tylko odpowiada, ale też wykonuje zadania. Wdrożenie zaczyna się w czterech krajach i może potrwać kilka dni, zanim agent pojawi się u wszystkich.\n\nTo druga próba. Wcześniejszy agent Spark okazał się ograniczony i po kilku miesiącach zamieniono go w zakładkę „Tasks”. Google zapowiada, że czat i zadania w końcu się połączą, a model sam rozpozna z kontekstu, czy ma coś zrobić.\n\nAtutem jest integracja. Agent korzysta z Personal Intelligence, czyli opcjonalnych połączeń z usługami Google. Za zgodą czyta i wysyła e-mail, sięga do plików na Dysku i zarządza kalendarzem. Na Androidzie można dodać Wiadomości Google (beta).\n\nPrzy ekranie logowania agent, po pytaniu o zgodę, wstawi dane z Menedżera haseł. Może też płacić przez Google Pay, na polecenie albo gdy cena spadnie do ustalonego poziomu.\n\nCała praca idzie w bezpiecznych maszynach wirtualnych w Agent Compute Engine. Niedawno zaktualizowane ustawienie prywatności pozwala wyłączyć użycie danych do trenowania AI.\n\nAgent prowadzi jedną ciągłą rozmowę, tekstową lub głosową. Potrafi dzwonić do firm, umawiać wizyty, tworzyć dokumenty i proaktywnie przypominać, na przykład o nieopłaconej fakturze. Działanie widać po animowanym awatarze na górze aplikacji.\n\nGemini Live zyskuje też pracę w tle: można pokazać zbiór przedmiotów i poprosić o inwentarz, a po zamknięciu aplikacji zadanie trwa dalej. Te funkcje nie są dostępne w Wielkiej Brytanii ani w Europie. Dzwonienie i Google Pay działają tylko w USA.\n\nAgent jest dla wszystkich kont, od darmowych po Ultra, ale dzieli limity z resztą Gemini. Konta darmowe i Plus mogą szybko trafić na dzienny lub tygodniowy limit. Warto sprawdzić, kiedy dotrze do Europy.",
+   "for_you": "To kolejny agent konsumencki zamknięty w ekosystemie jednego dostawcy. Przewagą jest tu dostęp do danych użytkownika, a nie sam model.",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "primary": false
+    }
+   ],
+   "image_topic": "Gemini (language model)",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+    "credit": "arstechnica.com",
+    "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+   },
+   "may_affect": [
+    "googl",
+    "meta"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Campus%2C_Mountain_View%2C_CA.jpg/960px-Google_Campus%2C_Mountain_View%2C_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Austin McKinley / CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "terms": [
+    "personal-intelligence"
+   ]
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214. Agent obsługuje komputer, a API dostaje wyszukiwanie i OCR bez zmiany ceny",
+   "category": "modele",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "DeepSeek wydał deepseek-v4.1-flash-1214, który ma lepiej obsługiwać komputer w długich zadaniach. API i ceny zostają bez zmian, a pod nazwą deepseek-flash dostajesz nową wersję.",
+   "body": "DeepSeek zaktualizował model Flash do wersji V4.1-Flash-1214. Zmiana obejmuje stronę, aplikację i API. Nazwa modelu w API to nadal deepseek-flash, a firma deklaruje, że ceny się nie zmieniają.\n\nWedług DeepSeeka model trenowano wspólnie na GPU Nvidii i na chipach Ascend 950DT.\n\nGłówny nacisk padł na używanie komputera przez agenta (CUA, computer use). Po nadaniu uprawnień model ma w tle obsługiwać komputer, czytać ekran i realizować serię czynności. Ma to działać w DeepSeek Harness, Codex, Claude Code i OpenCode oraz z backendami DSH CUA, Trycua i Codex CUA. Firma podaje też poprawę w budowaniu całych projektów od zera, w tym modelowania 3D.\n\nDla deweloperów ważniejsza może być druga część. Funkcje znane z aplikacji czatu, czyli wyszukiwanie w sieci, wczytywanie plików i czytanie linków, są teraz dostępne przez parametry w istniejącym API. Wywołania narzędzi i składanie kontekstu odbywają się po stronie serwera, a obsługują to interfejsy Messages, Responses i Chat Completions. Osobno dostępne są też Search, Fetch, OCR, ASR i TTS.\n\nWyszukiwanie opiera się na własnej wyszukiwarce DeepSeeka, która według firmy indeksuje setki miliardów stron.\n\nWyniki testów, w tym OSWorld V2.1 i THU-ResearchMath, pochodzą od DeepSeeka, bez niezależnej weryfikacji. Wynik OSWorld policzono na podzbiorze 82 zadań bez dostępu do sieci, a wyniki w kodowaniu przez framework Claude Code.\n\nWarto sprawdzić, czy twój harness obsługuje nowy backend CUA.",
+   "for_you": "Jeśli używasz deepseek-flash, masz nową wersję bez zmian w kodzie. Wbudowane wyszukiwanie i OCR po stronie serwera mogą uprościć agenta, ale wyniki testów to na razie deklaracje firmy.",
+   "sources": [
+    {
+     "name": "DeepSeek API Docs",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "primary": true
+    }
+   ],
+   "image_topic": "DeepSeek",
+   "image": {
+    "url": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+    "credit": "api-docs.deepseek.com",
+    "link": "https://api-docs.deepseek.com/zh-cn/updates/"
+   },
+   "may_affect": [
+    "nvda"
+   ],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "ocr",
+    "cua"
+   ]
+  },
+  {
+   "title": "OpenAI: zachować ludzkie rozumienie. Firma jest gotowa na wolniejszy postęp kosztem czytelności modeli",
+   "category": "inne",
+   "status": "opinia",
+   "is_update": false,
+   "lede": "OpenAI opublikowało tekst o tym, że ludzie powinni rozumieć pracę modeli, nawet jeśli oznacza to wolniejszy postęp. Firma zapowiada badania nad czytelnością i nadzorem.",
+   "body": "OpenAI przedstawia stanowisko, że korzyści z AI to nie tylko odkrycia naukowe i dobrobyt. Jeśli powierzamy modelom coraz ważniejsze decyzje, delegowanie może przejść w zależność i osłabić naszą zdolność niezależnego osądu.\n\nFirma pisze, że jest gotowa zaakceptować wolniejszy postęp i mniej wydajne systemy, jeśli pozwoli to zachować zrozumienie świata. Zastrzega, że pełne rozumienie nie musi poprzedzać zastosowania. Weryfikacja bywa wystarczająca, jak w badaniach klinicznych, gdzie wiadomo, że lek działa, choć nie zna się mechanizmu. Dla badań nad samym AI poprzeczka ma być wyższa, bo od tego zależy nadzór.\n\nOpenAI wymienia kierunki badań:\n\n- trening pod słabszym nadzorem, tak by wyniki mógł ocenić słabszy model lub człowiek,\n- czytelność wyjaśnień modeli,\n- przejrzyste skalowanie obliczeń w czasie wnioskowania i współpracy wielu agentów,\n- interpretowalność i monitorowanie wnętrza modeli,\n- narzędzia do nadzoru nad badaniami, w tym przeglądu kodu i konfiguracji treningu proponowanych przez modele.\n\nFirma przyznaje, że wewnętrznie zmaga się z modelami produkującymi rozwlekłe teksty i artefakty, które utrudniają ocenę pracy. Tekst stawia też otwarte pytania: czyje rozumienie jest potrzebne, jak kształcić nowych badaczy, gdy badania się automatyzują, i jak zrozumienie przekłada się na wpływ na decyzje.\n\nTo manifest, nie zapowiedź produktu. OpenAI mówi, że dopiero pracuje nad miarami ludzkiego rozumienia i kryteriami, kiedy jego granice uzasadniają spowolnienie rozwoju. Wcześniej pisaliśmy o propozycji Pachockiego dotyczącej punktu zatrzymania.\n\nWarto obserwować, czy pojawią się konkretne benchmarki mierzące tę lukę.",
+   "for_you": "Jeśli budujesz agentów, czytelność ich pracy i możliwość przeglądu stają się deklarowanym priorytetem laboratoriów. Na razie to jednak kierunek badań, nie narzędzie.",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/preserving-human-understanding",
+     "primary": true
+    }
+   ],
+   "image_topic": "OpenAI",
+   "image": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+    "credit": "openai.com",
+    "link": "https://openai.com/index/preserving-human-understanding"
+   },
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": null,
+   "terms": [
+    "czytelnosc-modeli"
+   ]
+  },
+  {
+   "title": "Oracle: chmura rośnie o 80%, ale zaległe zamówienia spadły do 638 mld dolarów",
+   "category": "gielda",
+   "status": "potwierdzone",
+   "is_update": false,
+   "lede": "Oracle w drugim kwartale roku obrotowego zwiększył przychody o 38%, a chmura urosła o 80% do 14,3 mld dolarów. Wartość zaległych zamówień spadła jednak o około 4% i była poniżej oczekiwań.",
+   "body": "Oracle pobił oczekiwania analityków co do wyników i prognozy, a po zamknięciu sesji kurs rósł. Przychody wzrosły o 38% rok do roku. Zysk netto spadł do 4,96 mld dolarów z 6,14 mld, choć skorygowany zysk na akcję wsparł zysk 2,7 mld dolarów ze sprzedaży udziałów w Amperze na rzecz SoftBanku.\n\nChmura wzrosła o 80% do 14,3 mld dolarów, przy czym infrastruktura chmurowa o 146%. Analitycy oczekiwali 13,39 mld. Firma prognozuje wzrost chmury o 75-81% w bieżącym kwartale.\n\nSłabszy punkt to RPO, czyli zakontraktowane przychody, których firma jeszcze nie rozliczyła. Wyniosły 638 mld dolarów wobec 664 mld kwartał wcześniej i 691,83 mld oczekiwanych przez analityków. Dyrektor finansowa Hilary Maxson tłumaczyła to usunięciem części kontraktów w związku ze zmianami regulacyjnymi, wskazując tymczasowy przepis rządu USA ograniczający dostęp do mocy obliczeniowej AI.\n\nZadłużenie zbliża się do 135 mld dolarów. Przepływy pieniężne są ujemne: 24,4 mld w kwartale. Według firmy mają się poprawiać, a dodatnie mają być w drugiej połowie roku obrotowego 2028.\n\nMaxson zapowiedziała, że poza refinansowaniem, czyli spłacaniem starych długów nowymi, Oracle nie zamierza pozyskiwać kapitału do 2030 roku.\n\nCiekawe są szczegóły o klientach. Oracle będzie oferował w chmurze procesory TPU od Google, a Google użyje GPU w chmurze Oracle. Meta dostała ponad 100 tys. GPU.\n\nMicrosoft nie przedłużył umowy na klaster, który Oracle odsprzedał z 12% premią i w 6,5 godziny trafił do nowego klienta.\n\nAkcje spadły o 28% w czwartym kwartale, a Nasdaq o około 13%.",
+   "for_you": "Jako klient chmur GPU zobaczysz, że popyt na moce jest nadal duży, a regulacje o dostępie do obliczeń już wpływają na kontrakty.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Oracle Corporation",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108469762-1793120289990-Screenshot_2026-10-27_at_125751_PM.png?v=1797032359&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+   },
+   "may_affect": [
+    "orcl",
+    "nvda",
+    "msft",
+    "meta",
+    "googl"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/960px-Oracle_Campus_in_Austin_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "DronePhotographer / CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg"
+   },
+   "terms": [
+    "rpo"
+   ]
+  },
+  {
+   "title": "Analityk: Nvidia mogłaby obniżyć prognozę. Wynajem zamiast sprzedaży przesuwa miliardy przychodów",
+   "category": "gielda",
+   "status": "opinia",
+   "is_update": true,
+   "lede": "Aadil Ebrahim z Klay Group twierdzi, że obniżka prognozy Nvidii pomogłaby sektorowi znaleźć dno. Indeks SOX, czyli indeks spółek półprzewodnikowych, zamknął piątek około 37% poniżej szczytu z 22 czerwca.",
+   "body": "Według Ebrahima Nvidia mogłaby zresetować oczekiwania całego sektora, obniżając prognozę wzrostu przychodów w 2027 roku z 75% do 55-60%. Przyznaje, że pierwsza reakcja rynku byłaby „zdecydowanie negatywna”, ale jego zdaniem inwestorzy już wyceniają wolniejszy wzrost. To opinia jednego analityka, nie zapowiedź firmy.\n\nTło to zaostrzone amerykańskie kontrole eksportu. Część sprzedaży do Chin przez Azję Południowo-Wschodnią zniknie. W czwartek Nvidia poinformowała komisję wywiadu Izby Reprezentantów, że kompletne systemy AI będzie wynajmować, a nie sprzedawać „regionalnym dostawcom chmury”. Zachowa własność na cały cykl życia i zweryfikuje tożsamość oraz lokalizację każdego chipa.\n\nSkutki liczą analitycy. StoneX szacuje, że około 4,2% przychodów roku obrotowego 2028, czyli ok. 31 mld dolarów rocznie, przesunie się ze sprzedaży do wynajmu, i obniżył cenę docelową do 200 z 270 dolarów. Gartner mówi o 5-7 mld dolarów kwartalnych przychodów, które mogą zostać dotknięte.\n\nAkcje Nvidii niemal wymazały zyski po powrocie Jensena Huanga na stanowisko prezesa. Spadły do 123,88 dolara po jego odejściu i sięgnęły 165,05 dolara w dniu powrotu. Wewnętrzne dochodzenie w sprawie jego relacji z byłym dyrektorem Megaspeed i ewentualnych naruszeń kontroli eksportu trwa.\n\nWcześniej pisaliśmy o przesłuchaniu Huanga i sporach wokół chipów. Warto śledzić pierwszy raport kwartalny Nvidii, bo tam zobaczymy, czy prognoza się zmieni.",
+   "for_you": "Zmiana modelu sprzedaży na wynajem może wpłynąć na dostęp i ceny mocy GPU w mniejszych chmurach poza USA. Na razie to szacunki analityków.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+     "primary": false
+    }
+   ],
+   "image_topic": "Nvidia",
+   "image": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108559262-1795616086376-gettyimages-2306584411-vcg111684387659.jpeg?v=1795616100&w=1920&h=1080",
+    "credit": "cnbc.com",
+    "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+   },
+   "may_affect": [
+    "nvda",
+    "orcl",
+    "crwv"
+   ],
+   "disclaimer": "To nie jest porada inwestycyjna.",
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/960px-2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Coolcaesar / CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg"
+   },
+   "terms": [
+    "kontrola-eksportu"
+   ]
+  },
+  {
+   "title": "Niezależna weryfikacja dowodów w Lean. MIT sprawdził 15 projektów i 14,6 mln linii kodu",
+   "category": "inne",
+   "status": "potwierdzone",
+   "is_update": true,
+   "lede": "Andrew Sutherland z MIT zakończył sprawdzanie 15 projektów Lean otrzymanych 12 grudnia wobec 41 opublikowanych twierdzeń. Razem to 100 327 modułów i 14 577 554 linii kodu.",
+   "body": "Sutherland, korzystając z Claude Code, zbudował każdy projekt w piaskownicy i porównał jego twierdzenia z opublikowanymi 7 grudnia. Wyniki sprawdza kilka niezależnych weryfikatorów dowodów, czyli programów, które mechanicznie sprawdzają poprawność każdego kroku. Strona zawiera wyniki, logi i eksporty, a wszystkie kontrole się zakończyły.\n\nMateriały obejmują też mosty od opublikowanych twierdzeń abc i ERH do odpowiednich twierdzeń z Formal Conjectures. Logi, dane wejściowe i sumy kontrolne mają znaczniki czasu RFC 3161 z 13 grudnia. Kod źródłowy w stanie otrzymanym do sprawdzenia to 14 archiwów, razem 225 MB, z hashami.\n\nStrona w tym fragmencie nie podaje werdyktu o zgodności twierdzeń z publikowanymi stwierdzeniami, więc ocenę trzeba przeczytać w samych wynikach. Warto zajrzeć do nich, zanim powtórzysz jakiekolwiek wnioski.\n\nWcześniej pisaliśmy o dowodzie Rozszerzonej Hipotezy Riemanna od OpenAI, który przechodził kontrole w Lean, i o pytaniu, czy twierdzenia oddają treść prac.",
+   "for_you": "Przy automatycznie generowanych dowodach kluczowa jest zgodność formalnych twierdzeń z intencją. Publiczne logi i hashe pozwalają powtórzyć sprawdzenie samemu.",
+   "sources": [
+    {
+     "name": "MIT, Andrew Sutherland",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "primary": true
+    }
+   ],
+   "image_topic": "Lean (proof assistant)",
+   "image": null,
+   "may_affect": [],
+   "disclaimer": null,
+   "image_fallback": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lean_logo2.svg/960px-Lean_logo2.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credit": "Lean / Public domain, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Lean_logo2.svg"
+   },
+   "terms": [
+    "lean",
+    "weryfikator-dowodow"
+   ]
+  }
+ ],
+ "market": {
+  "commentary": "Koszyk jest wyraźnie na minusie w ujęciu tygodniowym. NVIDIA spadła o 5,54%, Microsoft o 6,62%, Alphabet o 7,35%, a CoreWeave o 12,56%. W 30 dniach NVIDIA traci 24,09%, a AMD 23,51%. Tło to dyskusja o obniżce prognozy Nvidii, o której pisze CNBC cytując analityka Klay Group, oraz spór o kontrolę eksportu w sprawie ASML. Pod prąd idą Broadcom (+12,22% w tydzień), Micron (+9,07%) i Oracle (+4,01%) po wynikach, w których chmura wzrosła o 80%, mimo spadku zaległych zamówień. Meta zyskała 1,31%.",
+  "mood": "Zdecydowana większość z 18 spółek spadła w tydzień, a wzrosty ograniczają się do Broadcoma, Microna, Oracle, Palantira i Mety.",
+  "disclaimer": "To nie jest porada inwestycyjna.",
+  "rows": [
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "close": 123.62,
+    "change_1d": null,
+    "change_7d": -5.54,
+    "change_30d": -24.09,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "close": 428.19,
+    "change_1d": null,
+    "change_7d": -6.62,
+    "change_30d": -18.27,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "close": 266.59,
+    "change_1d": null,
+    "change_7d": -7.35,
+    "change_30d": -9.87,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "META",
+    "name": "Meta",
+    "close": 659.14,
+    "change_1d": null,
+    "change_7d": 1.31,
+    "change_30d": 2.72,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "close": 253.28,
+    "change_1d": null,
+    "change_7d": -0.78,
+    "change_30d": -5.02,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "close": 332.67,
+    "change_1d": null,
+    "change_7d": -4.8,
+    "change_30d": -6.62,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "TSM",
+    "name": "TSMC",
+    "close": 323.2,
+    "change_1d": null,
+    "change_7d": -5.16,
+    "change_30d": -18.94,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "close": 408.5,
+    "change_1d": null,
+    "change_7d": -4.71,
+    "change_30d": -23.51,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "close": 348.12,
+    "change_1d": null,
+    "change_7d": 12.22,
+    "change_30d": 0.32,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "ORCL",
+    "name": "Oracle",
+    "close": 98.6,
+    "change_1d": null,
+    "change_7d": 4.01,
+    "change_30d": -21.34,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "PLTR",
+    "name": "Palantir",
+    "close": 175.89,
+    "change_1d": null,
+    "change_7d": -0.94,
+    "change_30d": 4.7,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "CRWV",
+    "name": "CoreWeave",
+    "close": 39.55,
+    "change_1d": null,
+    "change_7d": -12.56,
+    "change_30d": -25.56,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "ARM",
+    "name": "Arm",
+    "close": 151.9,
+    "change_1d": null,
+    "change_7d": -1.27,
+    "change_30d": -20.28,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "ASML",
+    "name": "ASML",
+    "close": 1271.57,
+    "change_1d": null,
+    "change_7d": -4.65,
+    "change_30d": -14.95,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "SMCI",
+    "name": "Super Micro",
+    "close": 21.2,
+    "change_1d": null,
+    "change_7d": -8.15,
+    "change_30d": -21.09,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "close": 362.57,
+    "change_1d": null,
+    "change_7d": -1.51,
+    "change_30d": -7.09,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "INTC",
+    "name": "Intel",
+    "close": 51.86,
+    "change_1d": null,
+    "change_7d": -6.79,
+    "change_30d": -13.07,
+    "last_trade_date": "2026-12-15"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron",
+    "close": 739.65,
+    "change_1d": null,
+    "change_7d": 9.07,
+    "change_30d": -4.97,
+    "last_trade_date": "2026-12-15"
+   }
+  ],
+  "as_of": "2026-12-15"
+ },
+ "rankings": {
+  "commentary": "W LMArena prowadzi trójka modeli Gemini 4, a Anthropic zajmuje kolejne miejsca. W Artificial Analysis na czele jest Claude Fable 5.2, tuż przed GPT-6.3 Astra. Na Hugging Face na szczyt wskoczył nowy model DeepSeek.",
+  "notes": [
+   {
+    "board": "lmarena",
+    "text": "Pierwsze trzy miejsca zajmują Gemini 4 Carbon, Argon i Neon, a najwyżej z innych firm jest Claude Opus 5.5 na czwartym."
+   },
+   {
+    "board": "aa",
+    "text": "Claude Fable 5.2 prowadzi przed GPT-6.3 Astra i GPT-6.2 Astra, a Gemini 4 Neon jest czwarty."
+   },
+   {
+    "board": "hf_trending",
+    "text": "DeepSeek-V4.1-Flash-1214 debiutuje na pierwszym miejscu, a warianty Qwen4-35B-A3B zajmują miejsca 2, 3, 4 i 5."
+   }
+  ],
+  "lmarena": [
+   {
+    "rank": 1,
+    "model": "Gemini 4 Carbon",
+    "org": "google",
+    "score": 1538.8733656178997,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "Gemini 4 Argon",
+    "org": "google",
+    "score": 1527.6707454486746,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "Gemini 4 Neon",
+    "org": "google",
+    "score": 1522.8896905416118,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "org": "anthropic",
+    "score": 1514.1182801107798,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Claude Fable 5.1",
+    "org": "anthropic",
+    "score": 1511.7703155455783,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5",
+    "org": "anthropic",
+    "score": 1506.1795360065344,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "Muse Wonder",
+    "org": "meta",
+    "score": 1503.6619735295121,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Gemini 4 Hydrogen",
+    "org": "google",
+    "score": 1502.1451228167848,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Opus 4.6",
+    "org": "anthropic",
+    "score": 1501.5275016749329,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "Gemini 3.8 Flash",
+    "org": "google",
+    "score": 1500.8803494450558,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Muse Spark 1.3",
+    "org": "meta",
+    "score": 1492.9022275319262,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "MiMo-V2.6-Pro",
+    "org": "xiaomi",
+    "score": 1492.8697235495856,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Claude Fable 5",
+    "org": "anthropic",
+    "score": 1491.7552175389037,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Opus 4.7",
+    "org": "anthropic",
+    "score": 1489.8288192461714,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Gemini 3.7 Flash",
+    "org": "google",
+    "score": 1489.1400216744582,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "Qwen3.8-Max",
+    "org": "alibaba",
+    "score": 1484.9138435273762,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Muse Spark 1.2",
+    "org": "meta",
+    "score": 1483.5168032483698,
+    "variant": "xHigh",
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Gemini 3.5 Flash",
+    "org": "google",
+    "score": 1482.809520861872,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "Gemini 3.1 Pro Preview",
+    "org": "google",
+    "score": 1480.0053904777624,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Gemini 3 Pro",
+    "org": "google",
+    "score": 1479.731647527069,
+    "variant": null,
+    "delta": null
+   }
+  ],
+  "aa": [
+   {
+    "rank": 1,
+    "model": "Claude Fable 5.2",
+    "org": "Anthropic",
+    "score": 65,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 2,
+    "model": "GPT-6.3 Astra",
+    "org": "OpenAI",
+    "score": 64,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "GPT-6.2 Astra",
+    "org": "OpenAI",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "Gemini 4 Neon",
+    "org": "Google",
+    "score": 62,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 5,
+    "model": "Gemini 4 Carbon",
+    "org": "Google",
+    "score": 60,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 6,
+    "model": "Claude Opus 5.5",
+    "org": "Anthropic",
+    "score": 59,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "GPT-6 Astra",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "GPT-6.2 Sol",
+    "org": "OpenAI",
+    "score": 57,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "Claude Sonnet 5.5",
+    "org": "Anthropic",
+    "score": 55,
+    "variant": "Max, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "GPT-6.1 Sol",
+    "org": "OpenAI",
+    "score": 55,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 11,
+    "model": "Gemini 4 Hydrogen",
+    "org": "Google",
+    "score": 54,
+    "variant": "Xhigh",
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "GPT-6.1 Terra",
+    "org": "OpenAI",
+    "score": 51,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 13,
+    "model": "Gemini 4 Argon",
+    "org": "Google",
+    "score": 51,
+    "variant": "High",
+    "delta": null
+   },
+   {
+    "rank": 14,
+    "model": "Claude Fable 5.1",
+    "org": "Anthropic",
+    "score": 50,
+    "variant": "Xhigh, Default Fallback",
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "Muse Wonder Full",
+    "org": "Meta",
+    "score": 50,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "MiniMax-M4",
+    "org": "MiniMax",
+    "score": 47,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 17,
+    "model": "Kimi K3.1 Pro",
+    "org": "Kimi",
+    "score": 47,
+    "variant": null,
+    "delta": null
+   },
+   {
+    "rank": 18,
+    "model": "Claude Opus 5",
+    "org": "Anthropic",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "GPT-6 Sol",
+    "org": "OpenAI",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   },
+   {
+    "rank": 20,
+    "model": "Muse Wonder",
+    "org": "Meta",
+    "score": 44,
+    "variant": "Max",
+    "delta": null
+   }
+  ],
+  "hf_trending": [
+   {
+    "rank": 1,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "org": "deepseek-ai",
+    "score": 1985,
+    "delta": "new"
+   },
+   {
+    "rank": 2,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "org": "Qwen",
+    "score": 1930,
+    "delta": null
+   },
+   {
+    "rank": 3,
+    "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "org": "AtomicChat",
+    "score": 928.1999999999999,
+    "delta": null
+   },
+   {
+    "rank": 4,
+    "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "org": "ISTA-DASLab",
+    "score": 887,
+    "delta": -2
+   },
+   {
+    "rank": 5,
+    "model": "unsloth/Qwen4-35B-A3B-GGUF",
+    "org": "unsloth",
+    "score": 875,
+    "delta": -2
+   },
+   {
+    "rank": 6,
+    "model": "ideogram-ai/Ideogram-4.6-dev",
+    "org": "ideogram-ai",
+    "score": 818,
+    "delta": null
+   },
+   {
+    "rank": 7,
+    "model": "ACE-Music/ACE-Music-V1-Flash",
+    "org": "ACE-Music",
+    "score": 607,
+    "delta": null
+   },
+   {
+    "rank": 8,
+    "model": "Nanbeige/Nanbeige4.3-3B",
+    "org": "Nanbeige",
+    "score": 605,
+    "delta": null
+   },
+   {
+    "rank": 9,
+    "model": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "org": "ideogram-ai",
+    "score": 539,
+    "delta": null
+   },
+   {
+    "rank": 10,
+    "model": "CohereLabs/cohere-transcribe-2.0",
+    "org": "CohereLabs",
+    "score": 461,
+    "delta": -4
+   },
+   {
+    "rank": 11,
+    "model": "ukisai/Swift-Qwen4-35B-A3B",
+    "org": "ukisai",
+    "score": 414,
+    "delta": null
+   },
+   {
+    "rank": 12,
+    "model": "google/magenta-realtime-3",
+    "org": "google",
+    "score": 306,
+    "delta": 2
+   },
+   {
+    "rank": 13,
+    "model": "thinkingmachines/Inkling-2-Mini-Base",
+    "org": "thinkingmachines",
+    "score": 303,
+    "delta": 5
+   },
+   {
+    "rank": 14,
+    "model": "Lightricks/LTX-2.5",
+    "org": "Lightricks",
+    "score": 293,
+    "delta": null
+   },
+   {
+    "rank": 15,
+    "model": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+    "org": "sergiogmn",
+    "score": 293,
+    "delta": null
+   },
+   {
+    "rank": 16,
+    "model": "baidu/Unlimited-SVG",
+    "org": "baidu",
+    "score": 287,
+    "delta": -6
+   },
+   {
+    "rank": 17,
+    "model": "Cloudflare/clef-2",
+    "org": "Cloudflare",
+    "score": 267,
+    "delta": "new"
+   },
+   {
+    "rank": 18,
+    "model": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "org": "SC117",
+    "score": 263.9,
+    "delta": null
+   },
+   {
+    "rank": 19,
+    "model": "SteelmanLabs/Dexter-1-0.8B",
+    "org": "SteelmanLabs",
+    "score": 263,
+    "delta": "new"
+   },
+   {
+    "rank": 20,
+    "model": "GensPI/Vidu-S3",
+    "org": "GensPI",
+    "score": 262,
+    "delta": -8
+   }
+  ],
+  "areas": [
+   {
+    "key": "webdev",
+    "label": "Programowanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-6.2 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6.2 Sol",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Sol",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "agent",
+    "label": "Agenci",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-6.3 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Claude Sonnet 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "GPT-6 Astra",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "GPT-6.1 Terra",
+      "org": "openai",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "writing",
+    "label": "Pisanie",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "polish",
+    "label": "Po polsku",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Muse Wonder",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.5 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Muse Spark 1.2",
+      "org": "meta",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3 Pro",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "math",
+    "label": "Matematyka",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Argon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Neon",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "Claude Fable 5.1",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "Gemini 3.8 Flash",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 4.6",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Claude Fable 5",
+      "org": "anthropic",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini 3.7 Flash",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   },
+   {
+    "key": "image",
+    "label": "Obrazy",
+    "new_leader": false,
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-Image-2.5 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 2,
+      "model": "GPT-Image-2.6 Sunburst",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 3,
+      "model": "GPT-Image-2.5 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 4,
+      "model": "GPT-Image-2",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 5,
+      "model": "MAI-Image-2.7",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 6,
+      "model": "GPT-Image-2.6 Flare",
+      "org": "openai",
+      "delta": null
+     },
+     {
+      "rank": 7,
+      "model": "Gemini Nano Banana 3",
+      "org": "google",
+      "delta": null
+     },
+     {
+      "rank": 8,
+      "model": "MAI-Image-2.6",
+      "org": "microsoft-ai",
+      "delta": null
+     },
+     {
+      "rank": 9,
+      "model": "Grok Imagine Image 2.0",
+      "org": "xai",
+      "delta": null
+     },
+     {
+      "rank": 10,
+      "model": "Gemini Nano Banana 2.1",
+      "org": "google",
+      "delta": null
+     }
+    ]
+   }
+  ]
+ },
+ "rumors": [
+  {
+   "title": "Meta miała planować skanowanie do 20 mln książek. Projekt Vellum według Politico",
+   "body": "Według Politico, powołującego się na dokumenty ujawnione w pozwach o prawa autorskie, Meta rozważała „Project Vellum”: kupno i zeskanowanie nawet 20 milionów książek w ciągu miesięcy. Jeden z pracowników miał proponować wydanie do 80 mln dolarów na milion książek w dwa tygodnie. Nie wiadomo, czy książki byłyby niszczone, choć dokumenty wskazują, że firma brała to pod uwagę. Meta przekazała The Verge, że sądy uznały taką praktykę za dozwolony użytek. To doniesienie jednego medium, oparte na dokumentach sądowych, więc szczegóły pozostają niepotwierdzone przez samą firmę.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "primary": false
+    }
+   ]
+  }
+ ],
+ "big_moves": [
+  {
+   "entity_id": "mu",
+   "board": "market",
+   "change": "+9,07% w 7 dni",
+   "why": "Brak źródła, które wprost wiąże ruch z konkretnym wydarzeniem. Możliwe, że wpływ miały doniesienia o wyprzedanej produkcji pamięci i dysków u Seagate'a oraz spór analityków Bernsteina i Goldmana o cykl pamięci, ale to hipoteza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy wpływ doniesień o popycie na pamięci"
+  },
+  {
+   "entity_id": "deepseek-ai-deepseek-v4-1-flash-1214",
+   "board": "hf_trending",
+   "change": "nowy na 1. miejscu",
+   "why": "DeepSeek wydał deepseek-v4.1-flash-1214, wersję z lepszą obsługą komputera w długich zadaniach, i model od razu trafił na szczyt trendów.",
+   "why_type": "fakt",
+   "sources": [
+    {
+     "name": "DeepSeek API Docs",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "primary": true
+    }
+   ],
+   "why_short": "świeże wydanie wersji 1214 od DeepSeek"
+  },
+  {
+   "entity_id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
+   "board": "hf_trending",
+   "change": "z 2. na 4. miejsce",
+   "why": "Brak jednoznacznej przyczyny. Spadek zbiegł się z debiutem DeepSeek na szczycie listy.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "unsloth-qwen4-35b-a3b-gguf",
+   "board": "hf_trending",
+   "change": "z 3. na 5. miejsce",
+   "why": "Brak jednoznacznej przyczyny. Możliwe, że model ustąpił miejsca nowemu wydaniu DeepSeek, ale to hipoteza.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwe wyparcie przez nowe wydanie"
+  },
+  {
+   "entity_id": "coherelabs-cohere-transcribe-2-0",
+   "board": "hf_trending",
+   "change": "z 6. na 10. miejsce",
+   "why": "Brak jednoznacznej przyczyny. Model był głośny po wydaniu na Apache 2.0, więc zainteresowanie mogło opadać.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy spadek zainteresowania po premierze"
+  },
+  {
+   "entity_id": "google-magenta-realtime-3",
+   "board": "hf_trending",
+   "change": "z 14. na 12. miejsce",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "thinkingmachines-inkling-2-mini-base",
+   "board": "hf_trending",
+   "change": "z 18. na 13. miejsce",
+   "why": "Możliwe, że wpływ ma niedawna publikacja adapterów dla harnessów od Hugging Face, w której pojawia się Inkling 2 Mini, ale żadne źródło tego nie łączy z ruchem.",
+   "why_type": "hipoteza",
+   "sources": [],
+   "why_short": "możliwy wpływ adapterów Hugging Face"
+  },
+  {
+   "entity_id": "baidu-unlimited-svg",
+   "board": "hf_trending",
+   "change": "z 10. na 16. miejsce",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "cloudflare-clef-2",
+   "board": "hf_trending",
+   "change": "nowy na 17. miejscu",
+   "why": "Brak jednoznacznej przyczyny. Model pojawił się na liście, ale nie mamy źródła o jego wydaniu.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "steelmanlabs-dexter-1-0-8b",
+   "board": "hf_trending",
+   "change": "nowy na 19. miejscu",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "genspi-vidu-s3",
+   "board": "hf_trending",
+   "change": "z 12. na 20. miejsce",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "amazon-fmr-ergo",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był 16.)",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "coherelabs-cohere-transcribe-2-0-nano",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był 19.)",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  },
+  {
+   "entity_id": "strata-engine-qwen4-35b-a3b-strata",
+   "board": "hf_trending",
+   "change": "wypadł z listy (był 20.)",
+   "why": "Brak jednoznacznej przyczyny.",
+   "why_type": "brak",
+   "sources": [],
+   "why_short": "brak jednoznacznej przyczyny"
+  }
+ ],
+ "follow_ups": [
+  {
+   "entity_id": "mu",
+   "move": "+9,07% w 7 dni",
+   "related_story": "Seagate wyprzedał całą produkcję dysków na przyszły rok. Marże wzrosły z 20 do 60 procent",
+   "story_date": "2026-12-13"
+  }
+ ],
+ "closing": "Warto sprawdzić, czy OpenAI poda termin dla Skydive na Windows i w API oraz czy dla regionów poza EOG pojawi się data. Na rynku dalej zobaczymy, czy Nvidia faktycznie skoryguje prognozę.",
+ "weekly": null,
+ "monthly": null,
+ "spotlight": {
+  "company_id": null,
+  "model_id": "gpt-6-1-terra"
+ },
+ "minutes": 12,
+ "supplement_minutes": 0
+}

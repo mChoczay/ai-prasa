@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-15",
+   "kind": "daily",
+   "lead_title": "OpenAI pokazuje Skydive. Model steruje Makiem na żywo, zadania w OSWorld 2.1 zajmują 2 minuty zamiast 11",
+   "minutes": 12,
+   "categories": [
+    "modele",
+    "narzedzia",
+    "inne",
+    "gielda"
+   ]
+  },
+  {
    "date": "2026-12-14",
    "kind": "daily",
    "lead_title": "Amodei w „60 Minutes”: AI jest nieprzewidywalna. Szefowie Nvidii i Mety mają to traktować poważniej",

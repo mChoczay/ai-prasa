@@ -166,6 +166,11 @@
    "explain": "Kriomikroskopia elektronowa, metoda obrazowania bardzo małych struktur biologicznych, np. białek, zamrożonych w cienkiej warstwie lodu. Mikroskop robi zaszumione zdjęcia z wielu kątów, a naukowcy z nich składają trójwymiarowy kształt. To jak odtwarzanie rzeźby na podstawie setek rozmazanych zdjęć z różnych stron. Ma to znaczenie, bo właśnie na tych danych testowany jest nowy benchmark."
   },
   {
+   "id": "cua",
+   "term": "CUA",
+   "explain": "Skrót od computer use, czyli zdolność modelu do samodzielnej obsługi komputera: czytania ekranu, klikania i wpisywania tekstu. Działa trochę jak zdalny pracownik, który patrzy w monitor i steruje myszką. Tutaj to główny nacisk nowej wersji modelu."
+  },
+  {
    "id": "cuda",
    "term": "CUDA",
    "explain": "To platforma programistyczna Nvidii, dzięki której programy wykorzystują karty graficzne do obliczeń. Większość narzędzi AI została napisana właśnie pod nią, więc działa najpewniej na kartach Nvidii. Autor tekstu nie mógł porównać wyniku z CUDA, bo nie miał rzetelnych danych z tej platformy."
@@ -174,6 +179,11 @@
    "id": "cvss",
    "term": "CVSS",
    "explain": "To skala, która pokazuje, jak poważna jest luka bezpieczeństwa, od 0 do 10. Działa jak etykieta na produkcie mówiąca, jak bardzo jest niebezpieczny. Wynik 9,6 oznacza poziom krytyczny, więc taką lukę trzeba łatać bardzo szybko. W tej historii ten wynik pokazuje, że błąd w FortiManager jest bardzo groźny."
+  },
+  {
+   "id": "czytelnosc-modeli",
+   "term": "czytelność modeli",
+   "explain": "Stopień, w jakim człowiek może zrozumieć, jak model dochodzi do swoich wyników, zamiast traktować go jak czarną skrzynkę. Porównać to można do lekarza, który wyjaśnia diagnozę, a nie tylko podaje wynik. Firma uważa, że bez tego ludzie mogą stracić zdolność samodzielnego osądu."
   },
   {
    "id": "dear-imgui",
@@ -476,6 +486,11 @@
    "explain": "Format zapisu wag, w którym każda liczba zajmuje bardzo mało miejsca, około 4 bitów, a grupy liczb dzielą wspólną skalę. To jak zapisywanie wagi paczki w gramach zamiast w miligramach, z mniejszą dokładnością, ale mniejszym rozmiarem. W tej historii oryginalne wagi w tym formacie są tym, co pozwala zmieścić model w RAM."
   },
   {
+   "id": "nakladka",
+   "term": "nakładka",
+   "explain": "Przezroczysta warstwa leżąca na wierzchu ekranu, na której można coś rysować bez zmieniania tego, co pod spodem. Tutaj model zakreśla miejsce kliknięcia lub dodaje notatkę. Dzięki temu użytkownik od razu widzi, co zamierza zrobić."
+  },
+  {
    "id": "nasdaq-100",
    "term": "Nasdaq-100",
    "explain": "Indeks giełdowy, czyli koszyk 100 największych spółek niefinansowych notowanych na Nasdaq. Jest jak ranking, który określa, jakie firmy kupują fundusze automatycznie. Wejście do niego oznacza, że fundusze indeksowe muszą kupić akcje danej spółki, więc zwykle rośnie na to popyt."
@@ -526,6 +541,11 @@
    "explain": "To zestaw kroków, które mówią komputerowi kwantowemu, jakie operacje ma wykonać, podobnie jak przepis mówi kucharzowi, co ma zrobić po kolei. Jego jakość decyduje o tym, czy obliczenie w ogóle zmieści się w możliwościach dzisiejszego sprzętu. W tej historii agenci poprawiają takie przepisy, a potem dowodzą matematycznie, że działają poprawnie."
   },
   {
+   "id": "ocr",
+   "term": "OCR",
+   "explain": "Technika, która odczytuje tekst ze zdjęcia lub skanu dokumentu i zamienia go na zwykłe litery, które komputer może przeszukiwać. Działa jak przepisywanie tekstu z kartki przez człowieka, tylko robi to program. W tej historii jest dostępny w API bez zmiany ceny."
+  },
+  {
    "id": "open-weights",
    "term": "open weights",
    "explain": "Model z otwartymi wagami to taki, którego wyuczone parametry można pobrać i uruchomić na własnym sprzęcie. Działa to trochę jak udostępnienie gotowego przepisu razem ze składnikami, który można odtworzyć i zmodyfikować. Dla firm i programistów oznacza to większą kontrolę nad modelem, ale nie zawsze pełną wiedzę o tym, jak został zbudowany."
@@ -546,9 +566,19 @@
    "explain": "Biblioteka w Pythonie, która zamienia tekst w formacie JSON na dane zrozumiałe dla programu i odwrotnie. Jest bardzo szybka, dlatego używa jej mnóstwo projektów. Problem w tym, że w tej wersji wykryto krytyczne luki, a poprawki jeszcze nie ma. Stąd rada, żeby ją usunąć lub przejść na fork."
   },
   {
+   "id": "osworld-2-1",
+   "term": "OSWorld 2.1",
+   "explain": "To test, w którym AI musi wykonywać zadania na komputerze jak człowiek: klikać, pisać i przechodzić między aplikacjami. Wynik to czas, w jakim model radzi sobie z zadaniami. W tej historii pokazuje, o ile szybciej działa nowe sterowanie Makiem."
+  },
+  {
    "id": "perplexity",
    "term": "perplexity",
    "explain": "Perplexity to miara tego, jak bardzo model jest zaskoczony, widząc nowy tekst. Im niższa wartość, tym lepiej model przewiduje kolejne słowo lub fragment. Na co dzień to trochę jak test: ile razy zgadujący musiałby zgadywać, zanim trafi właściwe słowo. W tym artykule OpenAI proponuje, żeby ta jedna liczba była wspólnym sposobem porównywania postępu modeli."
+  },
+  {
+   "id": "personal-intelligence",
+   "term": "Personal Intelligence",
+   "explain": "Opcjonalne połączenie asystenta z twoimi usługami Google, takimi jak poczta, Dysk czy kalendarz. Agent może z nich czytać i wysyłać dane, ale tylko za twoją zgodą. Pozwala mu to działać na podstawie twoich własnych informacji."
   },
   {
    "id": "petlowe-modele",
@@ -674,6 +704,11 @@
    "id": "rozszerzona-hipoteza-riemanna",
    "term": "Rozszerzona Hipoteza Riemanna",
    "explain": "To jedno z najważniejszych otwartych pytań w matematyce, dotyczące rozkładu liczb pierwszych. Dotyczy nie tylko klasycznej funkcji zeta, ale też jej uogólnień dla innych struktur algebraicznych. Dowód tej hipotezy byłby przełomem, bo wpłynąłby na wiele dziedzin matematyki i kryptografii. W tej historii chodzi o to, że komputer sprawdził formalnie poprawność dowodu, a nie o to, że hipoteza została udowodniona przez człowieka w pełni zrozumiały."
+  },
+  {
+   "id": "rpo",
+   "term": "RPO",
+   "explain": "Skrót od remaining performance obligations, czyli wartość umów, które firma już podpisała, ale za które jeszcze nie wykazała przychodu. To jak zaliczka za zamówienia, które dopiero zostaną zrealizowane. Spadek RPO oznacza mniej przyszłych przychodów już zapisanych w kontraktach."
   },
   {
    "id": "rsa-2048",
@@ -821,6 +856,11 @@
    "explain": "Liczby, które określają, jak model przetwarza dane. Można je porównać do nastaw w skomplikowanym urządzeniu. Zmieniając je bezpośrednio, a nie przez trening, można wpłynąć na zachowanie modelu."
   },
   {
+   "id": "weryfikator-dowodow",
+   "term": "weryfikator dowodów",
+   "explain": "Program, który mechanicznie sprawdza, czy każdy krok dowodu matematycznego jest poprawny. Działa jak bardzo drobiazgowy korektor, który nie przepuści żadnego skrótu myślowego. Tutaj kilka niezależnych weryfikatorów potwierdziło wyniki projektów."
+  },
+  {
    "id": "wnioskowanie-inference",
    "term": "wnioskowanie (inference)",
    "explain": "To użycie już wytrenowanego modelu do odpowiadania na pytania, a nie jego uczenie. Przypomina egzamin, podczas gdy nauka to lata przygotowań. Przyspieszenie tego etapu ma znaczenie, bo to właśnie on generuje koszty i opóźnienia w pracy agentów."
@@ -839,6 +879,11 @@
    "id": "zero-data-retention",
    "term": "zero data retention",
    "explain": "To zasada, w której dostawca usługi nie zapisuje danych klienta ani na chwilę dłużej, niż trzeba, by odpowiedzieć na zapytanie. Działa jak restauracja, która po wydaniu dania wyrzuca zamówienie ze swojego zeszytu. W tej historii oznacza to, że nowa ochrona przed nadużyciami musi działać na danych zostających u klienta."
+  },
+  {
+   "id": "zrzut-ekranu",
+   "term": "zrzut ekranu",
+   "explain": "Zwykłe zdjęcie tego, co widać na ekranie w danej chwili. Stare sterowanie komputerem robiło takie zdjęcie po każdej akcji i wysyłało je do modelu. Nowe rozwiązanie zastępuje to ciągłym obrazem wideo, dlatego jest szybsze."
   }
  ]
 }

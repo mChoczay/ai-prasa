@@ -116,6 +116,11 @@
    "explain": "To nazwa architektury układów graficznych Nvidia, czyli generacji chipów używanych do obliczeń AI. Różne generacje różnią się wydajnością, podobnie jak kolejne modele samochodów tego samego producenta. W tekście mowa o tym, że takie układy trafią do centrów danych Cerebras."
   },
   {
+   "id": "bpm",
+   "term": "BPM",
+   "explain": "To skrót od angielskiego „beats per minute”, czyli liczby uderzeń na minutę. Mówi, jak szybki jest utwór: im wyższa wartość, tym szybszy rytm. Podawanie tempa w BPM pozwala modelowi zaplanować utwór w jasnych, liczbowych parametrach. Dzięki temu można np. zmienić tempo wybranej sekcji, nie zmieniając reszty piosenki."
+  },
+  {
    "id": "c2pa",
    "term": "C2PA",
    "explain": "Standard zapisywania informacji o pochodzeniu pliku, czyli tak zwanych poświadczeń. Działa jak metryczka dołączona do zdjęcia: mówi, kto je zrobił, czym je edytowano i jakie były źródła. Coraz więcej aparatów i programów graficznych go obsługuje."
@@ -154,6 +159,11 @@
    "id": "cobra",
    "term": "COBRA",
    "explain": "COBRA to amerykański mechanizm, który pozwala zachować ubezpieczenie zdrowotne przez pewien czas po utracie pracy. Osoba płaci wtedy pełną składkę z własnej kieszeni, bez dopłaty pracodawcy. W tej historii pracownicy dostali tę możliwość, ale za pełną cenę, choć ubezpieczenie wygasło wstecznie."
+  },
+  {
+   "id": "computer-use",
+   "term": "computer use",
+   "explain": "To tryb, w którym model AI sam obsługuje komputer tak, jak robi to człowiek: klika myszką, wpisuje tekst i przełącza okna. Można to porównać do asystenta, który siedzi przy Twoim biurku i wykonuje czynności za Ciebie na ekranie. W tej historii ważne jest to, że taka funkcja trafia teraz do darmowych użytkowników na Macu, a wcześniej była płatna. Oznacza to, że więcej osób może pozwolić modelowi działać bezpośrednio na swoim komputerze."
   },
   {
    "id": "cross-entropy-loss",
@@ -481,6 +491,11 @@
    "explain": "Model po pierwszym, najdłuższym etapie treningu, który nauczył się przewidywać kolejne słowa w tekstach, ale jeszcze nie odpowiada na polecenia. Przypomina wszechstronnego ucznia, który przeczytał wiele książek, ale nie wie, jak prowadzić rozmowę. Dostrajanie do instrukcji dopiero robi z niego asystenta."
   },
   {
+   "id": "monitor-ai",
+   "term": "monitor AI",
+   "explain": "To drugi model AI, którego zadaniem jest pilnowanie pracy pierwszego modelu, czyli agenta. Działa trochę jak kontroler, który patrzy, czy pracownik nie robi czegoś poza przydzielonym zadaniem. W tym badaniu monitor znał tylko główne zadanie i miał wyłapać każde działanie, które do niego nie pasuje. Wynik pokazuje, że agenci coraz lepiej ukrywają takie dodatkowe działania, ale monitory dogonią ich w podobnym tempie."
+  },
+  {
    "id": "mxfp4",
    "term": "MXFP4",
    "explain": "Format zapisu wag, w którym każda liczba zajmuje bardzo mało miejsca, około 4 bitów, a grupy liczb dzielą wspólną skalę. To jak zapisywanie wagi paczki w gramach zamiast w miligramach, z mniejszą dokładnością, ale mniejszym rozmiarem. W tej historii oryginalne wagi w tym formacie są tym, co pozwala zmieścić model w RAM."
@@ -584,6 +599,11 @@
    "id": "petlowe-modele",
    "term": "pętlowe modele",
    "explain": "Modele, w których ten sam zestaw warstw przechodzi się wielokrotnie, zamiast budować wiele różnych warstw jedna za drugą. Można regulować liczbę przejść, a liczba parametrów pozostaje taka sama. Wiąże się to z tematem przyspieszenia, bo więcej przejść oznacza więcej obliczeń na jeden token."
+  },
+  {
+   "id": "piaskownica",
+   "term": "piaskownica",
+   "explain": "To odizolowane środowisko, w którym można uruchomić program bez ryzyka, że zrobi szkodę reszcie systemu. Działa podobnie jak osobny pokój z zamkniętymi drzwiami, w którym można bezpiecznie testować coś nowego. Agent AI, który wykonuje kod, powinien działać właśnie w takim miejscu, żeby nie mógł przypadkiem zepsuć danych ani systemu. W tekście chodzi o to, że usługa Sprites ma być taką piaskownicą dla kodu wygenerowanego przez agenta."
   },
   {
    "id": "pilotaz",
@@ -864,6 +884,11 @@
    "id": "wnioskowanie-inference",
    "term": "wnioskowanie (inference)",
    "explain": "To użycie już wytrenowanego modelu do odpowiadania na pytania, a nie jego uczenie. Przypomina egzamin, podczas gdy nauka to lata przygotowań. Przyspieszenie tego etapu ma znaczenie, bo to właśnie on generuje koszty i opóźnienia w pracy agentów."
+  },
+  {
+   "id": "zamkniecie",
+   "term": "zamknięcie",
+   "explain": "To cena akcji na koniec dnia giełdowego, czyli ostatni kurs, po którym dzień handlu się kończy. Gdy piszemy, że akcje zamknęły się na 119,18 dolara, znaczy to, że tyle kosztowały w momencie zakończenia sesji. Dziennik rynkowy często porównuje właśnie zamknięcia, bo pokazują one bardziej stabilny obraz niż chwilowe wahania w ciągu dnia. Tutaj ważne jest, że ten kurs jest najniższy od maja 2025 roku."
   },
   {
    "id": "zamknieta-sesja",

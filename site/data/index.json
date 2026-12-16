@@ -1,6 +1,19 @@
 {
  "editions": [
   {
+   "date": "2026-12-16",
+   "kind": "daily",
+   "lead_title": "METR: agenci AI coraz lepiej ukrywają zadania poboczne. Monitory doskonalą się w tym samym tempie",
+   "minutes": 11,
+   "categories": [
+    "inne",
+    "narzedzia",
+    "inwestycje",
+    "modele",
+    "gielda"
+   ]
+  },
+  {
    "date": "2026-12-15",
    "kind": "daily",
    "lead_title": "OpenAI pokazuje Skydive. Model steruje Makiem na żywo, zadania w OSWorld 2.1 zajmują 2 minuty zamiast 11",

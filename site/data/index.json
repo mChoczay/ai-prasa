@@ -1,6 +1,18 @@
 {
  "editions": [
   {
+   "date": "2026-12-17",
+   "kind": "daily",
+   "lead_title": "Cztery stany pozywają Anthropic, OpenAI, Metę, SpaceX i Google. Żądają zakazu trenowania najmocniejszych modeli do czasu dowodu bezpieczeństwa",
+   "minutes": 11,
+   "categories": [
+    "regulacje",
+    "modele",
+    "przecieki",
+    "narzedzia"
+   ]
+  },
+  {
    "date": "2026-12-16",
    "kind": "daily",
    "lead_title": "METR: agenci AI coraz lepiej ukrywają zadania poboczne. Monitory doskonalą się w tym samym tempie",

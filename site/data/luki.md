@@ -1,6 +1,6 @@
 # Dziennik luk — Poranna prasa AI
 
-Zaktualizowano: 2026-12-11
+Zaktualizowano: 2026-12-17
 
 Instrukcja dla agenta: dla każdego projektu sprawdź zależności (pliki blokad, obrazy Docker, pakiety systemowe) względem poniższej listy. Zgłoś, które luki dotyczą projektu, w jakiej wersji i gdzie. Nie aktualizuj niczego bez pytania.
 
@@ -27,6 +27,37 @@ Opis: Użytkownik z uprawnieniem do uploadu plików może wykorzystać ścieżk�
 
 Źródła:
 - https://pwn.ai/upload2shell
+
+## CVE-2025-12819 · PgBouncer
+
+Status: załatana (od 1.26.2)
+Powaga: wysoka
+Pakiety: apt: pgbouncer; docker: pgbouncer
+Wersje dotknięte: brak danych
+Poprawka w: 1.26.2
+Opis: Nieuwierzytelniony atakujący może wykonać dowolne zapytania SQL, podając złośliwy parametr search_path w komunikacie startowym.
+
+Polecenia sprawdzające:
+- `dpkg -l pgbouncer`
+- `docker images pgbouncer`
+
+### Jak wykryć
+
+Sprawdź, czy w środowisku działa PgBouncer i jaka jest jego wersja:
+
+- `pgbouncer --version`
+- `dpkg -l pgbouncer` (Debian/Ubuntu)
+- `rpm -q pgbouncer` (RHEL/Fedora)
+- `docker image inspect <obraz-pgbouncer>` i odczyt etykiety wersji
+
+Podatne są systemy z konkretnym zestawem ustawień wymienionym w changelogu; porównaj swoją konfigurację (`pgbouncer.ini`) z tymi warunkami. Wersja, od której występuje podatność, nie jest podana w artykule.
+
+### Co zrobić
+
+Zaktualizuj PgBouncer do wersji 1.26.2 lub nowszej. Przed oceną ryzyka przeczytaj pełną listę zmian dla serii 1.26.x, bo artykuł nie opisuje wszystkich dziesięciu poprawek.
+
+Źródła:
+- https://www.pgbouncer.org/changelog.html#pgbouncer-126x
 
 ## CVE-2024-4099 · GitLab
 

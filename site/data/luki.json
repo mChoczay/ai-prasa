@@ -1,6 +1,23 @@
 {
- "updated_at": "2026-12-11T05:30:18.597Z",
+ "updated_at": "2026-12-17T05:30:30.456Z",
  "vulns": [
+  {
+   "key": "CVE-2025-12819",
+   "cve_id": "CVE-2025-12819",
+   "product": "PgBouncer",
+   "summary": "Nieuwierzytelniony atakujący może wykonać dowolne zapytania SQL, podając złośliwy parametr search_path w komunikacie startowym.",
+   "severity": "wysoka",
+   "status": "patched",
+   "fixed_in": "1.26.2",
+   "first_date": "2026-12-17",
+   "checked_at": "2026-12-17T05:30:29.025Z",
+   "patched_at": "2026-12-17T05:30:09.964Z",
+   "story": {
+    "date": "2026-12-17",
+    "n": 7,
+    "title": "PgBouncer 1.26.2 łata 10 CVE. Wśród nich logowanie bez hasła przez złośliwy parametr"
+   }
+  },
   {
    "key": "CVE-2024-4099",
    "cve_id": "CVE-2024-4099",
@@ -129,7 +146,7 @@
    "status": "open",
    "fixed_in": "",
    "first_date": "2026-11-22",
-   "checked_at": "2026-12-11T05:30:17.047Z",
+   "checked_at": "2026-12-17T05:30:29.025Z",
    "patched_at": "",
    "story": {
     "date": "2026-11-22",

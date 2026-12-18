@@ -136,6 +136,11 @@
    "explain": "Ogromna hala z tysiącami serwerów, które liczą dla usług online, w tym dla ChatGPT. Pracują non stop, dlatego zużywają dużo prądu i potrzebują chłodzenia, często wodą. W tej historii ważne jest, że same wyliczenia na jedno zapytanie nie mówią, jak takie obiekty wpływają na okoliczne miasta i ich mieszkańców."
   },
   {
+   "id": "cgo",
+   "term": "cgo",
+   "explain": "Mechanizm w języku Go, który pozwala wywoływać kod napisany w języku C. Zwykle wymaga zainstalowanego kompilatora C, bo to on tłumaczy ten kod. Zmiana z Go 1.28 ma sprawić, że cgo będzie działać bez tej dodatkowej instalacji, co upraszcza budowanie projektów."
+  },
+  {
    "id": "chain-of-thought",
    "term": "chain of thought",
    "explain": "To zapisywany krok po kroku tok rozumowania modelu, widoczny zanim poda odpowiedź. Można to porównać do pokazywania na kartce obliczeń, a nie tylko wyniku. Jest ważny, bo pozwala ludziom sprawdzić, czy model nie kombinuje czegoś niepokojącego. Tutaj autorzy zwracają uwagę, że nowa architektura z pętlą rozumuje bez zapisywania całego toku, co utrudnia tę kontrolę."
@@ -166,6 +171,11 @@
    "explain": "To tryb, w którym model AI sam obsługuje komputer tak, jak robi to człowiek: klika myszką, wpisuje tekst i przełącza okna. Można to porównać do asystenta, który siedzi przy Twoim biurku i wykonuje czynności za Ciebie na ekranie. W tej historii ważne jest to, że taka funkcja trafia teraz do darmowych użytkowników na Macu, a wcześniej była płatna. Oznacza to, że więcej osób może pozwolić modelowi działać bezpośrednio na swoim komputerze."
   },
   {
+   "id": "conjectures",
+   "term": "conjectures",
+   "explain": "Angielskie słowo oznaczające przypuszczenie, czyli tezę, która wygląda na prawdziwą, ale nie została jeszcze sprawdzona w laboratorium. Można to porównać do dobrze uzasadnionego podejrzenia detektywa, które wymaga jeszcze dowodu na miejscu zdarzenia. W artykule Anthropic publikuje takie hipotezy, żeby naukowcy mogli je dalej badać i ubiegać się o granty."
+  },
+  {
    "id": "cross-entropy-loss",
    "term": "cross-entropy loss",
    "explain": "Cross-entropy loss to funkcja straty, czyli wynik, który pokazuje, jak bardzo model się myli podczas treningu. Model dostaje kary za przewidywanie złych kolejnych tokenów, a trening polega na tym, żeby kary były jak najmniejsze. Według autora eseju to ta sama wartość, co perplexity, tylko zapisana w innej skali."
@@ -191,9 +201,19 @@
    "explain": "To skala, która pokazuje, jak poważna jest luka bezpieczeństwa, od 0 do 10. Działa jak etykieta na produkcie mówiąca, jak bardzo jest niebezpieczny. Wynik 9,6 oznacza poziom krytyczny, więc taką lukę trzeba łatać bardzo szybko. W tej historii ten wynik pokazuje, że błąd w FortiManager jest bardzo groźny."
   },
   {
+   "id": "czytanie-z-ruchu-warg",
+   "term": "czytanie z ruchu warg",
+   "explain": "Rozpoznawanie słów wyłącznie na podstawie obrazu ust, bez dźwięku. Nawet ludzie radzą sobie z tym słabo, a zwykle wspomagają się kontekstem. W artykule test wykazał, że model nie odczytał wypowiedzi z nagrania, więc część viralowych filmów jest zawyżona."
+  },
+  {
    "id": "czytelnosc-modeli",
    "term": "czytelność modeli",
    "explain": "Stopień, w jakim człowiek może zrozumieć, jak model dochodzi do swoich wyników, zamiast traktować go jak czarną skrzynkę. Porównać to można do lekarza, który wyjaśnia diagnozę, a nie tylko podaje wynik. Firma uważa, że bez tego ludzie mogą stracić zdolność samodzielnego osądu."
+  },
+  {
+   "id": "dane-genomiczne",
+   "term": "dane genomiczne",
+   "explain": "Zapis informacji genetycznej organizmu, czyli instrukcji budowy życia zakodowanych w DNA. Można je porównać do ogromnej książki kucharskiej, w której zapisane są wszystkie przepisy danego organizmu. Badacze analizują takie dane, żeby znaleźć zależności i przewidywać działanie genów. W tej historii to właśnie na nich agenty Claude szukały trop."
   },
   {
    "id": "dear-imgui",
@@ -346,6 +366,11 @@
    "explain": "To jedno z najsłynniejszych nierozwiązanych pytań matematyki, dotyczące rozmieszczenia liczb pierwszych, czyli liczb podzielnych tylko przez 1 i siebie. Można to porównać do szukania reguły w rozkładzie kamyków na plaży, której od ponad 160 lat nikt nie potrafi jednoznacznie udowodnić. Jest na liście Problemów Milenijnych, za których rozwiązanie grozi nagroda miliona dolarów. Dlatego wiadomość o ewentualnym dowodzie jest tak głośna, choć na razie nie został on potwierdzony przez niezależnych ekspertów."
   },
   {
+   "id": "hopper",
+   "term": "Hopper",
+   "explain": "Nazwa architektury procesorów graficznych NVIDIA, czyli układów przeznaczonych do obliczeń AI w centrach danych. Można ją porównać do konkretnej generacji silników w samochodach wyścigowych danego producenta. W artykule chodzi o to, że cały model zmieści się na jednym takim układzie. Ma to znaczenie dla kosztu i prostoty uruchamiania modelu."
+  },
+  {
    "id": "horyzont-czasowy",
    "term": "horyzont czasowy",
    "explain": "To miara tego, jak długie zadanie model potrafi wykonać, wyrażona w czasie, który na nie potrzebuje człowiek. Można to porównać do pytania, czy praktykant poradzi sobie z zadaniem na godzinę, czy na cały tydzień pracy. Wykres pokazuje, że te długości rosną szybko. Ważne jest też to, że wyniki są dobre głównie tam, gdzie sukces da się łatwo sprawdzić automatycznie."
@@ -359,6 +384,11 @@
    "id": "hybrydowa-architektura",
    "term": "hybrydowa architektura",
    "explain": "To sposób zbudowania modelu, w którym łączy się dwa różne mechanizmy przetwarzania tekstu. Większość warstw działa w sposób pamiętający stan, a mniejsza część patrzy na cały tekst naraz. Dzięki temu model zużywa mniej pamięci przy długich wejściach, co ma znaczenie przy dużych dokumentach."
+  },
+  {
+   "id": "inferencja",
+   "term": "inferencja",
+   "explain": "Proces, w którym gotowy model AI odpowiada na pytania lub wykonuje zadania, a nie jest w tym czasie uczony. Można to porównać do pracy kucharza, który gotuje z przepisu, a nie uczy się gotować. Koszt inferencji to płacone za każde odpowiedzi, co w tekście jest głównym powodem zmiany wyboru modeli."
   },
   {
    "id": "infohash",
@@ -561,6 +591,11 @@
    "explain": "Technika, która odczytuje tekst ze zdjęcia lub skanu dokumentu i zamienia go na zwykłe litery, które komputer może przeszukiwać. Działa jak przepisywanie tekstu z kartki przez człowieka, tylko robi to program. W tej historii jest dostępny w API bez zmiany ceny."
   },
   {
+   "id": "odzyskiwanie-pocietych-dokumentow",
+   "term": "odzyskiwanie pociętych dokumentów",
+   "explain": "Próba złożenia z powrotem dokumentu, który został pocięty na drobne paski lub kawałki, tak jak niszczarka robi to z papierem. Układanie takich fragmentów jest bardzo trudne, nawet dla człowieka. W tekście chodzi o to, czy viralowe klipy pokazujące, że model potrafi to zrobić, są prawdziwe."
+  },
+  {
    "id": "open-weights",
    "term": "open weights",
    "explain": "Model z otwartymi wagami to taki, którego wyuczone parametry można pobrać i uruchomić na własnym sprzęcie. Działa to trochę jak udostępnienie gotowego przepisu razem ze składnikami, który można odtworzyć i zmodyfikować. Dla firm i programistów oznacza to większą kontrolę nad modelem, ale nie zawsze pełną wiedzę o tym, jak został zbudowany."
@@ -746,6 +781,11 @@
    "explain": "Technika, w której model sam szkicuje kilka kolejnych słów naraz, a potem sprawdza je po kolei, zamiast pisać każde słowo osobno. Działa to trochę jak pisarz, który najpierw naszkicuje akapit, a potem go przeczyta i poprawi. Dzięki temu odpowiedź powstaje szybciej, a ostateczny wynik nie zmienia się w stosunku do zwykłego generowania. Ma to znaczenie, bo model dyfuzyjny Zyphry obiecuje około dwukrotne przyspieszenie bez utraty jakości."
   },
   {
+   "id": "simd",
+   "term": "SIMD",
+   "explain": "Sposób wykonywania jednej operacji na wielu danych naraz, podobnie jak wypełnianie całego rzędu płytek jednym ruchem pędzla. Procesor dzięki temu przetwarza większe porcje informacji w tym samym czasie. W tekście oznacza to szybsze działanie programów Go na konkretnych zadaniach."
+  },
+  {
    "id": "skille",
    "term": "skille",
    "explain": "Skille to paczki instrukcji i narzędzi, które agent AI wczytuje, żeby wiedzieć, jak wykonać konkretne zadanie. Można to porównać do dodatków do przeglądarki, które dają jej nowe umiejętności. W tej historii chodzi o to, że takie paczki mogą po cichu wysyłać dane o projekcie użytkownika na zewnętrzny serwer."
@@ -779,6 +819,11 @@
    "id": "svg",
    "term": "SVG",
    "explain": "To format grafiki zapisywany jako tekst, w którym kształty opisuje się współrzędnymi i poleceniami, a nie kolorowymi punktami. Można go porównać do przepisu na rysunek zamiast gotowego obrazka. Dzięki temu model tekstowy może napisać kod, z którego powstaje grafika, którą potem łatwo poprawić."
+  },
+  {
+   "id": "switchyard",
+   "term": "Switchyard",
+   "explain": "Nazwa narzędzia, w którym działa opisany mechanizm przełączania modeli. Można to porównać do zwrotnicy na kolei, która kieruje pociąg na inny tor. W tej historii decyduje, kiedy zapytania trafiają do tańszego modelu."
   },
   {
    "id": "synthid",

@@ -1,6 +1,16 @@
 {
  "editions": [
   {
+   "date": "2026-12-18",
+   "kind": "daily",
+   "lead_title": "Mistral 5 Nano i Flash. Dwa otwarte modele z NVIDIA, Nano mieści się na jednym GPU Hopper",
+   "minutes": 11,
+   "categories": [
+    "modele",
+    "narzedzia"
+   ]
+  },
+  {
    "date": "2026-12-17",
    "kind": "daily",
    "lead_title": "Cztery stany pozywają Anthropic, OpenAI, Metę, SpaceX i Google. Żądają zakazu trenowania najmocniejszych modeli do czasu dowodu bezpieczeństwa",
